@@ -1,0 +1,56 @@
+# Commit the current state of the Go vulnerability database (vuln.go.dev).
+#
+# vuln.go.dev publishes the whole database as vulndb.zip under a URL whose
+# content changes in place, so no state of it can be pinned or fetched again
+# later. This job turns each state into a commit: unpacked into db/, committed
+# only when the database's own index/db.json `modified` moved. Consumers pin a
+# commit (stack4ops/pkgs: scripts/update-govulndb) and get a reproducible,
+# refetchable input -- and this history records which database every VEX was
+# checked against.
+name: snapshot
+
+on:
+  schedule:
+    # Daily, off the full hour.
+    - cron: "17 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch and unpack vulndb.zip
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 https://vuln.go.dev/vulndb.zip -o "$RUNNER_TEMP/vulndb.zip"
+          rm -rf db
+          mkdir db
+          unzip -q "$RUNNER_TEMP/vulndb.zip" -d db
+          # The layout govulncheck's -db file:// expects; refuse anything else
+          # rather than commit a tree no consumer can read.
+          test -f db/index/db.json
+          test -f db/index/modules.json
+          test -d db/ID
+          jq -er .modified db/index/db.json
+
+      - name: Commit if the database moved
+        run: |
+          set -euo pipefail
+          git add -A db
+          if git diff --cached --quiet; then
+            echo "unchanged: $(jq -r .modified db/index/db.json)"
+            exit 0
+          fi
+          modified=$(jq -r .modified db/index/db.json)
+          git -c user.name="govulndb snapshot" -c user.email="actions@users.noreply.github.com" \
+            commit -q -m "vulndb $modified"
+          git push

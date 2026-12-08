@@ -1,18 +1,31 @@
-# Commit the current state of the Go vulnerability database (vuln.go.dev).
+# Commit the current state of the Go vulnerability database (vuln.go.dev),
+# the GitHub advisories for Go modules, and the time both were checked.
 #
 # vuln.go.dev publishes the whole database as vulndb.zip under a URL whose
 # content changes in place, so no state of it can be pinned or fetched again
-# later. This job turns each state into a commit: unpacked into db/, committed
-# only when the database's own index/db.json `modified` moved. Consumers pin a
-# commit (stack4ops/pkgs: scripts/update-govulndb) and get a reproducible,
-# refetchable input -- and this history records which database every VEX was
+# later. This job turns each day into a commit -- unpacked into db/ -- and
+# consumers pin a commit: stack4ops/pkgs takes this repository as a flake
+# input that Renovate moves. The history records which data every VEX was
 # checked against.
+#
+# A commit EVERY day, even when nothing upstream moved: checked.json records
+# when this job last looked. A VEX is dated by that time, because what a
+# consumer asks is "how recently was this checked", and the Go database can
+# go days without a change -- dating the VEX by the database's own `modified`
+# made a current analysis look stale to the SGCI admission service, which
+# requires a VEX no older than three days.
+#
+# ghsa/ holds the GitHub advisories for Go modules, reduced to the fields a
+# VEX rating needs. The Go database deliberately assigns no severity; the
+# GHSA an entry lists as an alias does, and admission policies count
+# exploitable findings by severity.
 name: snapshot
 
 on:
   schedule:
-    # Daily, off the full hour.
-    - cron: "17 4 * * *"
+    # 00:17 UTC: before Renovate's nightly run on argunixdev (02:17
+    # Europe/Berlin), so the commit is picked up the same night.
+    - cron: "17 0 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -42,15 +55,46 @@ jobs:
           test -d db/ID
           jq -er .modified db/index/db.json
 
-      - name: Commit if the database moved
+      - name: Fetch the GitHub advisories for Go modules
         run: |
           set -euo pipefail
-          git add -A db
-          if git diff --cached --quiet; then
-            echo "unchanged: $(jq -r .modified db/index/db.json)"
-            exit 0
-          fi
-          modified=$(jq -r .modified db/index/db.json)
+          # OSV's per-ecosystem export: every advisory affecting a Go module,
+          # from every source. Only the GHSA ones are kept, and only the
+          # fields a rating needs, so a day's diff shows real changes rather
+          # than churn in fields nothing reads.
+          curl -fsSL --retry 3 https://osv-vulnerabilities.storage.googleapis.com/Go/all.zip \
+            -o "$RUNNER_TEMP/osv-go.zip"
+          mkdir -p "$RUNNER_TEMP/osv"
+          unzip -q "$RUNNER_TEMP/osv-go.zip" 'GHSA-*.json' -d "$RUNNER_TEMP/osv"
+          rm -rf ghsa
+          mkdir ghsa
+          for f in "$RUNNER_TEMP"/osv/GHSA-*.json; do
+            jq -S '{id, modified, aliases: (.aliases // []),
+                    severity: (.severity // []),
+                    database_specific: {severity: .database_specific.severity}}' \
+              "$f" > "ghsa/$(basename "$f")"
+          done
+          n=$(ls ghsa | wc -l)
+          # An export that suddenly holds next to nothing is a broken
+          # download, not a quiet day.
+          [ "$n" -gt 1000 ] || { echo "only $n GHSA entries; refusing" >&2; exit 1; }
+          echo "$n GHSA entries"
+
+      - name: Record when this was checked
+        run: |
+          set -euo pipefail
+          jq -n -S \
+            --arg checked "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+            --arg modified "$(jq -r .modified db/index/db.json)" \
+            --argjson ghsa "$(ls ghsa | wc -l)" \
+            '{checked: $checked, modified: $modified, ghsa: $ghsa}' > checked.json
+
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git add -A db ghsa checked.json
+          checked=$(jq -r .checked checked.json)
+          modified=$(jq -r .modified checked.json)
           git -c user.name="govulndb snapshot" -c user.email="actions@users.noreply.github.com" \
-            commit -q -m "vulndb $modified"
+            commit -q -m "checked $checked, vulndb $modified"
           git push

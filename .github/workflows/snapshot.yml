@@ -92,9 +92,19 @@ jobs:
       - name: Commit
         run: |
           set -euo pipefail
-          git add -A db ghsa checked.json
           checked=$(jq -r .checked checked.json)
           modified=$(jq -r .modified checked.json)
+          # Commit on top of whatever main is NOW, not what was checked out:
+          # a push to main while this job ran (a workflow edit, a manual
+          # run) would otherwise reject ours. No rebase needed -- a snapshot
+          # is the complete state of db/, ghsa/ and checked.json, so it
+          # simply replaces theirs. `--mixed` makes the index the newest
+          # main and leaves the working tree alone; only the snapshot paths
+          # are staged on top, so everything else is committed as main has
+          # it.
+          git fetch -q origin main
+          git reset -q --mixed origin/main
+          git add -A db ghsa checked.json
           git -c user.name="govulndb snapshot" -c user.email="actions@users.noreply.github.com" \
             commit -q -m "checked $checked, vulndb $modified"
-          git push
+          git push origin HEAD:main

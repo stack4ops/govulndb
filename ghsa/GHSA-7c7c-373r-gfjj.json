@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-82409",
+    "GO-2026-6585"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7c7c-373r-gfjj",
+  "modified": "2026-10-01T20:56:09.719962180Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:H/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

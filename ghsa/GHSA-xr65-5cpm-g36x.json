@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44935",
+    "GO-2026-5877"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-xr65-5cpm-g36x",
+  "modified": "2026-07-07T16:11:07.064124652Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

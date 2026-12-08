@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-32198",
+    "GO-2025-3648"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-95fc-g4gj-mqmx",
+  "modified": "2026-09-10T03:50:23.729352496Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

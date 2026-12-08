@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2016-5397"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-r4m4-pmvw-m6j5",
+  "modified": "2026-09-10T03:49:36.542550638Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

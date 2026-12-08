@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-29781",
+    "GO-2026-4609"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-hx52-cv84-jr5v",
+  "modified": "2026-03-23T04:56:13.385441460Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

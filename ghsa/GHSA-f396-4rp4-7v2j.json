@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "CVE-2026-46703",
+    "GO-2026-5344",
+    "PYSEC-2026-298",
+    "RUSTSEC-2026-0148"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-f396-4rp4-7v2j",
+  "modified": "2026-09-10T03:51:05.448546682Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

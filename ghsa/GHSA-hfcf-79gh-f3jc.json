@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-50738",
+    "GO-2025-3831"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hfcf-79gh-f3jc",
+  "modified": "2025-08-22T21:08:25Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

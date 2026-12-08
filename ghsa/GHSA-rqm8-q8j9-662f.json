@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-1299",
+    "GO-2023-1633"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rqm8-q8j9-662f",
+  "modified": "2024-08-20T20:58:36.305702Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-rclone-2026-88017",
+    "CVE-2026-88017",
+    "GO-2026-6458"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c476-6w5q-jw77",
+  "modified": "2026-09-17T17:40:51.444163094Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

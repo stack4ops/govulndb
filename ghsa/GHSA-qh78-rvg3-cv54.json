@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-35602",
+    "GO-2026-5582"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qh78-rvg3-cv54",
+  "modified": "2026-06-25T23:11:09.116768658Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

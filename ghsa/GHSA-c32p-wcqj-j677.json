@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-4361"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c32p-wcqj-j677",
+  "modified": "2026-02-28T05:13:47.205461Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

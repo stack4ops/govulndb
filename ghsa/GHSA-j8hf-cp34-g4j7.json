@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-24124",
+    "GO-2026-4356"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-j8hf-cp34-g4j7",
+  "modified": "2026-02-03T03:08:49.292492Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

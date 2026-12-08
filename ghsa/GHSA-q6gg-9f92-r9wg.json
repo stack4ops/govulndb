@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-54386",
+    "GO-2025-3835"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q6gg-9f92-r9wg",
+  "modified": "2026-09-10T03:50:27.302466486Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

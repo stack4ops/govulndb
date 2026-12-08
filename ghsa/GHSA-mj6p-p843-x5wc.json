@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-2843",
+    "GO-2025-4125"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mj6p-p843-x5wc",
+  "modified": "2025-11-17T19:58:35.439917Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

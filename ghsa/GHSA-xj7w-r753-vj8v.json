@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2022-45157",
+    "GO-2024-3223"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xj7w-r753-vj8v",
+  "modified": "2026-09-10T03:50:20.194059033Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:L/SC:H/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

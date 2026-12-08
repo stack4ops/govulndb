@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55764",
+    "GO-2026-6330"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mrpp-v6pg-p54x",
+  "modified": "2026-09-02T19:55:38.987330614Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

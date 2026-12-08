@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-115578",
+    "GO-2026-7019"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hghq-53p7-c582",
+  "modified": "2026-11-23T20:40:55.519498614Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-53475",
+    "GO-2026-6232"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-8g5p-jxp9-457c",
+  "modified": "2026-08-18T15:10:56.394504255Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

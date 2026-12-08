@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-2837"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h828-v5pv-33qx",
+  "modified": "2026-09-10T03:49:24.657781031Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

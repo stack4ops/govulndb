@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-39883",
+    "GO-2026-5426"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hfvc-g4fc-pqhx",
+  "modified": "2026-09-10T03:51:01.896515018Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:H/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

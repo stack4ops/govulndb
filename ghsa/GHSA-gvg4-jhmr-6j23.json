@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-4286",
+    "GO-2026-5404"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-gvg4-jhmr-6j23",
+  "modified": "2026-06-25T23:11:03.539482431Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-31076",
+    "GO-2022-0500"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8f4f-v9x5-cg6j",
+  "modified": "2024-08-21T15:42:01.801790Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-29417",
+    "GO-2023-1911"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-4j5x-f394-xx79",
+  "modified": "2024-08-20T20:58:55.728714Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-64679",
+    "GO-2026-6273"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-26w5-6g95-gj28",
+  "modified": "2026-08-26T01:12:51.034417848Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

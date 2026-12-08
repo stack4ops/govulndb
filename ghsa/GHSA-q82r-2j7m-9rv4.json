@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-54799",
+    "GO-2025-3847"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-q82r-2j7m-9rv4",
+  "modified": "2026-09-10T03:50:27.302884949Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

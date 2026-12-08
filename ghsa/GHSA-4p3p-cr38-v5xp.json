@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-59836",
+    "GO-2025-4021"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4p3p-cr38-v5xp",
+  "modified": "2025-11-05T22:07:29Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

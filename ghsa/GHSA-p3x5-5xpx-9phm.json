@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2018-1002104"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-p3x5-5xpx-9phm",
+  "modified": "2026-09-10T03:49:35.342076065Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

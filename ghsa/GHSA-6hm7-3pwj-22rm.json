@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-56755",
+    "GO-2026-6037"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6hm7-3pwj-22rm",
+  "modified": "2026-07-22T21:11:15.758763076Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

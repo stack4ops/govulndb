@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-31960",
+    "GO-2026-4672"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g32c-4pvp-769g",
+  "modified": "2026-03-23T04:56:07.741560998Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

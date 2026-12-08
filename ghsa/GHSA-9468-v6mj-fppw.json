@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-71485",
+    "GO-2026-6490"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-9468-v6mj-fppw",
+  "modified": "2026-09-28T17:11:21.029419736Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

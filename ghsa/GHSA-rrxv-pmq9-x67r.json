@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26995",
+    "GO-2026-4512"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-rrxv-pmq9-x67r",
+  "modified": "2026-09-10T03:50:35.566501674Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

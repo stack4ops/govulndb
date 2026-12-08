@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-rclone-2026-71311",
+    "CVE-2026-71311",
+    "GO-2026-6187"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8c48-q9wj-3w37",
+  "modified": "2026-09-10T03:51:13.369404674Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

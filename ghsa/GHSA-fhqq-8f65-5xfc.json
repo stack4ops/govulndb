@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-9407",
+    "GO-2024-3169"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fhqq-8f65-5xfc",
+  "modified": "2026-09-10T03:50:19.726228798Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

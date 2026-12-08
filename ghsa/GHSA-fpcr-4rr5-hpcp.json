@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-18906",
+    "GO-2026-4477"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fpcr-4rr5-hpcp",
+  "modified": "2026-02-19T20:41:01.127939Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

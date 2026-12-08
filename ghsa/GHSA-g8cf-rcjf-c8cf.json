@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-100354",
+    "GO-2026-6785"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-g8cf-rcjf-c8cf",
+  "modified": "2026-11-05T23:26:08.883117792Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

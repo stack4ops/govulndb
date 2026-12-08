@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-6346",
+    "GO-2026-5293"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9p64-jpc7-m2rp",
+  "modified": "2026-06-25T19:56:08.294385688Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

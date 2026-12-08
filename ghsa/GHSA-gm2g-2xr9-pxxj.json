@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-temporal-2023-3485",
+    "CVE-2023-3485",
+    "GO-2023-1879"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-gm2g-2xr9-pxxj",
+  "modified": "2026-09-10T03:49:54.323539807Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "aliases": [],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3cgw-hfw7-wc7j",
+  "modified": "2025-02-13T18:41:49Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

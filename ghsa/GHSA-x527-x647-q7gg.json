@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-46595",
+    "GO-2026-5023"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-x527-x647-q7gg",
+  "modified": "2026-09-10T03:50:51.157351033Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

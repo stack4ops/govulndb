@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2020-11576",
+    "CVE-2020-11576",
+    "GO-2022-0882"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vj54-cjrx-x696",
+  "modified": "2024-08-21T15:58:41.433420Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

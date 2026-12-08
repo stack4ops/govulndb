@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-8400",
+    "GO-2026-4861"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7v6r-w4r6-mhch",
+  "modified": "2026-03-26T21:11:15.549710Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

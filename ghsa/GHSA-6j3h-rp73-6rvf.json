@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-102339",
+    "GO-2026-6946"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6j3h-rp73-6rvf",
+  "modified": "2026-11-23T20:41:33.722106988Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

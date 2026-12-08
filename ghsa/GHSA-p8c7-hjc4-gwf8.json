@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-5469",
+    "GO-2026-5535"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-p8c7-hjc4-gwf8",
+  "modified": "2026-06-25T23:11:21.433239695Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

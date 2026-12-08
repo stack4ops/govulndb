@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-30859",
+    "GO-2026-4637"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2f4c-vrjq-rcgv",
+  "modified": "2026-03-23T04:55:59.451135921Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

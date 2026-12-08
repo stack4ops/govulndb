@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-openbao-2026-40264",
+    "CVE-2026-40264",
+    "GO-2026-5526"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-p49j-v9wc-wg57",
+  "modified": "2026-09-10T03:51:02.474813662Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

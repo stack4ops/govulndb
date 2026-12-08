@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-rclone-2026-88044",
+    "CVE-2026-88044",
+    "GO-2026-6460"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-p569-5gjg-9cmj",
+  "modified": "2026-09-19T09:25:36.536687356Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

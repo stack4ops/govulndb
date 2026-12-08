@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-61628",
+    "GO-2026-6540"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pxcx-fv34-x9p5",
+  "modified": "2026-09-28T17:10:54.678370071Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

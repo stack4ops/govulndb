@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-44378",
+    "GO-2023-2098"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-498w-5j49-vqjg",
+  "modified": "2026-09-10T03:49:24.650234486Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-116679",
+    "GO-2026-6869"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5cp7-fp4j-wwcv",
+  "modified": "2026-11-05T23:25:35.700979093Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

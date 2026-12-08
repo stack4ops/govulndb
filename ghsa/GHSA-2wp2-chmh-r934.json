@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-17142",
+    "GO-2022-0192"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2wp2-chmh-r934",
+  "modified": "2024-05-20T20:48:29Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

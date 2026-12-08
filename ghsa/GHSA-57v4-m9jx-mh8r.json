@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-3499"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-57v4-m9jx-mh8r",
+  "modified": "2023-11-08T04:06:08.913641Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

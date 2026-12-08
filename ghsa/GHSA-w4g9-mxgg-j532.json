@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-46717",
+    "GO-2026-5687"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w4g9-mxgg-j532",
+  "modified": "2026-06-26T21:45:24.336102077Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

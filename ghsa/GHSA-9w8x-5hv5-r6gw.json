@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-25978",
+    "GO-2023-1566"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9w8x-5hv5-r6gw",
+  "modified": "2025-03-19T15:28:31Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

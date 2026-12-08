@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-8023",
+    "GO-2025-3907"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-x67c-v8jr-p29r",
+  "modified": "2025-08-29T20:59:14Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

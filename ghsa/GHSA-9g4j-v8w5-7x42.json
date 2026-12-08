@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-authentik-2025-53942",
+    "CVE-2025-53942",
+    "GO-2025-3822"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9g4j-v8w5-7x42",
+  "modified": "2026-04-17T04:57:03.992073630Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

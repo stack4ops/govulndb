@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-29026",
+    "GO-2024-3054"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v99w-r56h-g23v",
+  "modified": "2024-08-06T23:11:56.990472Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

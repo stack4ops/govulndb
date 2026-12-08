@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2024-31989",
+    "CVE-2024-31989",
+    "GO-2024-2877"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-9766-5277-j5hr",
+  "modified": "2026-09-10T03:49:18.820139124Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

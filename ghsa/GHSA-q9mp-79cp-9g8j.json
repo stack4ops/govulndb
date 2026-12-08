@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-20894",
+    "GO-2022-0774"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q9mp-79cp-9g8j",
+  "modified": "2024-08-21T15:58:29.337549Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

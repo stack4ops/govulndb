@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-grafana-2025-41115",
+    "CVE-2025-41115",
+    "GO-2025-4153"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-w62r-7c53-fmc5",
+  "modified": "2026-09-10T03:50:31.172275434Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

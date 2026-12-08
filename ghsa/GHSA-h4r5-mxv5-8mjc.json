@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-100350",
+    "GO-2026-6787"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h4r5-mxv5-8mjc",
+  "modified": "2026-11-05T23:25:50.621480131Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-48369"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3487-3j7c-7gwj",
+  "modified": "2026-09-10T03:49:58.732959442Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

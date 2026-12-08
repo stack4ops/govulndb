@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-44004",
+    "GO-2025-3865"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6ff3-jgxh-vffj",
+  "modified": "2025-08-18T13:57:14.841345Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-32692",
+    "GO-2026-4781"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-89x7-5m5m-mcmm",
+  "modified": "2026-03-23T18:56:21.674921Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

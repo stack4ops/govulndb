@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-135389"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-hhpj-h56m-9f2p",
+  "modified": "2026-12-03T02:00:16.435268286Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

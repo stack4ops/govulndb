@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-2321"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-8r94-4h3c-939f",
+  "modified": "2023-11-08T04:08:17.314049Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

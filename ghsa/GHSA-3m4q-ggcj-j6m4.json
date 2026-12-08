@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-6720",
+    "GO-2026-5893"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3m4q-ggcj-j6m4",
+  "modified": "2026-09-10T03:50:45.399486640Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:P/VC:H/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

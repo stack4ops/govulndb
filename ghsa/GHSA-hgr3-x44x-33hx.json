@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "BIT-gitea-2026-20736",
+    "CVE-2026-20736",
+    "GHSA-jr6h-pwwp-c8g6",
+    "GO-2026-4367"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-hgr3-x44x-33hx",
+  "modified": "2026-02-03T03:08:34.949359Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

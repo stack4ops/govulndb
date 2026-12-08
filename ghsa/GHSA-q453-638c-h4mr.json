@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-49222",
+    "GO-2025-3904"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q453-638c-h4mr",
+  "modified": "2025-08-29T20:58:14Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

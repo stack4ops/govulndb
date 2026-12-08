@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-36402",
+    "GO-2025-3397"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8vmr-h7h5-cqhg",
+  "modified": "2025-08-20T19:13:42Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

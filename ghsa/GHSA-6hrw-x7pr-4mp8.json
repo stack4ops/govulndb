@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-52812",
+    "GO-2025-3508"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6hrw-x7pr-4mp8",
+  "modified": "2025-03-14T19:56:46Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-59354",
+    "GO-2025-3973"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hx2h-vjw2-8r54",
+  "modified": "2025-09-26T16:19:42Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

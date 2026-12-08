@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33315",
+    "GO-2026-4794"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-47cr-f226-r4pq",
+  "modified": "2026-03-25T21:04:24.696586Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

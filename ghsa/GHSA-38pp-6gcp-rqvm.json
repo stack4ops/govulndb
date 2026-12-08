@@ -1,0 +1,20 @@
+{
+  "aliases": [
+    "BIT-cilium-2025-64715",
+    "BIT-cilium-operator-2025-64715",
+    "BIT-hubble-relay-2025-64715",
+    "CVE-2025-64715",
+    "GO-2025-4167"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-38pp-6gcp-rqvm",
+  "modified": "2026-09-10T03:50:31.232180516Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41050",
+    "GO-2026-5207"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-765j-qfrp-hm3j",
+  "modified": "2026-06-25T19:56:22.698371981Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

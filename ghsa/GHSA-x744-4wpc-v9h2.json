@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34040",
+    "GO-2026-4887"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x744-4wpc-v9h2",
+  "modified": "2026-09-08T05:15:04.303637708Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

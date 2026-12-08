@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-32595",
+    "GO-2026-4792"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g3hg-j4jv-cwfr",
+  "modified": "2026-04-16T02:14:31.997982533Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

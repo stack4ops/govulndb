@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64346",
+    "GO-2025-3581"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j95m-rcjp-q69h",
+  "modified": "2025-11-07T16:43:11Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

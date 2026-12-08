@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55677",
+    "GO-2026-6293"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vfp3-v2gw-7wfq",
+  "modified": "2026-09-10T03:51:14.774124457Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

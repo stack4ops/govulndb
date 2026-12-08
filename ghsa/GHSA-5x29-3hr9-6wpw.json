@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-8918",
+    "GO-2021-0095"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5x29-3hr9-6wpw",
+  "modified": "2026-07-08T06:29:22.441178764Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

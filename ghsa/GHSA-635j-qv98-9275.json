@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-145238"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-635j-qv98-9275",
+  "modified": "2026-12-05T18:48:25.169880220Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

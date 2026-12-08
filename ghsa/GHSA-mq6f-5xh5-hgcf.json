@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-harbor-2023-20902",
+    "CVE-2023-20902",
+    "GO-2023-2109"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mq6f-5xh5-hgcf",
+  "modified": "2026-07-08T06:53:11.997758248Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

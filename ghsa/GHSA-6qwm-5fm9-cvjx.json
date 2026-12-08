@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34033",
+    "GO-2026-6151"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6qwm-5fm9-cvjx",
+  "modified": "2026-08-18T15:11:03.729898055Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2022-0905",
+    "CVE-2022-0905",
+    "GO-2022-0609"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jr9c-h74f-2v28",
+  "modified": "2024-08-21T15:41:46.025501Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

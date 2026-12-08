@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-45970"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-957m-g6rf-4c2m",
+  "modified": "2023-11-08T04:10:54.613875Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

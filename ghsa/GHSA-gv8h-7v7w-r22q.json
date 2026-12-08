@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-62725",
+    "GO-2025-4077"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-gv8h-7v7w-r22q",
+  "modified": "2025-11-27T09:09:37.102197Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

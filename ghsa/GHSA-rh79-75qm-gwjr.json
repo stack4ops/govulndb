@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-58435",
+    "GO-2026-6073"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rh79-75qm-gwjr",
+  "modified": "2026-07-27T17:11:31.901537724Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

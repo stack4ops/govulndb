@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-3911",
+    "GO-2022-0252"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w6ww-fmfx-2x22",
+  "modified": "2026-07-08T06:29:36.869336693Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

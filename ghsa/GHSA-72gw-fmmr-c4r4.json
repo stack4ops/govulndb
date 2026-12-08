@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2026-4525",
+    "CVE-2026-4525",
+    "GO-2026-5199"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-72gw-fmmr-c4r4",
+  "modified": "2026-09-10T03:50:43.378842123Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

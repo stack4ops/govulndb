@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-32187"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m4hf-6vgr-75r2",
+  "modified": "2026-09-10T03:49:58.218075641Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

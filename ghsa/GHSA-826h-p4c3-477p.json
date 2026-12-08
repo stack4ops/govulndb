@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-48872",
+    "GO-2024-3338"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-826h-p4c3-477p",
+  "modified": "2024-12-18T17:12:29.670974Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

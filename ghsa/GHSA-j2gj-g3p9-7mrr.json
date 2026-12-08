@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-4696",
+    "GO-2023-2038"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-j2gj-g3p9-7mrr",
+  "modified": "2024-08-21T14:41:48.802890Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

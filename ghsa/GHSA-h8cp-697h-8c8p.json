@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-44005",
+    "GO-2025-4180"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-h8cp-697h-8c8p",
+  "modified": "2026-09-10T03:50:31.905684909Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

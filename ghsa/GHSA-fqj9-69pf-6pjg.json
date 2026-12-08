@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-rclone-2026-59733",
+    "CVE-2026-59733",
+    "GO-2026-6195"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fqj9-69pf-6pjg",
+  "modified": "2026-09-10T03:51:13.978914775Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

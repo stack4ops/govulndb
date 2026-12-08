@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-140394"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4whp-jx7j-xvrm",
+  "modified": "2026-12-01T16:11:12.093005942Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

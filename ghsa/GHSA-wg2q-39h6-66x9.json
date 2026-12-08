@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-66063",
+    "GO-2026-6137"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wg2q-39h6-66x9",
+  "modified": "2026-08-18T15:10:58.026436885Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

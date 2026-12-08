@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44697",
+    "GO-2026-5246"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-87m7-qffr-542v",
+  "modified": "2026-07-21T13:53:46Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

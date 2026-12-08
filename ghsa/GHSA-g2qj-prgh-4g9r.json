@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-34969",
+    "GO-2026-5388"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-g2qj-prgh-4g9r",
+  "modified": "2026-06-25T19:56:06.530812055Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

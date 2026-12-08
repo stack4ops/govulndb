@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-29180",
+    "GO-2026-4892"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m2h6-4xpq-qw3m",
+  "modified": "2026-04-02T21:26:18.821623960Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

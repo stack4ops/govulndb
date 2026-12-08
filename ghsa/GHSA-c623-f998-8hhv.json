@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-68274",
+    "GO-2025-4244"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c623-f998-8hhv",
+  "modified": "2026-02-22T23:19:58.219908Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

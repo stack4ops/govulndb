@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-55205",
+    "GO-2025-3893"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-fcpm-6mxq-m5vv",
+  "modified": "2025-08-29T20:35:24Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2021-45327",
+    "CVE-2021-45327",
+    "GO-2022-0310"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-jrpg-35hw-m4p9",
+  "modified": "2024-08-21T14:57:03.887573Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

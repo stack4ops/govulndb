@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-15233"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rfq3-w54c-f9q5",
+  "modified": "2026-07-08T05:59:55.707478334Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C",
+      "type": "CVSS_V3"
+    }
+  ]
+}

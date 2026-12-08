@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-49922",
+    "GO-2023-2413"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hj4r-2c9c-29h3",
+  "modified": "2026-09-10T03:50:04.389383890Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

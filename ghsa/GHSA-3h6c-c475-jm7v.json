@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-gitea-2020-14144",
+    "CVE-2020-14144"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3h6c-c475-jm7v",
+  "modified": "2024-04-22T19:41:45.593034Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

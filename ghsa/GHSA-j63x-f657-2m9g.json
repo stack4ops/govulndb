@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-4125",
+    "GO-2023-2001"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-j63x-f657-2m9g",
+  "modified": "2024-08-21T14:41:57.861884Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

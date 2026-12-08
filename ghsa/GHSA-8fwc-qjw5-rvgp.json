@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "BIT-gitea-2026-0798",
+    "CVE-2026-0798",
+    "GHSA-f4wq-6ww5-m56p",
+    "GO-2026-4365"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-8fwc-qjw5-rvgp",
+  "modified": "2026-02-03T03:08:38.336921Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

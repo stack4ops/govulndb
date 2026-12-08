@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-8558",
+    "GO-2022-0885"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wqv3-8cm6-h6wg",
+  "modified": "2026-09-10T03:49:12.295053037Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

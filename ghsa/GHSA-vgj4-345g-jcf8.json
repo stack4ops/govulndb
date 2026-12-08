@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54560",
+    "GO-2026-6022"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vgj4-345g-jcf8",
+  "modified": "2026-07-22T21:11:20.480991863Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-1103",
+    "GO-2020-0026"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w55j-f7vx-6q37",
+  "modified": "2023-11-08T03:59:45.036679Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

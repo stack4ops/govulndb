@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-45258",
+    "GO-2024-3098"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cj55-gc7m-wvcq",
+  "modified": "2024-11-18T16:27:07Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2025-7453",
+    "GO-2026-6014"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-2hfh-94w5-wxvf",
+  "modified": "2026-07-21T19:19:02.228437637Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

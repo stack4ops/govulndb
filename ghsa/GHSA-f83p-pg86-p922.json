@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4801",
+    "GO-2022-1235"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f83p-pg86-p922",
+  "modified": "2024-08-21T16:28:42.771037Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

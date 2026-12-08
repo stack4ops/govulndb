@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-grafana-2023-4822",
+    "CVE-2023-4822"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fw9c-75hh-89p6",
+  "modified": "2026-08-07T08:12:30.751768220Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

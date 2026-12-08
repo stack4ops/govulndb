@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-4107"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6xjj-v76v-fwpj",
+  "modified": "2023-11-08T04:13:24.554680Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

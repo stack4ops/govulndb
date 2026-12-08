@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-68151",
+    "GO-2026-4289"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-527x-5wrf-22m2",
+  "modified": "2026-09-10T03:50:32.671916252Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

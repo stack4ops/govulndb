@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-25621",
+    "GO-2025-4100"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pwhc-rpq9-4c8w",
+  "modified": "2026-09-10T03:50:58.430975281Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

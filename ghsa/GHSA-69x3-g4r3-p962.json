@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25793",
+    "GO-2026-4458"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-69x3-g4r3-p962",
+  "modified": "2026-09-10T03:49:48.430160154Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

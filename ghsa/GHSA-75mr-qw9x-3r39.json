@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-67446",
+    "GO-2026-6359"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-75mr-qw9x-3r39",
+  "modified": "2026-09-10T15:25:26.186796035Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

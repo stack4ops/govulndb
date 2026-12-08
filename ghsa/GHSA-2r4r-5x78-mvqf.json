@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64437",
+    "GO-2025-4102"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2r4r-5x78-mvqf",
+  "modified": "2026-09-10T03:50:30.376275294Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

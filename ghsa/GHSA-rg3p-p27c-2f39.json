@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-70950",
+    "GO-2026-5619"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rg3p-p27c-2f39",
+  "modified": "2026-06-25T23:11:44.779388057Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

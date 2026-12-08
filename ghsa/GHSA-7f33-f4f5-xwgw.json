@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-8912",
+    "GO-2022-0635"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-7f33-f4f5-xwgw",
+  "modified": "2026-09-10T03:49:11.698758886Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

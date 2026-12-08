@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-36051"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c8fj-4pm8-mp2c",
+  "modified": "2023-11-08T04:09:58.908743Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

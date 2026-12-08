@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-43350",
+    "GO-2024-2776"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-mg2c-rc36-p594",
+  "modified": "2024-06-10T20:00:23Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

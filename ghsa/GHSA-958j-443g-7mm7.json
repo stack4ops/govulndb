@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-1884",
+    "GO-2022-0749"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-958j-443g-7mm7",
+  "modified": "2024-11-15T18:01:29Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

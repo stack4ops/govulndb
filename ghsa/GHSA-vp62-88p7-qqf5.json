@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41568",
+    "GO-2026-5668"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vp62-88p7-qqf5",
+  "modified": "2026-09-10T03:51:07.017544565Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:C/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

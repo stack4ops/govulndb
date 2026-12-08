@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-19730",
+    "GO-2026-6588"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fx76-2j3w-2mx6",
+  "modified": "2026-10-01T20:56:10.614461718Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

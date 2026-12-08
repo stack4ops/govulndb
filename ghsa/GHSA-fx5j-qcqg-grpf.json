@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-59162",
+    "GO-2026-6452"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fx5j-qcqg-grpf",
+  "modified": "2026-09-17T17:40:55.699000930Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

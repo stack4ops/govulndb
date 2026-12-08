@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-mattermost-2023-50333",
+    "CVE-2023-50333",
+    "GO-2024-2444"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-9w97-9rqx-8v4j",
+  "modified": "2026-09-10T03:50:09.287262461Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:P/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

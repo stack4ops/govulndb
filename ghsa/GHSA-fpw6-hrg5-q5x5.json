@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-79664",
+    "GO-2026-5375"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fpw6-hrg5-q5x5",
+  "modified": "2026-08-27T04:10:39.179951772Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

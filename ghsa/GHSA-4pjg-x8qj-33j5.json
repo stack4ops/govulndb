@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-73630",
+    "GO-2026-6828"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4pjg-x8qj-33j5",
+  "modified": "2026-11-05T23:25:42.685957727Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

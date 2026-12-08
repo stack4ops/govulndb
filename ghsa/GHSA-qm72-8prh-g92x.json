@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25782",
+    "GO-2026-6343"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qm72-8prh-g92x",
+  "modified": "2026-09-10T15:25:43.311138305Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

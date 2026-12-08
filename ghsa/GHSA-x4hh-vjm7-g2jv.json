@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-37279",
+    "GO-2023-2067"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x4hh-vjm7-g2jv",
+  "modified": "2026-09-10T03:50:03.391732841Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

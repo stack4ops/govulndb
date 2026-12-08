@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-22149",
+    "GO-2025-3376"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-675f-rq2r-jw82",
+  "modified": "2025-01-09T20:12:30.168789Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

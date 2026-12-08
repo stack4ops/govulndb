@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2021-42583",
+    "GO-2022-0306"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5r5w-h76p-m726",
+  "modified": "2024-08-21T14:57:04.139358Z",
+  "severity": []
+}

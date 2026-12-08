@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2026-3605",
+    "CVE-2026-3605",
+    "GO-2026-5487"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m2w4-8ggf-rj47",
+  "modified": "2026-09-10T03:51:02.250622661Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

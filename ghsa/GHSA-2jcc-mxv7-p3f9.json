@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-53508",
+    "GO-2026-5937"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2jcc-mxv7-p3f9",
+  "modified": "2026-07-21T19:19:21.916904551Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

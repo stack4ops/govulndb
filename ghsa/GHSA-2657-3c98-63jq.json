@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-23644",
+    "GO-2026-4332"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2657-3c98-63jq",
+  "modified": "2026-09-10T03:50:32.291130613Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

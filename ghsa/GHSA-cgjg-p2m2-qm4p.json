@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-14573",
+    "GO-2026-4523"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-cgjg-p2m2-qm4p",
+  "modified": "2026-04-01T17:35:38.201280Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

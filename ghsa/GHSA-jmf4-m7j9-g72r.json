@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44937",
+    "GO-2026-5874"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jmf4-m7j9-g72r",
+  "modified": "2026-07-07T16:11:11.630238944Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

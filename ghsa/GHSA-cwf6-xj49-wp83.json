@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-29018",
+    "GO-2023-1721"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cwf6-xj49-wp83",
+  "modified": "2024-08-20T20:58:42.485790Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

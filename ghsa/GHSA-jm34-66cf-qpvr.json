@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2026-41282",
+    "CVE-2026-41645",
+    "GO-2026-5473"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jm34-66cf-qpvr",
+  "modified": "2026-07-08T08:26:19.015298611Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

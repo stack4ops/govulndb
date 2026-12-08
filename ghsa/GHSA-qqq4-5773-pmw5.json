@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-45152",
+    "GO-2026-5590"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qqq4-5773-pmw5",
+  "modified": "2026-07-08T08:14:40.188222828Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

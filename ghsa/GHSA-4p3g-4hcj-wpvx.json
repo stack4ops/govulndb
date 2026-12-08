@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54735",
+    "GO-2026-6139"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-4p3g-4hcj-wpvx",
+  "modified": "2026-08-18T17:23:47.704399899Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

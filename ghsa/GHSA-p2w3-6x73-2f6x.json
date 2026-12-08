@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-73087",
+    "GO-2026-6440"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-p2w3-6x73-2f6x",
+  "modified": "2026-09-10T15:25:38.174100153Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

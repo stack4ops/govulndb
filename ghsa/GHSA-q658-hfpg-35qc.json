@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-29061",
+    "GO-2026-4626"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q658-hfpg-35qc",
+  "modified": "2026-03-23T04:56:08.870761058Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

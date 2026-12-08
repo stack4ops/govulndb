@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-40893",
+    "GO-2026-5162"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-62p3-hvxx-fxg4",
+  "modified": "2026-06-25T18:56:20.819995944Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

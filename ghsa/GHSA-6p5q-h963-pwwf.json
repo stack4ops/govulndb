@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2022-45786",
+    "GO-2024-2587",
+    "PYSEC-2026-769"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6p5q-h963-pwwf",
+  "modified": "2026-07-07T11:56:24.225778346Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

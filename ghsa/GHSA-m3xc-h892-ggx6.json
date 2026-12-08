@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44740",
+    "GO-2026-5490"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m3xc-h892-ggx6",
+  "modified": "2026-09-10T03:50:55.263613118Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

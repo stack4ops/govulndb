@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-45387",
+    "GO-2024-3358"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vq94-9pfv-ccqr",
+  "modified": "2025-02-11T19:06:05Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

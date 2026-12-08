@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-1002101",
+    "GO-2022-0886"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wqwf-x5cj-rg56",
+  "modified": "2026-09-10T03:49:12.302247702Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

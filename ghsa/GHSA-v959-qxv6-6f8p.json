@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-67495",
+    "GO-2025-4213"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v959-qxv6-6f8p",
+  "modified": "2025-12-15T19:55:55.625773Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

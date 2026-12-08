@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-41088",
+    "GO-2022-0937"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fpv6-f8jw-rc3r",
+  "modified": "2026-07-08T06:29:05.968183320Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

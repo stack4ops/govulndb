@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-23391",
+    "GO-2025-3586"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-8p83-cpfg-fj3g",
+  "modified": "2026-09-10T03:50:23.676071682Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

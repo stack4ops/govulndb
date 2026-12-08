@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2024-37032",
+    "GO-2024-2901"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8hqg-whrw-pv92",
+  "modified": "2026-09-10T03:50:13.660547949Z",
+  "severity": []
+}

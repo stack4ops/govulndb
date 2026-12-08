@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2025-55190",
+    "CVE-2025-55190",
+    "GO-2025-3934"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-786q-9hcg-v9ff",
+  "modified": "2026-09-10T03:50:27.961139589Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

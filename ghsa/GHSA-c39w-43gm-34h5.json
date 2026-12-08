@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-52813",
+    "GO-2026-5305"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-c39w-43gm-34h5",
+  "modified": "2026-07-21T13:45:26.578475386Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-18900",
+    "GO-2026-4303"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-8q4v-35v6-g8wr",
+  "modified": "2026-02-03T03:02:11.152038Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

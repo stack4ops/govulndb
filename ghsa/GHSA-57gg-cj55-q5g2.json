@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2020-25816",
+    "CVE-2020-25816",
+    "GO-2024-2514"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-57gg-cj55-q5g2",
+  "modified": "2026-02-03T03:17:02.043754Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

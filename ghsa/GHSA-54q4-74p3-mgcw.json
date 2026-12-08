@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-38867"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-54q4-74p3-mgcw",
+  "modified": "2025-04-01T23:07:41Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-84304",
+    "GO-2026-6348"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vp52-pcj8-j9qc",
+  "modified": "2026-09-15T19:10:44.560975305Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

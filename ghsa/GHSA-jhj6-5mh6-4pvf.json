@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-26213",
+    "GO-2022-0903"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jhj6-5mh6-4pvf",
+  "modified": "2026-07-08T06:00:51.263293476Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

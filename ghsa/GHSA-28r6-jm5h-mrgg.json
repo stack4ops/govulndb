@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2021-30080",
+    "GO-2022-0572"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-28r6-jm5h-mrgg",
+  "modified": "2023-11-08T04:05:44.494897Z",
+  "severity": []
+}

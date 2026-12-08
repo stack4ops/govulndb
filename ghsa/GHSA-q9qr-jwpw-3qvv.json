@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-15005",
+    "GO-2020-0045"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q9qr-jwpw-3qvv",
+  "modified": "2024-05-20T19:42:50Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

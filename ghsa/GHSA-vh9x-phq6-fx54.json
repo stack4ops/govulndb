@@ -1,0 +1,14 @@
+{
+  "aliases": [],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-vh9x-phq6-fx54",
+  "modified": "2025-08-06T22:09:08Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

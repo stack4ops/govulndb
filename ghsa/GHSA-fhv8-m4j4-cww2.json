@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2022-38183",
+    "CVE-2022-38183",
+    "GO-2024-2769"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fhv8-m4j4-cww2",
+  "modified": "2024-09-06T21:37:24Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

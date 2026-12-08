@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-32254",
+    "GO-2026-4724"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-phqm-jgc3-qf8g",
+  "modified": "2026-03-30T14:01:29Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

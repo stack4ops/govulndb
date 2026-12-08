@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "A-299477569",
+    "ASB-A-299477569",
+    "CVE-2023-4863",
+    "CVE-2023-5129",
+    "PYSEC-2026-1794",
+    "RUSTSEC-2023-0060",
+    "RUSTSEC-2023-0061"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-j7hp-h8jx-5ppr",
+  "modified": "2026-09-10T03:50:01.877717636Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

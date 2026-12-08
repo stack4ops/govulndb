@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-31836",
+    "GO-2022-0569"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-95f9-94vc-665h",
+  "modified": "2026-07-08T06:27:57.223872458Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

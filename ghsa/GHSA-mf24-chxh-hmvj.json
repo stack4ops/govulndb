@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-envoy-gateway-2025-25294",
+    "CVE-2025-25294",
+    "GO-2025-3504"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mf24-chxh-hmvj",
+  "modified": "2026-09-10T03:50:56.848559841Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

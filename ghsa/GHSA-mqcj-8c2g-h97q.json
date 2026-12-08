@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-11777",
+    "GO-2025-4122"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-mqcj-8c2g-h97q",
+  "modified": "2025-11-17T19:58:25.974125Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

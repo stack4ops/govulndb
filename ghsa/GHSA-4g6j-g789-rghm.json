@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-48119",
+    "GO-2026-5119"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4g6j-g789-rghm",
+  "modified": "2026-08-11T20:51:14.550659643Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

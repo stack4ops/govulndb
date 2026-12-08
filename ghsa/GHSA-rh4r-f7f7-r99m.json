@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-29193",
+    "GO-2024-3053"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rh4r-f7f7-r99m",
+  "modified": "2024-08-06T23:12:04.912115Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

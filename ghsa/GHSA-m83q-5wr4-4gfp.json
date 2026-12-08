@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-30915",
+    "GO-2026-4697"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m83q-5wr4-4gfp",
+  "modified": "2026-03-24T21:16:21.075212Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

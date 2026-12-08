@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-68586",
+    "GO-2026-6379"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-36v8-mpjm-8j5r",
+  "modified": "2026-09-10T15:25:41.235385903Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

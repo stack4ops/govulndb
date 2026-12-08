@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-28105",
+    "GO-2023-1640"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5g39-ppwg-6xx8",
+  "modified": "2023-11-08T04:12:08.557968Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

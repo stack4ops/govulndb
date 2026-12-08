@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-27195",
+    "GO-2022-0806"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-77cr-6gr8-7rr9",
+  "modified": "2024-08-21T15:58:55.006392Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

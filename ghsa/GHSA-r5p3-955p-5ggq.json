@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-kyverno-2025-47281",
+    "CVE-2025-47281",
+    "GO-2025-3823"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-r5p3-955p-5ggq",
+  "modified": "2026-09-10T03:50:26.306794718Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

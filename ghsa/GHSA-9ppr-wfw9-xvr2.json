@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2026-6906"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9ppr-wfw9-xvr2",
+  "modified": "2026-11-05T23:26:18.986677302Z",
+  "severity": []
+}

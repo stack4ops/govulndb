@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-grafana-2020-13430",
+    "CVE-2020-13430",
+    "GO-2024-2515"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7m2x-qhrq-rp8h",
+  "modified": "2026-09-10T03:49:38.196956098Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

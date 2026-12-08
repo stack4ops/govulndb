@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "CVE-2023-51651",
+    "CVE-2025-69820",
+    "GHSA-557v-xcg6-rm5m",
+    "GO-2026-4390"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-73jg-4qh6-3f4g",
+  "modified": "2026-02-04T07:36:06.785913Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

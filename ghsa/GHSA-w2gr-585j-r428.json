@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-0528",
+    "GO-2026-4360"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w2gr-585j-r428",
+  "modified": "2026-09-10T03:50:59.278322832Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

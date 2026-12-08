@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-69083",
+    "GO-2026-6374"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-fph3-ghq9-vw66",
+  "modified": "2026-09-10T15:25:36.094529025Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

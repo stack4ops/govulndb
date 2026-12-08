@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-48057",
+    "GO-2024-3253"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-ghx4-cgxw-7h9p",
+  "modified": "2025-03-20T23:22:35Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

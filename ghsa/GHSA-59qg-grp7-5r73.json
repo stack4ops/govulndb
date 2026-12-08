@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-11091",
+    "GO-2022-0794"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-59qg-grp7-5r73",
+  "modified": "2026-07-08T05:59:40.255304971Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

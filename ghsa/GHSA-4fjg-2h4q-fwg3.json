@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-64653",
+    "GO-2026-6765"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-4fjg-2h4q-fwg3",
+  "modified": "2026-10-19T21:40:57.702450779Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

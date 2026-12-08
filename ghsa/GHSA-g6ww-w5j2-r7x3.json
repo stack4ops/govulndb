@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "CVE-2026-46695",
+    "GO-2026-5392",
+    "PYSEC-2026-299",
+    "RUSTSEC-2026-0147"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-g6ww-w5j2-r7x3",
+  "modified": "2026-09-10T03:50:46.970721351Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

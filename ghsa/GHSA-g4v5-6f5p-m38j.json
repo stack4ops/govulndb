@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-25196",
+    "GO-2025-3470"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g4v5-6f5p-m38j",
+  "modified": "2026-09-10T03:50:06.210425557Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

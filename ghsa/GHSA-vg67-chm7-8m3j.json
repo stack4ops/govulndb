@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-mattermost-2024-41144",
+    "CVE-2024-41144",
+    "GO-2024-3023"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vg67-chm7-8m3j",
+  "modified": "2025-07-09T17:51:06Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-18893",
+    "GO-2026-4296"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-887v-xh2x-47cm",
+  "modified": "2026-02-03T03:02:37.891050Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

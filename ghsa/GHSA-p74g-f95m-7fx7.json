@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-63197",
+    "GO-2026-6944"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p74g-f95m-7fx7",
+  "modified": "2026-11-23T20:41:00.205930009Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

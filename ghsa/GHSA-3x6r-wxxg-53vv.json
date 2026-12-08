@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-rclone-2026-79778",
+    "CVE-2026-79778",
+    "GO-2026-6183"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3x6r-wxxg-53vv",
+  "modified": "2026-09-25T14:25:57.527644556Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

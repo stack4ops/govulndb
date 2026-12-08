@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2021-4239",
+    "GHSA-g9mp-8g3h-3c5c",
+    "GO-2022-0425"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6cr6-fmvc-vw2p",
+  "modified": "2023-11-08T04:07:06.025033Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

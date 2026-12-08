@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-41052",
+    "GO-2026-5876"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vx8h-4prv-g744",
+  "modified": "2026-09-10T03:51:12.316516983Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

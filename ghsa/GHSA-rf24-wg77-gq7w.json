@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-58430",
+    "GO-2025-3943"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rf24-wg77-gq7w",
+  "modified": "2026-09-10T03:50:28.721474220Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

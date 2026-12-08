@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "CVE-2021-42248",
+    "CVE-2021-42836",
+    "GHSA-c9gm-7rfj-8w5h",
+    "GO-2021-0265"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-ppj4-34rq-v8j9",
+  "modified": "2024-05-20T20:41:04Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

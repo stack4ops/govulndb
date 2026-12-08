@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2021-32546",
+    "GO-2022-0471"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-56j7-2pm8-rgmx",
+  "modified": "2026-07-08T06:27:32.376981629Z",
+  "severity": []
+}

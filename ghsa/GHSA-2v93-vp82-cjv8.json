@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-6863",
+    "GO-2026-4997"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2v93-vp82-cjv8",
+  "modified": "2026-05-20T19:41:21.887333964Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

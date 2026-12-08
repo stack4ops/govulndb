@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-64865",
+    "GO-2026-6243"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j6gc-4893-qwmp",
+  "modified": "2026-08-18T15:11:00.903177226Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2025-3371"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2r2v-9pf8-6342",
+  "modified": "2025-01-08T19:42:21.896344Z",
+  "severity": []
+}

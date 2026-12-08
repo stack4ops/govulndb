@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-35594",
+    "GO-2026-5276"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-96q5-xm3p-7m84",
+  "modified": "2026-07-21T13:55:25Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "aliases": [],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-433w-mm6h-rv9p",
+  "modified": "2021-05-21T20:47:30Z",
+  "severity": []
+}

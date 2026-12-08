@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-39345"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-7gc4-r5jr-9hxv",
+  "modified": "2023-11-08T04:10:19.434789Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-8564",
+    "GO-2021-0066"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8mjg-8c8g-6h85",
+  "modified": "2026-09-10T03:49:56.750201463Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

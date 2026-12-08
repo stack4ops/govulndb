@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2024-2660",
+    "CVE-2024-2660",
+    "GO-2024-2690"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j2rp-gmqv-frhv",
+  "modified": "2026-09-10T03:50:11.377952058Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

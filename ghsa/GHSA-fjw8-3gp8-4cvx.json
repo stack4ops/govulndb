@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-35185",
+    "GO-2024-2864"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fjw8-3gp8-4cvx",
+  "modified": "2026-09-10T03:50:13.778699329Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

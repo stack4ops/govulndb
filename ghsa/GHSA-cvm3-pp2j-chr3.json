@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-grafana-2023-2183",
+    "CVE-2023-2183"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cvm3-pp2j-chr3",
+  "modified": "2026-08-07T08:12:25.363014085Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

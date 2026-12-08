@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-25151",
+    "GO-2023-1546"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5r5m-65gx-7vrh",
+  "modified": "2026-02-04T04:31:19.108693Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

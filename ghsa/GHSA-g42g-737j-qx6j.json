@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-25735",
+    "GO-2022-0907"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g42g-737j-qx6j",
+  "modified": "2026-09-10T03:49:26.789295488Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

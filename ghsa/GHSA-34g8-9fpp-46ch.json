@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-2456",
+    "GO-2026-4726"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-34g8-9fpp-46ch",
+  "modified": "2026-03-26T21:11:03.241919Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

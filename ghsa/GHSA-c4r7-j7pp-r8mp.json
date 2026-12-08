@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-4858",
+    "GO-2026-5311"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c4r7-j7pp-r8mp",
+  "modified": "2026-06-25T19:56:31.636644526Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

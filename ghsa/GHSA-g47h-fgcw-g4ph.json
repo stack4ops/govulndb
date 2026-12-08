@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-26131"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g47h-fgcw-g4ph",
+  "modified": "2023-11-08T04:11:59.253746Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

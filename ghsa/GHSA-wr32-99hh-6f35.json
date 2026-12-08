@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44015",
+    "GO-2026-5719"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wr32-99hh-6f35",
+  "modified": "2026-06-25T23:11:21.932251359Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

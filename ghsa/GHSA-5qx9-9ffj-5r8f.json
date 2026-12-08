@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-4198",
+    "GO-2024-2794"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-5qx9-9ffj-5r8f",
+  "modified": "2024-06-05T16:43:09.574277Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

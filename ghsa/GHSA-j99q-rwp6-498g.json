@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2019-1000002"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j99q-rwp6-498g",
+  "modified": "2024-04-24T21:11:37.594999Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

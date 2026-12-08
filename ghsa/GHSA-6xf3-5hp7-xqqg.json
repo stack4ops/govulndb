@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-36633"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6xf3-5hp7-xqqg",
+  "modified": "2026-08-07T08:12:02.121526161Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

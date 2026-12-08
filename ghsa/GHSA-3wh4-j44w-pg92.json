@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-etcd-2026-59818",
+    "CVE-2026-59818",
+    "GO-2026-7032"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3wh4-j44w-pg92",
+  "modified": "2026-12-04T21:40:58.225858Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

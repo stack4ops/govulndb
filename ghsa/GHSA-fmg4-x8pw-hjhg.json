@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-25124",
+    "GO-2024-2574"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-fmg4-x8pw-hjhg",
+  "modified": "2026-09-10T03:50:06.174510650Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

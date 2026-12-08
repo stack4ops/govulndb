@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2026-58427",
+    "GO-2026-6068"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-prr9-9mp4-5gp2",
+  "modified": "2026-07-27T17:11:26.416319761Z",
+  "severity": []
+}

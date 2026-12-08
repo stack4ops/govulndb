@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2015-9258"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-785h-hrf7-gqxc",
+  "modified": "2023-11-08T03:58:04.742081Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

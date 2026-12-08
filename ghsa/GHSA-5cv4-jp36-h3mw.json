@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25680",
+    "GO-2026-5028"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5cv4-jp36-h3mw",
+  "modified": "2026-09-10T03:50:45.494180024Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

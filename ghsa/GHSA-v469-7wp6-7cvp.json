@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-20051",
+    "GO-2025-3483"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-v469-7wp6-7cvp",
+  "modified": "2026-09-10T03:50:06.156738497Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

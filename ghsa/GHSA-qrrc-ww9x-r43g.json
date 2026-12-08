@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-13401"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qrrc-ww9x-r43g",
+  "modified": "2026-09-10T03:49:12.876642721Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

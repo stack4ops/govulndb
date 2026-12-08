@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-3910",
+    "GO-2022-0251"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5mxh-2qfv-4g7j",
+  "modified": "2026-07-08T06:28:34.724197298Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

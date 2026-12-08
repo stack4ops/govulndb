@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-3495",
+    "GO-2026-5484"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-jx93-pf6x-874r",
+  "modified": "2026-06-25T23:11:43.451423152Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

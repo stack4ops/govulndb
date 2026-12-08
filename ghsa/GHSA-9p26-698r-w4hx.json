@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-23650",
+    "GO-2024-2492"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9p26-698r-w4hx",
+  "modified": "2026-09-10T03:50:09.287781416Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

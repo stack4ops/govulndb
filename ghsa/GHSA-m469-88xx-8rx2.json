@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2026-91973",
+    "GO-2026-6737"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m469-88xx-8rx2",
+  "modified": "2026-10-19T21:40:52.604317649Z",
+  "severity": []
+}

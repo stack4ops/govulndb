@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-33433",
+    "GO-2026-4893"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qr99-7898-vr7c",
+  "modified": "2026-11-04T03:30:49.498938212Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

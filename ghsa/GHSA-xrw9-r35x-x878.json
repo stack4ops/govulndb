@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64102",
+    "GO-2025-4085"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xrw9-r35x-x878",
+  "modified": "2025-11-05T22:13:38Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

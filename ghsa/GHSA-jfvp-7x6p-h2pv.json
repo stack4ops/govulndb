@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-45310",
+    "GO-2024-3110"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jfvp-7x6p-h2pv",
+  "modified": "2026-09-10T03:50:18.280094459Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N/U:Green",
+      "type": "CVSS_V4"
+    }
+  ]
+}

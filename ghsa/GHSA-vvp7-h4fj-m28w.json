@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54910",
+    "GO-2026-6164"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vvp7-h4fj-m28w",
+  "modified": "2026-08-18T15:10:36.003910155Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

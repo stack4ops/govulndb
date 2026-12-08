@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-consul-2022-3920",
+    "CVE-2022-3920",
+    "GO-2022-1121"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-gw2g-hhc9-wgjh",
+  "modified": "2026-08-07T08:12:08.909249277Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

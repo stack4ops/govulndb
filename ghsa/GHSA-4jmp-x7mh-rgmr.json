@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2025-4236"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4jmp-x7mh-rgmr",
+  "modified": "2026-02-03T03:11:20.351706Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

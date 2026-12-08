@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-48058",
+    "GO-2026-5635"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rqfj-vv8r-xhqc",
+  "modified": "2026-06-25T23:11:33.882828317Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

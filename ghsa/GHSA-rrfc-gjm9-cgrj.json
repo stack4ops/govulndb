@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-128086",
+    "GO-2026-6975"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rrfc-gjm9-cgrj",
+  "modified": "2026-11-23T20:41:17.728731609Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

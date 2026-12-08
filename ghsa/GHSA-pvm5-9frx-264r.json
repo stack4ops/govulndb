@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-23511",
+    "GO-2026-4319"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pvm5-9frx-264r",
+  "modified": "2026-02-03T03:11:30.555128Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

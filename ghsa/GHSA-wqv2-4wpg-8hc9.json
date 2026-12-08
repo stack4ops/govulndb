@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-67713",
+    "GO-2025-4226"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wqv2-4wpg-8hc9",
+  "modified": "2026-02-03T03:13:25.528520Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

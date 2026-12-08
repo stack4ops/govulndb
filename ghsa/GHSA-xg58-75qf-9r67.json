@@ -1,0 +1,24 @@
+{
+  "aliases": [
+    "BIT-cilium-2024-52529",
+    "BIT-cilium-operator-2024-52529",
+    "BIT-hubble-relay-2024-52529",
+    "CVE-2024-52529",
+    "GO-2024-3290"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xg58-75qf-9r67",
+  "modified": "2026-09-10T03:50:21.162948314Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

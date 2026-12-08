@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-27946",
+    "GO-2026-4572"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-282g-fhmx-xf54",
+  "modified": "2026-03-31T19:04:50.583120Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:H/VA:N/SC:N/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

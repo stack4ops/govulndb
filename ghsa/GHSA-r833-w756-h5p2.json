@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-mattermost-2024-24776",
+    "CVE-2024-24776",
+    "GO-2024-2566"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-r833-w756-h5p2",
+  "modified": "2026-09-10T03:50:09.897249396Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

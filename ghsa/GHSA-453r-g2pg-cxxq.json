@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33898",
+    "GO-2026-4879"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-453r-g2pg-cxxq",
+  "modified": "2026-04-07T15:26:28.252165301Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

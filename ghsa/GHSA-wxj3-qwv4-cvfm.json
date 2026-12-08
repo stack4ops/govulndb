@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2014-3499",
+    "GO-2022-0752"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wxj3-qwv4-cvfm",
+  "modified": "2026-09-10T03:49:12.296547815Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-consul-2025-11375",
+    "CVE-2025-11375",
+    "GO-2025-4082"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qh7p-pfq3-677h",
+  "modified": "2026-09-10T03:50:30.281632858Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-0743",
+    "GO-2023-1551"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-hjmr-xm25-36mh",
+  "modified": "2024-08-20T20:58:44.149086Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

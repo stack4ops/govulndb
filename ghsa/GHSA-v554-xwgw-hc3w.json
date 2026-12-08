@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-31216",
+    "GO-2024-2859"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v554-xwgw-hc3w",
+  "modified": "2026-09-10T03:50:14.284296687Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

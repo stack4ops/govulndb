@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-47930",
+    "GO-2023-1867"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c58h-qv6g-fw74",
+  "modified": "2025-02-05T20:27:15.746663Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

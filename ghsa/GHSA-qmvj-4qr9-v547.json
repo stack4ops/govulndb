@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-48713",
+    "GO-2023-2355"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qmvj-4qr9-v547",
+  "modified": "2026-09-10T03:49:59.069796292Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

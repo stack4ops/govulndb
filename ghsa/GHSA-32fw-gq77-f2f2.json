@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-10543",
+    "GO-2025-4173"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-32fw-gq77-f2f2",
+  "modified": "2026-09-10T03:50:31.188557268Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

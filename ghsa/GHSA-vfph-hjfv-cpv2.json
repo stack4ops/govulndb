@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-21500",
+    "GO-2024-2563"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vfph-hjfv-cpv2",
+  "modified": "2025-04-04T02:09:09Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

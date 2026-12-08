@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-24904",
+    "GO-2022-0453"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6gcg-hp2x-q54h",
+  "modified": "2026-10-21T03:11:56.153993529Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

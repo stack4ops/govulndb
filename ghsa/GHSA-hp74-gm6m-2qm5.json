@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-6117"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hp74-gm6m-2qm5",
+  "modified": "2026-08-18T15:11:06.468409585Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

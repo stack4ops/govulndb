@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-harbor-2022-31666",
+    "CVE-2022-31666",
+    "GHSA-8hwq-5f22-jfr3"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jf8p-3vjh-pq94",
+  "modified": "2026-01-26T17:41:15.796723Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

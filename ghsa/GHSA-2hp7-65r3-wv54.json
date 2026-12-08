@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42072",
+    "GO-2026-4967"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-2hp7-65r3-wv54",
+  "modified": "2026-05-20T19:41:02.281478581Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

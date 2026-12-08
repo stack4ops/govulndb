@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-27191",
+    "GO-2021-0356"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8c26-wmh5-6g9v",
+  "modified": "2026-09-10T03:49:17.302487297Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-76216",
+    "GO-2026-6711"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-32r8-5843-4qw2",
+  "modified": "2026-10-27T15:30:05.146149430Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

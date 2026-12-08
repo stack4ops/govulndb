@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-consul-2020-25201",
+    "CVE-2020-25201",
+    "GO-2024-2501"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-496g-fr33-whrf",
+  "modified": "2024-06-28T15:58:43.348611Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

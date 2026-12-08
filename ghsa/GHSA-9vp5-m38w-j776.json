@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-helm-2020-15184",
+    "CVE-2020-15184"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-9vp5-m38w-j776",
+  "modified": "2026-07-08T06:28:46.803089698Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

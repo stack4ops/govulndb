@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-kyverno-2026-54523",
+    "CVE-2026-54523",
+    "GO-2026-6296"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-79gf-7frw-68m9",
+  "modified": "2026-09-02T16:25:25.401393892Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

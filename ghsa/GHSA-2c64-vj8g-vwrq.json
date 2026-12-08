@@ -1,0 +1,13 @@
+{
+  "aliases": [
+    "CVE-2020-26892",
+    "GHSA-4w5x-x539-ppf5",
+    "GO-2022-0380"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2c64-vj8g-vwrq",
+  "modified": "2026-09-10T03:49:04.052350741Z",
+  "severity": []
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-helm-2025-53547",
+    "CVE-2025-53547",
+    "GO-2025-3802"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-557j-xg8c-q2mm",
+  "modified": "2026-09-10T03:50:25.790911761Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:L/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

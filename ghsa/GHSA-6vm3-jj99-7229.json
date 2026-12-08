@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-36567",
+    "GO-2020-0001"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6vm3-jj99-7229",
+  "modified": "2023-11-08T04:03:47.851512Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-helm-2022-23526",
+    "CVE-2022-23526",
+    "GO-2022-1166"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-67fx-wx78-jx33",
+  "modified": "2026-09-10T03:49:47.242658437Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

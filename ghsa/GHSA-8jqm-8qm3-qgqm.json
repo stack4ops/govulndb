@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-65754",
+    "GO-2025-4228"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8jqm-8qm3-qgqm",
+  "modified": "2025-12-18T01:13:00.305583Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

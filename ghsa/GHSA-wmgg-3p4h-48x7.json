@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-50545",
+    "GO-2026-5860"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-wmgg-3p4h-48x7",
+  "modified": "2026-07-07T16:11:33.573468424Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

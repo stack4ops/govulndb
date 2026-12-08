@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-48089",
+    "GO-2026-5183"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6p54-fw2f-q7gf",
+  "modified": "2026-07-15T22:00:51.113908047Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-62371",
+    "GO-2026-6557"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5jpj-293f-rhvj",
+  "modified": "2026-10-01T20:56:02.595070677Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

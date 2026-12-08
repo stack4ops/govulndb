@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41413",
+    "GO-2026-5363"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fgw5-hp8f-xfhc",
+  "modified": "2026-09-10T03:50:44.188184094Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

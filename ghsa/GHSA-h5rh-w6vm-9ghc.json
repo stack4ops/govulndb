@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-grafana-2021-27358",
+    "CVE-2021-27358"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h5rh-w6vm-9ghc",
+  "modified": "2023-12-06T01:00:59.198319Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H/E:U/RL:O/RC:R",
+      "type": "CVSS_V3"
+    }
+  ]
+}

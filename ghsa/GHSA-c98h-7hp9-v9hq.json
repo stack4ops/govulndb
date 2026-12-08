@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-29781",
+    "GO-2025-3530"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c98h-7hp9-v9hq",
+  "modified": "2025-03-19T14:59:19Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

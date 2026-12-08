@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-14040",
+    "GO-2020-0015"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5rcv-m4m3-hfh7",
+  "modified": "2026-09-10T03:49:04.603920760Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C",
+      "type": "CVSS_V3"
+    }
+  ]
+}

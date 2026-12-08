@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-25614",
+    "GO-2020-0048"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-93m7-c69f-5cfj",
+  "modified": "2025-01-22T16:56:37Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

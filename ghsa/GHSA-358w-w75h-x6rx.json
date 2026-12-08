@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-119299",
+    "GO-2026-6963"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-358w-w75h-x6rx",
+  "modified": "2026-11-23T20:40:55.552562199Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

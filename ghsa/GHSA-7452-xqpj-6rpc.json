@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-21284"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7452-xqpj-6rpc",
+  "modified": "2026-09-10T03:50:09.391693398Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41589",
+    "GO-2026-5762"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-xjvp-7243-rg9h",
+  "modified": "2026-07-07T20:41:06.510082917Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

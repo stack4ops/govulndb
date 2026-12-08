@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-oras-2021-21272",
+    "CVE-2021-21272",
+    "GO-2021-0099"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-g5v4-5x39-vwhx",
+  "modified": "2026-07-08T06:29:37.803578339Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

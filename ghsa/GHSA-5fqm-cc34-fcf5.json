@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-49447",
+    "GO-2026-6124"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5fqm-cc34-fcf5",
+  "modified": "2026-08-18T15:10:38.461871128Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

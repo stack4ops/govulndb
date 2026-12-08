@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-25153",
+    "GO-2023-1573"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-259w-8hf6-59c2",
+  "modified": "2026-09-10T03:49:51.797164372Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

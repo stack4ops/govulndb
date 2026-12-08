@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-30465",
+    "GO-2022-0914"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c3xm-pvg7-gh7r",
+  "modified": "2026-09-10T03:49:14.427758087Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

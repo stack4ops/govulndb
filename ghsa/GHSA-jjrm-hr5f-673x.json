@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-47680",
+    "GO-2026-5472"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jjrm-hr5f-673x",
+  "modified": "2026-06-25T23:11:27.075607265Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

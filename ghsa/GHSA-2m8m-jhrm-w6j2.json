@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-rclone-2026-71312",
+    "CVE-2026-71312",
+    "GO-2026-6182"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2m8m-jhrm-w6j2",
+  "modified": "2026-09-10T03:50:53.207011634Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

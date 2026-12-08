@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2021-23409",
+    "GO-2022-0233",
+    "SNYK-GOLANG-GITHUBCOMPIRESGOPROXYPROTO-1316439"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xcf7-q56x-78gh",
+  "modified": "2026-09-10T03:49:15.401177543Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

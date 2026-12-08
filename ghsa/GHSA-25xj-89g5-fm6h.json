@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2020-13223",
+    "CVE-2020-13223",
+    "GO-2022-0778"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-25xj-89g5-fm6h",
+  "modified": "2024-08-21T15:58:39.386970Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

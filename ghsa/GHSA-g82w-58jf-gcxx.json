@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-2878",
+    "GO-2023-1793"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g82w-58jf-gcxx",
+  "modified": "2026-09-10T03:50:01.375515981Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

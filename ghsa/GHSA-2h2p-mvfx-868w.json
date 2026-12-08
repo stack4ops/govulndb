@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-30869",
+    "GO-2026-4646"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-2h2p-mvfx-868w",
+  "modified": "2026-11-05T21:30:06.057043416Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

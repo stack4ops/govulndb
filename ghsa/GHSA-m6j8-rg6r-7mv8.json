@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26315",
+    "GO-2026-4511"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m6j8-rg6r-7mv8",
+  "modified": "2026-02-28T06:26:19.014657Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

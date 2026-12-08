@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44454",
+    "GO-2026-5897"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m3cr-vc2j-pm27",
+  "modified": "2026-07-07T22:30:08.797646616Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

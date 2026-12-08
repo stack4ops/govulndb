@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-23266",
+    "GO-2025-3992"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vmg3-7v43-9g23",
+  "modified": "2026-09-10T03:50:26.440568337Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

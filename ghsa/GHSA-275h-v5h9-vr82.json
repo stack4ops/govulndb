@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-59832",
+    "GO-2026-6350"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-275h-v5h9-vr82",
+  "modified": "2026-09-10T15:25:57.076834034Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

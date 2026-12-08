@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-envoy-2025-64763",
+    "CVE-2025-64763"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-rj35-4m94-77jh",
+  "modified": "2025-12-10T20:19:27.162055Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

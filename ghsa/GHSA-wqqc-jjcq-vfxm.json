@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54787",
+    "GO-2026-6162"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-wqqc-jjcq-vfxm",
+  "modified": "2026-09-10T03:51:12.439713893Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

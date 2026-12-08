@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-22772",
+    "GO-2026-4311"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-59jp-pj84-45mr",
+  "modified": "2026-09-10T03:49:54.317822040Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

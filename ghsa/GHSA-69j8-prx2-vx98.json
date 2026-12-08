@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-9072",
+    "GO-2025-3958"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-69j8-prx2-vx98",
+  "modified": "2025-09-17T17:42:12.586718Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

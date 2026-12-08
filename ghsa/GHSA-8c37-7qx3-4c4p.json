@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2023-2003"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8c37-7qx3-4c4p",
+  "modified": "2023-11-08T04:17:17.732837Z",
+  "severity": []
+}

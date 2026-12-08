@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-24883",
+    "GO-2025-3436"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q26p-9cq4-7fc2",
+  "modified": "2025-03-17T20:25:21Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

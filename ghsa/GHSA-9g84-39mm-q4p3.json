@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-grafana-2026-9029",
+    "CVE-2026-9029",
+    "GO-2026-6542"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9g84-39mm-q4p3",
+  "modified": "2026-09-28T17:11:22.953655555Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

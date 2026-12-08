@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33542",
+    "GO-2026-4882"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p8mm-23gg-jc9r",
+  "modified": "2026-04-07T15:26:06.082527627Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:P/VC:L/VI:H/VA:N/SC:H/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

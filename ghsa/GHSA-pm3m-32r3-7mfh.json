@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2024-2529"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-pm3m-32r3-7mfh",
+  "modified": "2026-09-10T03:50:06.341542957Z",
+  "severity": []
+}

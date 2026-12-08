@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41070",
+    "GO-2026-4963"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-246w-jgmq-88fg",
+  "modified": "2026-05-20T19:41:27.183534498Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

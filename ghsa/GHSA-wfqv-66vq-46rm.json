@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-cosign-2026-24122",
+    "CVE-2026-24122",
+    "GO-2026-4529"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-wfqv-66vq-46rm",
+  "modified": "2026-09-10T03:50:36.127642021Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

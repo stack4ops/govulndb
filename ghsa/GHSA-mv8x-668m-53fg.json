@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-36061",
+    "GO-2022-0971"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-mv8x-668m-53fg",
+  "modified": "2024-08-21T16:28:51.829529Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

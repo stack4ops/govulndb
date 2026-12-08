@@ -1,0 +1,23 @@
+{
+  "aliases": [
+    "BIT-cilium-2023-27593",
+    "BIT-cilium-operator-2023-27593",
+    "BIT-cilium-proxy-2023-27593",
+    "BIT-hubble-2023-27593",
+    "BIT-hubble-relay-2023-27593",
+    "BIT-hubble-ui-2023-27593",
+    "BIT-hubble-ui-backend-2023-27593",
+    "CVE-2023-27593"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4hc4-pgfx-3mrx",
+  "modified": "2026-09-10T03:49:52.397237390Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

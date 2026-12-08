@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42931",
+    "GO-2026-6082"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wwqq-x6w4-frm2",
+  "modified": "2026-07-27T17:11:37.178615816Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-48824",
+    "GO-2026-5868"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-28pq-6qxg-wg5r",
+  "modified": "2026-09-02T23:45:04.673745920Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

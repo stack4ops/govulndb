@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-1412",
+    "GO-2025-3482"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-rhvr-6w8c-6v7w",
+  "modified": "2026-09-10T03:50:06.204876244Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

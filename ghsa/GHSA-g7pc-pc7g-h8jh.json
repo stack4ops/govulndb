@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-27587",
+    "GO-2026-4538"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-g7pc-pc7g-h8jh",
+  "modified": "2026-02-27T19:53:17Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

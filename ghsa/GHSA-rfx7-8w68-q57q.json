@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-etcd-2026-33343",
+    "CVE-2026-33343",
+    "GO-2026-4808"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-rfx7-8w68-q57q",
+  "modified": "2026-09-10T03:50:40.913985532Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

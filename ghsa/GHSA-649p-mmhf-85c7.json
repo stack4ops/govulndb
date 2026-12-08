@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-27775",
+    "GO-2026-6043"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-649p-mmhf-85c7",
+  "modified": "2026-07-22T21:11:38.274605989Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

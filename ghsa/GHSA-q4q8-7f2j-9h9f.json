@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33945",
+    "GO-2026-4884"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-q4q8-7f2j-9h9f",
+  "modified": "2026-04-07T15:26:03.054312124Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

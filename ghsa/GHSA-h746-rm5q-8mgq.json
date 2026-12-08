@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-27098"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h746-rm5q-8mgq",
+  "modified": "2026-07-08T06:27:37.241138883Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

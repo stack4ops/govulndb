@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-grafana-2026-21727",
+    "CVE-2026-21727",
+    "GO-2026-6664"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-p5x9-j974-rpfp",
+  "modified": "2026-10-07T17:55:45.029966249Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

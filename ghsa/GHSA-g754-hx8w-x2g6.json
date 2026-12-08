@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64702",
+    "GO-2025-4233"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g754-hx8w-x2g6",
+  "modified": "2026-09-10T03:50:31.947832636Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-17143",
+    "GO-2022-0193"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fcf9-6fv2-fc5v",
+  "modified": "2024-05-20T21:13:50Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

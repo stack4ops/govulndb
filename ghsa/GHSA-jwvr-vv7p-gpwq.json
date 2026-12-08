@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-36784"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jwvr-vv7p-gpwq",
+  "modified": "2023-11-08T04:06:16.365906Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

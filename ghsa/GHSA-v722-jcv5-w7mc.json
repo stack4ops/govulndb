@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-nats-2026-33216",
+    "CVE-2026-33216",
+    "GO-2026-4836"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v722-jcv5-w7mc",
+  "modified": "2026-09-10T03:50:41.122886353Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

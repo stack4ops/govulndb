@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-47865"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jj46-9cgh-qmfx",
+  "modified": "2026-09-10T03:50:04.187881571Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

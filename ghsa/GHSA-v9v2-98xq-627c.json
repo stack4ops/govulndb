@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-104129",
+    "GO-2026-7020"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v9v2-98xq-627c",
+  "modified": "2026-11-23T20:40:45.638416907Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

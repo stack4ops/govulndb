@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64186",
+    "GO-2025-4112"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-88h9-77c7-p6w4",
+  "modified": "2025-11-18T17:00:18Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

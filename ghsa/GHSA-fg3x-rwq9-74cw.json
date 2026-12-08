@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-15192",
+    "GO-2023-1971"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fg3x-rwq9-74cw",
+  "modified": "2024-08-20T20:58:59.950100Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

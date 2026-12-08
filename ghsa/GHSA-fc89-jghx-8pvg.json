@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-24376",
+    "GO-2025-3434"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fc89-jghx-8pvg",
+  "modified": "2025-02-05T16:23:59Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-32175"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mwwc-3jv2-62j3",
+  "modified": "2026-09-10T03:49:49.829856085Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

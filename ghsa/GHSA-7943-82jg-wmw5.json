@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-31105",
+    "GO-2022-0518"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7943-82jg-wmw5",
+  "modified": "2024-08-21T15:26:42.711238Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

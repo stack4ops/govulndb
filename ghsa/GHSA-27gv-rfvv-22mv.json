@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-77407",
+    "GO-2026-6491"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-27gv-rfvv-22mv",
+  "modified": "2026-10-01T20:56:19.368951740Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:H/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

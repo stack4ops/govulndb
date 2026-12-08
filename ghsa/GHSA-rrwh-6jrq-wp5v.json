@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54061",
+    "GO-2026-6261"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-rrwh-6jrq-wp5v",
+  "modified": "2026-09-10T03:50:54.080383730Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

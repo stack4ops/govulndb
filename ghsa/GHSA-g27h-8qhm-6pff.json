@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-107220",
+    "GO-2026-6680"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g27h-8qhm-6pff",
+  "modified": "2026-11-05T23:26:10.486510397Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

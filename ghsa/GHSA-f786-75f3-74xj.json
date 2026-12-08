@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-13425",
+    "GO-2025-4149"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-f786-75f3-74xj",
+  "modified": "2025-11-27T08:53:08.761074Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:L/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

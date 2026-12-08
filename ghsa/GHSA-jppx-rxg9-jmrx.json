@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-39833",
+    "GO-2026-5005"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-jppx-rxg9-jmrx",
+  "modified": "2026-09-10T03:50:50.029914620Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-88983",
+    "GO-2026-6953"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f7vj-6669-qvv4",
+  "modified": "2026-11-23T20:41:23.157741509Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

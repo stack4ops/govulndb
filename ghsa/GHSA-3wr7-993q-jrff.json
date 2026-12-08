@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-114101",
+    "GO-2026-6691"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3wr7-993q-jrff",
+  "modified": "2026-10-21T10:57:00.041974308Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

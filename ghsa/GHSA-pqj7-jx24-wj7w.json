@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-29195"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pqj7-jx24-wj7w",
+  "modified": "2026-09-10T03:49:53.749637766Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

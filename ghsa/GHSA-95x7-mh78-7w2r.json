@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-39340",
+    "GO-2022-1079"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-95x7-mh78-7w2r",
+  "modified": "2024-08-21T16:28:43.570404Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

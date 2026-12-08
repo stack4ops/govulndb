@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-45287",
+    "GO-2026-5281"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-995v-fvrw-c78m",
+  "modified": "2026-07-15T22:00:51.114132588Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

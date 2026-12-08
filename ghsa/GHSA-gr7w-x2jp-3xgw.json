@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-21246",
+    "GO-2020-0043"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-gr7w-x2jp-3xgw",
+  "modified": "2023-11-08T04:00:14.482973Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

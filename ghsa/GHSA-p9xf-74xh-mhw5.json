@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-37477",
+    "GO-2023-1940"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p9xf-74xh-mhw5",
+  "modified": "2026-09-10T03:50:02.557642476Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

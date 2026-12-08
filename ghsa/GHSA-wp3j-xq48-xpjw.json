@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-9566",
+    "GO-2025-3935"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wp3j-xq48-xpjw",
+  "modified": "2026-11-03T06:45:11.327472346Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

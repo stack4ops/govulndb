@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-39831",
+    "GO-2026-5019"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-89gr-r52h-f8rx",
+  "modified": "2026-09-10T03:50:48.773810556Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

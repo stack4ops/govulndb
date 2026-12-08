@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-24337",
+    "GO-2025-3410"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3qc3-mx6x-267h",
+  "modified": "2025-01-28T15:41:55.693032Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

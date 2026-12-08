@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-29810",
+    "GO-2022-0438"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-27rq-4943-qcwp",
+  "modified": "2023-11-08T04:09:14.685218Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

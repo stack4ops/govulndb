@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-29049",
+    "GO-2026-4588"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7rp8-r62p-q6wc",
+  "modified": "2026-09-10T03:50:38.011471701Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

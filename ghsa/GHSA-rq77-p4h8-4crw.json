@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-24358",
+    "GO-2025-3607"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rq77-p4h8-4crw",
+  "modified": "2026-09-10T03:50:24.038698025Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

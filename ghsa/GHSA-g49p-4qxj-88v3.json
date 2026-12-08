@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44522",
+    "GO-2026-5389"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-g49p-4qxj-88v3",
+  "modified": "2026-06-25T19:56:37.951401875Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

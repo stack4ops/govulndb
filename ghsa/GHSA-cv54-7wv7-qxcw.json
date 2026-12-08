@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-23850",
+    "GO-2026-4347"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cv54-7wv7-qxcw",
+  "modified": "2026-02-03T22:40:58.962376Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

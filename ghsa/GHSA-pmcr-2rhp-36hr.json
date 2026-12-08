@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2022-23857",
+    "GO-2022-0302"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pmcr-2rhp-36hr",
+  "modified": "2024-08-21T14:56:53.658175Z",
+  "severity": []
+}

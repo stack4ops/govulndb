@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-27651",
+    "GO-2022-0417"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c3g4-w6cv-6v7h",
+  "modified": "2026-09-10T03:49:18.981463332Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-45570",
+    "GO-2026-5496"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-m7cr-m3pv-hgrp",
+  "modified": "2026-09-10T03:51:06.296955929Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

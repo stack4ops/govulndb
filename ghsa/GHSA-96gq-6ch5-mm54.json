@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-4698"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-96gq-6ch5-mm54",
+  "modified": "2023-11-08T04:13:43.767732Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

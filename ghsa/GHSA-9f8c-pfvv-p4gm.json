@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2021-3382",
+    "CVE-2021-3382",
+    "GO-2024-2757"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9f8c-pfvv-p4gm",
+  "modified": "2024-06-04T16:56:35.313367Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

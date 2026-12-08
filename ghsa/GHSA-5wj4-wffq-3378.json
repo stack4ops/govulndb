@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-5043"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5wj4-wffq-3378",
+  "modified": "2026-08-07T08:12:21.781504267Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

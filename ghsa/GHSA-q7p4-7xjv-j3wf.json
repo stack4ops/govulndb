@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-48865",
+    "GO-2025-3722"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-q7p4-7xjv-j3wf",
+  "modified": "2026-09-10T03:50:24.674490827Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

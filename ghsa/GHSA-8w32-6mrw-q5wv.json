@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-30860",
+    "GO-2026-4641"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-8w32-6mrw-q5wv",
+  "modified": "2026-03-23T04:56:05.278459660Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

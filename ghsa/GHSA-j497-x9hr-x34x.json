@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-77408",
+    "GO-2026-6498"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-j497-x9hr-x34x",
+  "modified": "2026-10-01T20:55:54.424641007Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:H/VA:H/SC:L/SI:H/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

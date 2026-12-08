@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-35469",
+    "GO-2026-4958"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pc3f-x583-g7j2",
+  "modified": "2026-09-10T03:51:02.523109450Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

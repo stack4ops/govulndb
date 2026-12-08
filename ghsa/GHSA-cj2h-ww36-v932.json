@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-7956",
+    "GO-2022-0821"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cj2h-ww36-v932",
+  "modified": "2024-08-21T15:58:55.941207Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

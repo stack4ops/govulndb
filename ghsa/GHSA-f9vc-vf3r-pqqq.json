@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-harbor-2025-32019",
+    "CVE-2025-32019",
+    "GO-2025-3825"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f9vc-vf3r-pqqq",
+  "modified": "2025-07-29T19:44:46.880538Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

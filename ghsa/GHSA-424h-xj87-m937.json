@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-10545",
+    "GO-2025-4030"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-424h-xj87-m937",
+  "modified": "2025-11-05T19:57:40.443090Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

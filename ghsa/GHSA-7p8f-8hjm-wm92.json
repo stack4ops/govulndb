@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-21646",
+    "GO-2022-0295"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7p8f-8hjm-wm92",
+  "modified": "2024-08-21T14:56:50.790866Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

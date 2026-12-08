@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-63209",
+    "GO-2026-5841"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-259r-337f-4rfw",
+  "modified": "2026-10-20T14:45:03.782718646Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

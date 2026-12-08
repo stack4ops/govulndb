@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-7598",
+    "GO-2025-3547"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-r56h-j38w-hrqq",
+  "modified": "2026-09-10T03:50:23.231450916Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

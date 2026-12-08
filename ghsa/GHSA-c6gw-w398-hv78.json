@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-27144",
+    "GO-2025-3485"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c6gw-w398-hv78",
+  "modified": "2026-09-10T03:50:22.593784301Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

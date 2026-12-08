@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-58269",
+    "GO-2025-4074"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mw39-9qc2-f7mg",
+  "modified": "2025-11-05T19:57:14.959140Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

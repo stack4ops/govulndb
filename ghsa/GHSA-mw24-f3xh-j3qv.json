@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-32768",
+    "GO-2026-4718"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mw24-f3xh-j3qv",
+  "modified": "2026-03-26T21:11:19.361258Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

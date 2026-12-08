@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-grafana-2025-41117",
+    "CVE-2025-41117",
+    "GO-2026-5332"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cqp7-wf4c-3xgc",
+  "modified": "2026-09-10T03:50:59.433887356Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

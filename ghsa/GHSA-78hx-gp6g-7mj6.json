@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-1394",
+    "GO-2024-2660"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-78hx-gp6g-7mj6",
+  "modified": "2026-07-08T06:29:41.110680680Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2021-3282",
+    "CVE-2021-3282",
+    "GO-2024-2509"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rq95-xf66-j689",
+  "modified": "2024-06-28T15:58:42.817395Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

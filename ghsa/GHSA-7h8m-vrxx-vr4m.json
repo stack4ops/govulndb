@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-47111"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7h8m-vrxx-vr4m",
+  "modified": "2026-09-10T03:49:58.782363243Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-32766"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gqx9-h3w2-fprg",
+  "modified": "2023-11-08T04:12:36.497411Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

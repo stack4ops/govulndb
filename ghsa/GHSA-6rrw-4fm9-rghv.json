@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-0664",
+    "GO-2022-0561"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6rrw-4fm9-rghv",
+  "modified": "2024-08-21T15:42:02.860321Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

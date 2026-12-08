@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-7461",
+    "GO-2026-5353"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fc67-c4hg-q653",
+  "modified": "2026-07-08T08:26:21.312590157Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

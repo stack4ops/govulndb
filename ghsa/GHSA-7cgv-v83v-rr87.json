@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2022-40186",
+    "CVE-2022-40186",
+    "GO-2022-1021"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-7cgv-v83v-rr87",
+  "modified": "2025-05-28T19:39:57Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-107225",
+    "GO-2026-6674"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5h23-36rv-pm65",
+  "modified": "2026-11-05T23:26:03.346693360Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

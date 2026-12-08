@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-mattermost-2025-30179",
+    "CVE-2025-30179",
+    "GO-2025-3549"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3gpx-p63p-pr5r",
+  "modified": "2025-03-28T08:46:15.598098Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

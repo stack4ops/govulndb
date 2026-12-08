@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "CVE-2023-47025"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q27h-hw2v-x5jm",
+  "modified": "2023-11-17T15:11:31.038706Z",
+  "severity": []
+}

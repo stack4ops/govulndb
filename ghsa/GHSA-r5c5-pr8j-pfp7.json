@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-11840",
+    "GO-2022-0209"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-r5c5-pr8j-pfp7",
+  "modified": "2026-09-10T03:49:36.602783909Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

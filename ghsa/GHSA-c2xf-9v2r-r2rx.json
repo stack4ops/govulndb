@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-55601",
+    "GO-2024-3314"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c2xf-9v2r-r2rx",
+  "modified": "2024-12-10T21:57:03.941580Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

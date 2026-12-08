@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-123615",
+    "GO-2026-6895"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-494m-4556-wf5p",
+  "modified": "2026-11-08T10:55:46.197261202Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

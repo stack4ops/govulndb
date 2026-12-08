@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-milvus-2026-26190",
+    "CVE-2026-26190",
+    "GO-2026-4481"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-7ppg-37fh-vcr6",
+  "modified": "2026-07-20T05:15:25.159619510Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-50141",
+    "GO-2026-5976"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-g7mm-9vx7-jm7h",
+  "modified": "2026-07-21T19:19:07.139675684Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

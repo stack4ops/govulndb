@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-thrift-2026-43871",
+    "CVE-2026-43871",
+    "PYSEC-2026-3926"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8wv5-x4w7-5gww",
+  "modified": "2026-09-10T12:25:42.392618810Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

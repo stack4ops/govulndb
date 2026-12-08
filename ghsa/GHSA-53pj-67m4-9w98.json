@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-12303",
+    "GO-2024-2762"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-53pj-67m4-9w98",
+  "modified": "2024-06-05T16:43:06.649200Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54638",
+    "GO-2026-6138"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-whmm-qj9r-wvr2",
+  "modified": "2026-08-18T17:24:12.280087512Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

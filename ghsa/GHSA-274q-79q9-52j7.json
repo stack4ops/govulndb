@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-48056",
+    "GO-2025-3700"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-274q-79q9-52j7",
+  "modified": "2025-05-23T16:13:20.519252Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

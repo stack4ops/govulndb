@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-20848",
+    "GO-2022-0231"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-458f-26r3-x2c3",
+  "modified": "2024-08-21T14:57:06.036755Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

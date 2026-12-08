@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-24512",
+    "GO-2026-4426"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jx8c-56mg-h6vp",
+  "modified": "2026-09-10T03:50:59.511034683Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

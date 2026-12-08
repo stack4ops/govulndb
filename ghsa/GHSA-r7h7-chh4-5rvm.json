@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-gitea-2020-28991",
+    "CVE-2020-28991"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-r7h7-chh4-5rvm",
+  "modified": "2024-04-24T21:11:22.865980Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

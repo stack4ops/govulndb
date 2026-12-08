@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-golang-2020-16845",
+    "CVE-2020-16845",
+    "GO-2021-0142"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q6gq-997w-f55g",
+  "modified": "2025-10-14T19:37:19Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

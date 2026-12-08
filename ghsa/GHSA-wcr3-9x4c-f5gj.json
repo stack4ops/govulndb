@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2026-5823"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wcr3-9x4c-f5gj",
+  "modified": "2026-07-07T16:11:37.463583067Z",
+  "severity": []
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-84315",
+    "GO-2026-6775"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5v7c-xpfp-p65m",
+  "modified": "2026-10-19T21:41:21.809914942Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

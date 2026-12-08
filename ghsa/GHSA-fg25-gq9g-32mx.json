@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-32167"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fg25-gq9g-32mx",
+  "modified": "2023-11-08T04:09:34.658354Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

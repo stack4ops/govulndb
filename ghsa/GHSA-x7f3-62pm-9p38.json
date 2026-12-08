@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-28946",
+    "GO-2022-0587"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x7f3-62pm-9p38",
+  "modified": "2026-09-10T03:49:43.555675003Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

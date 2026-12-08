@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-77369",
+    "GO-2026-7016"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-wj7x-58c2-5793",
+  "modified": "2026-11-23T20:41:05.629164614Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

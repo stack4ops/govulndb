@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-82410",
+    "GO-2026-6489"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-84vh-m24q-wjjx",
+  "modified": "2026-10-07T17:55:49.811253981Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

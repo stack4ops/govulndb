@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-1767",
+    "GO-2025-3521"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3wgm-2gw2-vh5m",
+  "modified": "2026-09-10T03:50:56.736211169Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

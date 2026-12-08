@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-28841",
+    "GO-2023-1700"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-33pg-m6jh-5237",
+  "modified": "2026-09-10T03:49:53.204497600Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

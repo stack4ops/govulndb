@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-61604",
+    "GO-2026-6595"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-w3rp-4cm2-4wgc",
+  "modified": "2026-10-01T20:55:42.698217321Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

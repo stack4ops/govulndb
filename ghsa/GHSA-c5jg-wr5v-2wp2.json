@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-43973",
+    "GO-2025-3633"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c5jg-wr5v-2wp2",
+  "modified": "2026-09-10T03:50:23.788825808Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

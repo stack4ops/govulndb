@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41491",
+    "GO-2026-5242"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-85gx-3qv6-4463",
+  "modified": "2026-09-10T03:51:01.043082241Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

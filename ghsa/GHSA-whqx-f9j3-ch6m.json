@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-cosign-2026-22703",
+    "CVE-2026-22703",
+    "GO-2026-4309"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-whqx-f9j3-ch6m",
+  "modified": "2026-09-10T03:50:33.665491515Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

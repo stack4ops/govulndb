@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-27561",
+    "GO-2023-1627"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vpvm-3wq2-2wvm",
+  "modified": "2026-09-10T03:49:57.004964556Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2019-11328"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-557g-r22w-9wvx",
+  "modified": "2023-11-08T04:01:01.092123Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

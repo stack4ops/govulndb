@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64717",
+    "GO-2025-4124"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-j4g7-v4m4-77px",
+  "modified": "2025-11-17T19:58:43.820518Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

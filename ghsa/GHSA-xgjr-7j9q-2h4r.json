@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-62361",
+    "GO-2026-6931"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xgjr-7j9q-2h4r",
+  "modified": "2026-11-23T20:41:04.525986381Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-etcd-2026-44283",
+    "CVE-2026-44283",
+    "GO-2026-5736"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-x35m-3gp4-4fh5",
+  "modified": "2026-09-10T03:51:07.211759765Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

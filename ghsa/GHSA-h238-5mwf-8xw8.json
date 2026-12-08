@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64179",
+    "GO-2025-4090"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h238-5mwf-8xw8",
+  "modified": "2025-11-17T19:58:27.108035Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

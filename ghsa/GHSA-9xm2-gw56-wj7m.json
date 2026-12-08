@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-10609",
+    "GO-2026-6590"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9xm2-gw56-wj7m",
+  "modified": "2026-10-01T20:56:03.504623269Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-grafana-2025-1088",
+    "CVE-2025-1088",
+    "GO-2025-3766"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-crvv-6w6h-cv34",
+  "modified": "2026-09-10T03:50:25.089384398Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

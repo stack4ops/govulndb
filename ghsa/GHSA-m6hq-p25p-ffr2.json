@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64329",
+    "GO-2025-4108"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m6hq-p25p-ffr2",
+  "modified": "2026-09-10T03:50:58.362479211Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

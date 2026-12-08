@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-32431",
+    "GO-2025-3634"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6p68-w45g-48j7",
+  "modified": "2025-11-27T08:34:01.288816Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

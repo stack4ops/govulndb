@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-41326",
+    "GO-2026-5563"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q49m-57vm-c8cc",
+  "modified": "2026-06-25T23:11:30.744783479Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:H/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

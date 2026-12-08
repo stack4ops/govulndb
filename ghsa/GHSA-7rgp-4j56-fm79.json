@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-22445",
+    "GO-2025-3380"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-7rgp-4j56-fm79",
+  "modified": "2026-09-10T03:50:56.294121870Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

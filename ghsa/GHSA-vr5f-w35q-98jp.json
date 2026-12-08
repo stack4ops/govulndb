@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-63445",
+    "GO-2026-6528"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vr5f-w35q-98jp",
+  "modified": "2026-09-28T17:10:40.356621304Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

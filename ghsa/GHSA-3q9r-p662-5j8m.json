@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-54764",
+    "GO-2026-6202"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3q9r-p662-5j8m",
+  "modified": "2026-08-18T15:10:51.913961220Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

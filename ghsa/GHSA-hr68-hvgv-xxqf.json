@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-12678",
+    "GO-2024-3354"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hr68-hvgv-xxqf",
+  "modified": "2024-12-20T21:13:16.190841Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

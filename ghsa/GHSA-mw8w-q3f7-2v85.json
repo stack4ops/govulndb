@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2025-70849",
+    "GO-2026-4404"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-mw8w-q3f7-2v85",
+  "modified": "2026-03-16T12:33:28.195174Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

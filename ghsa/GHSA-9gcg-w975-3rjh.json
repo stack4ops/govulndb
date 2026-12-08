@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-39350",
+    "GO-2026-5289"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9gcg-w975-3rjh",
+  "modified": "2026-09-10T03:51:01.413244293Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

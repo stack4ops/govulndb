@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-23328"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vmf7-hmh6-vv57",
+  "modified": "2023-11-08T04:08:17.939029Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

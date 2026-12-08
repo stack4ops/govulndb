@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-30858",
+    "GO-2026-4643"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h6gw-8f77-mmmp",
+  "modified": "2026-03-23T04:56:11.594608642Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

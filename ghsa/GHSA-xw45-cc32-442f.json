@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34762",
+    "GO-2026-5770"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-xw45-cc32-442f",
+  "modified": "2026-06-25T23:11:05.286540169Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

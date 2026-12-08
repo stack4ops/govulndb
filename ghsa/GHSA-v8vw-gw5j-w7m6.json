@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44427",
+    "GO-2026-5658"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v8vw-gw5j-w7m6",
+  "modified": "2026-09-10T03:50:47.559591959Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-8553"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hhpm-74pm-hf35",
+  "modified": "2026-08-07T08:12:13.166392562Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

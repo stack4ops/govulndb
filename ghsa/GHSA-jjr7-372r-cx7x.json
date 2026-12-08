@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-43754"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jjr7-372r-cx7x",
+  "modified": "2026-09-10T03:49:47.665572563Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

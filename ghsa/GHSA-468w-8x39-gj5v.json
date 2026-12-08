@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-46153",
+    "GO-2022-1152"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-468w-8x39-gj5v",
+  "modified": "2026-08-07T08:12:19.661240110Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

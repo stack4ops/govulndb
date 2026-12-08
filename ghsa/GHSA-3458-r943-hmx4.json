@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26060",
+    "GO-2026-4888"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3458-r943-hmx4",
+  "modified": "2026-04-02T21:26:06.828738904Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

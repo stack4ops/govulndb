@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-45682",
+    "GO-2026-5275"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-962q-hwm5-52x5",
+  "modified": "2026-06-25T19:56:08.892485568Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

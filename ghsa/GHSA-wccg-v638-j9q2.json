@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-33396",
+    "GO-2024-2817"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wccg-v638-j9q2",
+  "modified": "2024-07-03T20:12:34Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-13322",
+    "GO-2026-6912"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-6f2p-2qg2-qqch",
+  "modified": "2026-11-05T23:26:13.939585920Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

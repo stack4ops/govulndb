@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-54059",
+    "GO-2025-3815"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5662-cv6m-63wh",
+  "modified": "2026-09-10T03:50:25.741848940Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

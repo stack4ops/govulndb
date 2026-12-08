@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-40034",
+    "GO-2023-2014"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4gcf-5m39-98mc",
+  "modified": "2026-09-10T03:49:57.379318861Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

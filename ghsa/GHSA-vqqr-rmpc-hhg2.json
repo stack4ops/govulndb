@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-24844",
+    "GO-2026-4408"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vqqr-rmpc-hhg2",
+  "modified": "2026-09-10T03:50:35.870145726Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

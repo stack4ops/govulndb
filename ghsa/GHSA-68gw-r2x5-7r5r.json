@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4686",
+    "GO-2022-1215"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-68gw-r2x5-7r5r",
+  "modified": "2024-08-21T16:28:38.347049Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

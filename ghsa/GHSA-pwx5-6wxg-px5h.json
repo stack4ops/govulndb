@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-28236",
+    "GO-2024-2641"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pwx5-6wxg-px5h",
+  "modified": "2026-09-10T03:50:10.743742206Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

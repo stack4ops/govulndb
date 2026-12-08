@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-27840",
+    "GO-2026-4573"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6mq3-xmgp-pjm5",
+  "modified": "2026-03-23T04:56:27.999492675Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

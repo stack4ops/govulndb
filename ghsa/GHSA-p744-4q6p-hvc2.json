@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-32080",
+    "GO-2023-1768"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-p744-4q6p-hvc2",
+  "modified": "2026-09-10T03:50:01.674305362Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-21687",
+    "GO-2022-0298"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rrp4-2xx3-mv29",
+  "modified": "2026-09-10T03:49:17.096352986Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

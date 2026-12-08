@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-22648"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vf6j-6739-78m8",
+  "modified": "2026-07-08T06:52:58.709491008Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

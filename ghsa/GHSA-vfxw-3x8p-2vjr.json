@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-91981",
+    "GO-2026-6752"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vfxw-3x8p-2vjr",
+  "modified": "2026-10-19T21:40:54.809992875Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

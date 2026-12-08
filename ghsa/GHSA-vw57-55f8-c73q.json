@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-11084",
+    "GO-2025-4066"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vw57-55f8-c73q",
+  "modified": "2025-11-05T19:57:38.472532Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

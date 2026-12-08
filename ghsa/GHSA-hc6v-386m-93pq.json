@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-1792",
+    "GO-2025-3730"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-hc6v-386m-93pq",
+  "modified": "2026-08-07T08:12:26.630629666Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

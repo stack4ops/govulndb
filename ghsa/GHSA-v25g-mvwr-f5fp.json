@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-59157",
+    "GO-2026-6451"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v25g-mvwr-f5fp",
+  "modified": "2026-09-17T17:40:34.657087697Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

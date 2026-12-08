@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-45128",
+    "GO-2023-2115"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-94w9-97p3-p368",
+  "modified": "2023-11-08T04:13:36.712052Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

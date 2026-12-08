@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "BIT-flux-2022-24877",
+    "BIT-kustomize-2022-24877",
+    "CVE-2022-24877",
+    "GO-2022-0447"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-j77r-2fxf-5jrw",
+  "modified": "2026-09-10T03:49:38.809629430Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

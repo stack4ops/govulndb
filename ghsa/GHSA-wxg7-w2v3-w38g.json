@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-56664",
+    "GO-2026-5732"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wxg7-w2v3-w38g",
+  "modified": "2026-07-18T17:30:29.136371436Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

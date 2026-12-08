@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-etcd-2023-32082",
+    "CVE-2023-32082"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-3p4g-rcw5-8298",
+  "modified": "2026-09-10T03:50:08.153551089Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

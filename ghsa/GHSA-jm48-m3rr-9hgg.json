@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55477",
+    "GO-2026-6284"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jm48-m3rr-9hgg",
+  "modified": "2026-08-26T01:21:46.139022970Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

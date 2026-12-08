@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-5834"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-47xw-vw6m-w9fq",
+  "modified": "2023-11-08T04:13:48.241375Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

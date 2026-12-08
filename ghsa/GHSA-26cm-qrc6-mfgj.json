@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-41232",
+    "GO-2022-0939"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-26cm-qrc6-mfgj",
+  "modified": "2026-07-08T06:28:28.648407419Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-35192",
+    "GO-2024-2870"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xcq4-m2r3-cmrj",
+  "modified": "2026-09-10T03:50:14.730511419Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

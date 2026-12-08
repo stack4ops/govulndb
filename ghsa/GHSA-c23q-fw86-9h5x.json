@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-58363",
+    "GO-2026-6445"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c23q-fw86-9h5x",
+  "modified": "2026-09-17T17:40:41.050910804Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-72795",
+    "GO-2026-6425"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h6w7-xxcf-w2mq",
+  "modified": "2026-09-10T15:25:56.434934336Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

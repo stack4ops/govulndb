@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-4841"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rmhx-9h5h-3xh3",
+  "modified": "2023-11-08T04:11:03.430774Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

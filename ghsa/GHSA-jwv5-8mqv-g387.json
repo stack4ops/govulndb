@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2024-28175",
+    "CVE-2024-28175",
+    "GO-2024-2646"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-jwv5-8mqv-g387",
+  "modified": "2026-08-07T08:12:21.123562764Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

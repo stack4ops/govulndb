@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-7572",
+    "GO-2026-5174"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6cmp-qv2f-x97x",
+  "modified": "2026-06-25T18:56:36.922920434Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

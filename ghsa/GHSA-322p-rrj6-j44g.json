@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-8275",
+    "GO-2026-5003"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-322p-rrj6-j44g",
+  "modified": "2026-06-25T18:56:33.070514717Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

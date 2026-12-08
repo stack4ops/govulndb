@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-52902",
+    "GO-2025-3784"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4wx8-5gm2-2j97",
+  "modified": "2025-08-04T20:33:13Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-27918",
+    "GO-2024-2602"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7cc2-r658-7xpf",
+  "modified": "2026-09-10T03:50:10.195084904Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-15114"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2xhq-gv6c-p224",
+  "modified": "2026-09-10T03:50:04.644136985Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-66490",
+    "GO-2025-4206"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gm3x-23wp-hc2c",
+  "modified": "2026-04-16T02:14:32.835255100Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

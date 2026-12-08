@@ -1,0 +1,9 @@
+{
+  "aliases": [],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j34v-3552-5r7j",
+  "modified": "2022-03-01T22:04:17Z",
+  "severity": []
+}

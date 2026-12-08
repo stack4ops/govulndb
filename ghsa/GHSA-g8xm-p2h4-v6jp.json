@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-3684"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g8xm-p2h4-v6jp",
+  "modified": "2026-09-10T03:50:08.147585136Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

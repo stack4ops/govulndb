@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-43759"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7m72-mh5r-6j3r",
+  "modified": "2023-11-08T04:10:46.537105Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

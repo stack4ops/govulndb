@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41135",
+    "GO-2026-5278"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-98cp-84m9-q3qp",
+  "modified": "2026-06-25T19:56:26.767007390Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

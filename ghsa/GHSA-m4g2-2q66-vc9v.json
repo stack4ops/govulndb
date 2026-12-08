@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25935",
+    "GO-2026-4480"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m4g2-2q66-vc9v",
+  "modified": "2026-02-19T20:40:57.637800Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

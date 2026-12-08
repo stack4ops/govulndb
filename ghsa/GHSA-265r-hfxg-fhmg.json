@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-40635",
+    "GO-2025-3528"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-265r-hfxg-fhmg",
+  "modified": "2026-09-10T03:50:06.145474067Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

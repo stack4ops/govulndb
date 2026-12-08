@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-52903",
+    "GO-2025-3786"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3q2w-42mv-cph4",
+  "modified": "2026-06-09T18:45:33.202768991Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

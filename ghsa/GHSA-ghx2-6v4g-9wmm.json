@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4796",
+    "GO-2022-1236"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-ghx2-6v4g-9wmm",
+  "modified": "2024-08-21T16:28:34.185010Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

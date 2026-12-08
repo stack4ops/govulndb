@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-4124",
+    "GO-2023-1997"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v9vc-7x69-c2x8",
+  "modified": "2024-08-21T14:42:03.366855Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

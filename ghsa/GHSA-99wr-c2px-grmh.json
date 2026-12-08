@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-consul-2024-10086",
+    "CVE-2024-10086",
+    "GO-2024-3242"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-99wr-c2px-grmh",
+  "modified": "2026-09-10T03:50:19.464937752Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-73509",
+    "GO-2026-6110"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-95cv-r8x4-vh75",
+  "modified": "2026-08-18T15:11:01.965471770Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

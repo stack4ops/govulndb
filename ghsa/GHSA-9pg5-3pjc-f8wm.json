@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-30427"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9pg5-3pjc-f8wm",
+  "modified": "2023-11-08T04:09:17.877177Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

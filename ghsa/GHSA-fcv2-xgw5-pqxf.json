@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-24137",
+    "GO-2026-4358"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fcv2-xgw5-pqxf",
+  "modified": "2026-09-10T03:50:32.954722117Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

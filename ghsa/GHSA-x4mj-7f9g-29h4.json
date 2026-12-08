@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-contour-2026-41246",
+    "CVE-2026-41246",
+    "GO-2026-5738"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x4mj-7f9g-29h4",
+  "modified": "2026-09-10T03:51:03.970294602Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-24912",
+    "GO-2022-0534"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jxqv-jcvh-7gr4",
+  "modified": "2026-09-10T03:50:06.965740708Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2014-8683",
+    "GO-2022-0642"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9hx4-qm7h-x84j",
+  "modified": "2024-08-21T15:41:46.572889Z",
+  "severity": []
+}

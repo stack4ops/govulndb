@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-41266",
+    "GO-2022-0261"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4999-659w-mq36",
+  "modified": "2026-05-04T08:46:07.417661963Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-9321",
+    "GO-2022-0808"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7h6j-2268-fhcm",
+  "modified": "2026-03-06T22:17:46.727082Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N/E:U/RL:O/RC:C",
+      "type": "CVSS_V3"
+    }
+  ]
+}

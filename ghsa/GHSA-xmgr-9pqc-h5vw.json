@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34041",
+    "GO-2026-4891"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xmgr-9pqc-h5vw",
+  "modified": "2026-04-02T21:26:04.645557701Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aliases": [
+    "BIT-hyperledger-fabric-orderer-2024-45244",
+    "BIT-hyperledger-fabric-peer-2024-45244",
+    "BIT-hyperledger-fabric-tools-2024-45244",
+    "CVE-2024-45244",
+    "GO-2024-3099"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-48gg-32q2-4r6m",
+  "modified": "2025-10-13T15:12:40Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

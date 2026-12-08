@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-27780",
+    "GO-2026-6346"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vhq7-fwwh-7hjf",
+  "modified": "2026-09-10T15:25:56.958578363Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

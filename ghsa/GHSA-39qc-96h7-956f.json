@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "CVE-2019-9512",
+    "CVE-2019-9514",
+    "GHSA-hgr8-6h9x-f7q9",
+    "GO-2022-0536"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-39qc-96h7-956f",
+  "modified": "2026-09-10T03:49:07.223896328Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

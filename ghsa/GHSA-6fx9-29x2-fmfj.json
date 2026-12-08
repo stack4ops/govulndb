@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4814",
+    "GO-2022-1251"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6fx9-29x2-fmfj",
+  "modified": "2024-08-21T16:28:40.810653Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

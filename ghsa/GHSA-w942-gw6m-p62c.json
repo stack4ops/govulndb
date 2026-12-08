@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-35380",
+    "GO-2021-0059"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w942-gw6m-p62c",
+  "modified": "2024-05-20T19:27:54Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

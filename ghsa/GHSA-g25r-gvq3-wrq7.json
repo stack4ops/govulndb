@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-21953"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-g25r-gvq3-wrq7",
+  "modified": "2023-11-08T04:08:11.242418Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

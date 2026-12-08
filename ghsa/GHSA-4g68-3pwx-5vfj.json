@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-nats-2026-58214",
+    "CVE-2026-58214",
+    "GO-2026-6999"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4g68-3pwx-5vfj",
+  "modified": "2026-11-23T20:41:09.926716435Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

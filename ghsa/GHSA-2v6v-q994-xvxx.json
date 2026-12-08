@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-27117"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2v6v-q994-xvxx",
+  "modified": "2023-11-08T04:05:23.569911Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

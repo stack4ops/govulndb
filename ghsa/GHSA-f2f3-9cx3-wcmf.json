@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33903",
+    "GO-2026-4875"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f2f3-9cx3-wcmf",
+  "modified": "2026-04-02T20:56:05.245104780Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

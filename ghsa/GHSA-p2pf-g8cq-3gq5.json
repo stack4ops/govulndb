@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-26047",
+    "GO-2023-1600"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-p2pf-g8cq-3gq5",
+  "modified": "2026-09-10T03:49:52.955865988Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

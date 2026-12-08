@@ -1,0 +1,20 @@
+{
+  "aliases": [
+    "BIT-nats-2021-3127",
+    "CVE-2021-3127",
+    "GHSA-62mh-w5cv-p88c",
+    "GHSA-j756-f273-xhp4",
+    "GO-2022-0386"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9r5x-fjv3-q6h4",
+  "modified": "2026-09-10T03:49:16.974269412Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-27940"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-752c-vfpf-cp2w",
+  "modified": "2023-11-08T04:05:27.178418Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

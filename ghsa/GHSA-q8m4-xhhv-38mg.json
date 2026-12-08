@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-etcd-2026-33413",
+    "CVE-2026-33413",
+    "GO-2026-4806"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q8m4-xhhv-38mg",
+  "modified": "2026-09-10T03:50:40.468891656Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

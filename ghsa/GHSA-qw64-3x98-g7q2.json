@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44973",
+    "GO-2026-5597"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qw64-3x98-g7q2",
+  "modified": "2026-09-10T03:50:55.280354755Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

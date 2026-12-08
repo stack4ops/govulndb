@@ -1,0 +1,14 @@
+{
+  "aliases": [],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-p4f6-h8jj-vfvf",
+  "modified": "2026-02-03T03:14:46.421640Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

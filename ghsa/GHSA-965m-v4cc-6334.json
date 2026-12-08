@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26055",
+    "GO-2026-4491"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-965m-v4cc-6334",
+  "modified": "2026-02-19T20:56:27.572336Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

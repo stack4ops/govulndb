@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-6334",
+    "GO-2026-5474"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-jp3f-x449-4q75",
+  "modified": "2026-06-25T23:11:46.117587494Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

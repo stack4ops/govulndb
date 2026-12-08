@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-72794",
+    "GO-2026-6420"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-34fj-mwm6-fjfg",
+  "modified": "2026-09-10T15:25:33.033284583Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

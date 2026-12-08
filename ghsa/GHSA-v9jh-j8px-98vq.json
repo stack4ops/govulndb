@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-42319"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v9jh-j8px-98vq",
+  "modified": "2024-09-13T18:36:55Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

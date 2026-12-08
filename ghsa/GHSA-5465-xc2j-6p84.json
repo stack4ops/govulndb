@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-0229",
+    "GO-2023-1549"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5465-xc2j-6p84",
+  "modified": "2024-05-20T21:44:13Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-3023"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-7fxj-fr3v-r9gj",
+  "modified": "2026-09-10T03:49:46.994032003Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

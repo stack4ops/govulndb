@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-24851",
+    "GO-2026-4446"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jq9f-gm9w-rwm9",
+  "modified": "2026-09-10T03:50:35.269052348Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

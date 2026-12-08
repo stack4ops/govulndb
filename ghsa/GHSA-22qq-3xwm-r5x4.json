@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-24371",
+    "GO-2025-3442"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-22qq-3xwm-r5x4",
+  "modified": "2026-03-09T21:01:24.977770Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

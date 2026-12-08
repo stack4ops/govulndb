@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-86043",
+    "GO-2026-6495"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5gpm-rgj3-9q76",
+  "modified": "2026-09-28T17:11:13.345846346Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

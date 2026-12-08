@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-17522"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pw59-4qgf-jxr8",
+  "modified": "2023-11-08T04:02:42.519006Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

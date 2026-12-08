@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25143",
+    "GO-2026-4412"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rf4g-89h5-crcr",
+  "modified": "2026-09-10T03:50:35.668507313Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

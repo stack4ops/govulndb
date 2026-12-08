@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55108",
+    "GO-2026-6312"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fmgp-q6jx-gg3x",
+  "modified": "2026-09-12T05:15:04.641754046Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

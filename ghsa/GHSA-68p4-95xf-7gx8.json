@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-crossplane-2023-37900",
+    "CVE-2023-37900",
+    "GO-2023-1979"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-68p4-95xf-7gx8",
+  "modified": "2026-09-10T03:49:54.354450995Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

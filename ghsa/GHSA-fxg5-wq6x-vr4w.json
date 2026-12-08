@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-41721",
+    "GO-2023-1495"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fxg5-wq6x-vr4w",
+  "modified": "2026-08-07T08:12:11.339130948Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

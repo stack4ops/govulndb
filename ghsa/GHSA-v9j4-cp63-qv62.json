@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-38197",
+    "GO-2022-0929"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-v9j4-cp63-qv62",
+  "modified": "2024-08-21T16:28:54.959738Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

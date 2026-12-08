@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-71556",
+    "GO-2026-6213"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hc8v-wwc9-vgxm",
+  "modified": "2026-09-10T03:51:14.191962234Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

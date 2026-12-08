@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-63389",
+    "GO-2025-4251"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-f6mr-38g8-39rg",
+  "modified": "2026-09-10T03:50:31.959539918Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

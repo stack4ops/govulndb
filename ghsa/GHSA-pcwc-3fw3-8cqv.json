@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-22687",
+    "GO-2026-4293"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pcwc-3fw3-8cqv",
+  "modified": "2026-03-06T14:31:30.077404Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

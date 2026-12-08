@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-32749",
+    "GO-2026-4707"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qvvf-q994-x79v",
+  "modified": "2026-03-30T13:58:28Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

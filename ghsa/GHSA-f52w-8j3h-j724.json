@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-88009",
+    "GO-2026-6465"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f52w-8j3h-j724",
+  "modified": "2026-09-17T17:40:41.068634322Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

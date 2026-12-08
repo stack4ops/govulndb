@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-kyverno-2026-84196",
+    "CVE-2026-84196",
+    "GO-2026-5594"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qr4g-8hrp-c4rw",
+  "modified": "2026-09-25T14:25:34.789718826Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

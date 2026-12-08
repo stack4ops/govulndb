@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-28735",
+    "GO-2026-5839"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-r5vf-grcx-5vqp",
+  "modified": "2026-07-07T16:11:04.161097812Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

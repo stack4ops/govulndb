@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2026-88012",
+    "CVE-2026-88878",
+    "GO-2026-6454"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7ghq-v6jf-g56c",
+  "modified": "2026-09-17T17:40:37.423864231Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

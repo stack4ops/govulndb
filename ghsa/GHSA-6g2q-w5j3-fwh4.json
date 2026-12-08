@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-21334"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6g2q-w5j3-fwh4",
+  "modified": "2026-09-10T03:50:04.845087799Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

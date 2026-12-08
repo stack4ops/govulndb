@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-4846"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cwrm-33qq-4w2x",
+  "modified": "2023-11-08T04:11:03.614462Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

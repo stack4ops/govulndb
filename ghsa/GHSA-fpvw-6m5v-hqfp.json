@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-48312",
+    "GO-2023-2351"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-fpvw-6m5v-hqfp",
+  "modified": "2024-08-21T14:56:40.597662Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2022-21235",
+    "GO-2022-0414",
+    "SNYK-GOLANG-GITHUBCOMMASTERMINDSVCS-2437078"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-6635-c626-vj4r",
+  "modified": "2026-09-10T03:49:28.613761378Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

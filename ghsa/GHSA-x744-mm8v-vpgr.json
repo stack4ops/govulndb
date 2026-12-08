@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-grafana-2022-39201",
+    "CVE-2022-39201",
+    "GO-2024-2858"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x744-mm8v-vpgr",
+  "modified": "2026-09-10T03:50:14.563764188Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

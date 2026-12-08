@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-3727",
+    "GO-2024-2842"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6wvf-f2vw-3425",
+  "modified": "2026-09-10T03:50:13.395116265Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

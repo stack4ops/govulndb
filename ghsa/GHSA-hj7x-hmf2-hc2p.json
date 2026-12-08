@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-harbor-2026-4404",
+    "CVE-2026-4404",
+    "GO-2026-4845"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-hj7x-hmf2-hc2p",
+  "modified": "2026-08-17T08:10:45.372296879Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

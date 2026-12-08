@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33194",
+    "GO-2026-4766"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vm69-h85x-8p85",
+  "modified": "2026-11-05T21:45:05.068012825Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

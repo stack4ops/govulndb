@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-envoy-2025-30157",
+    "CVE-2025-30157"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cf3q-gqg7-3fm9",
+  "modified": "2026-09-10T03:49:48.463519140Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

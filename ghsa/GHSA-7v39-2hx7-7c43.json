@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-67818",
+    "GO-2025-4237"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7v39-2hx7-7c43",
+  "modified": "2025-12-18T01:11:21.830173Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

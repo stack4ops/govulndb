@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-11074",
+    "GO-2025-4059"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-j26g-95ph-2mwv",
+  "modified": "2025-11-05T19:57:32.933113Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

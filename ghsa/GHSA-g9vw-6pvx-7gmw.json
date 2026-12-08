@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-envoy-2025-54588",
+    "CVE-2025-54588"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-g9vw-6pvx-7gmw",
+  "modified": "2025-09-15T16:46:37Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

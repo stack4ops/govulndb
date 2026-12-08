@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2022-30781",
+    "CVE-2022-30781",
+    "GO-2022-0450"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p5f9-c9j9-g8qx",
+  "modified": "2024-08-21T15:26:58.146441Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-21635",
+    "GO-2025-4127"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mr34-8733-grr2",
+  "modified": "2026-03-13T22:34:18.737252Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

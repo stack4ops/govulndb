@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-71261",
+    "GO-2026-5538"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pgh9-mpwc-8jjf",
+  "modified": "2026-09-10T03:51:06.597631219Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

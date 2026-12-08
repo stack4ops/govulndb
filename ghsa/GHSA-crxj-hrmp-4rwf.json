@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-40083",
+    "GO-2022-1031"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-crxj-hrmp-4rwf",
+  "modified": "2023-11-08T04:10:22.426797Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

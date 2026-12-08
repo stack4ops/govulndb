@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2018-9057"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-r48h-jr2j-9g78",
+  "modified": "2026-09-10T03:49:36.519278176Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

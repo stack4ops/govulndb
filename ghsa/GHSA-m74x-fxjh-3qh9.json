@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-38871"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m74x-fxjh-3qh9",
+  "modified": "2023-11-08T04:10:14.072983Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

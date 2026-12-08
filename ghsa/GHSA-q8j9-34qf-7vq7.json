@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-27093",
+    "GO-2025-4079"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q8j9-34qf-7vq7",
+  "modified": "2025-11-05T22:05:52Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

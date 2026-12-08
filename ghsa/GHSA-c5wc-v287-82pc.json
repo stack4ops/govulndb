@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2022-30689",
+    "CVE-2022-30689",
+    "GO-2022-0590"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c5wc-v287-82pc",
+  "modified": "2024-08-21T15:41:54.914353Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

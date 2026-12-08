@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-18625",
+    "GO-2024-2483"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6wh2-8hw7-jw94",
+  "modified": "2024-06-28T15:58:36.171374Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

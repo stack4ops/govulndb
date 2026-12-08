@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-29499",
+    "GO-2022-0912"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4gh8-x3vv-phhg",
+  "modified": "2026-07-08T06:28:43.589924945Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

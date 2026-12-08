@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54332",
+    "GO-2026-6122"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g6v3-7xmc-w563",
+  "modified": "2026-09-10T03:50:52.074950832Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

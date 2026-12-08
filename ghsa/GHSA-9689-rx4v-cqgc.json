@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2018-15798"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9689-rx4v-cqgc",
+  "modified": "2023-11-08T03:59:58.353225Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

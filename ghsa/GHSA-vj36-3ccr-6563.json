@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-21494",
+    "GO-2024-2558"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vj36-3ccr-6563",
+  "modified": "2024-06-28T15:58:30.531033Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

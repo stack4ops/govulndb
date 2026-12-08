@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-1010261",
+    "GO-2023-1922"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5rh7-6gfj-mc87",
+  "modified": "2024-08-20T20:59:05.038483Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

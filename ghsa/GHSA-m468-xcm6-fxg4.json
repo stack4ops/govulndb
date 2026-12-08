@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33028",
+    "GO-2026-4906"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m468-xcm6-fxg4",
+  "modified": "2026-09-10T03:51:00.585682463Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2022-25326",
+    "GHSA-chxf-fjcf-7fwp",
+    "GO-2022-0339"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mpq4-rjj8-fjph",
+  "modified": "2024-08-21T14:56:47.994160Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

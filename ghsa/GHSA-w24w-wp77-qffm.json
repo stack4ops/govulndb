@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-34451",
+    "GO-2023-1883"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w24w-wp77-qffm",
+  "modified": "2026-09-10T03:49:57.257503670Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

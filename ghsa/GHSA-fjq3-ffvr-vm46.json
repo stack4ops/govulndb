@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-45683",
+    "GO-2026-5366"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-fjq3-ffvr-vm46",
+  "modified": "2026-06-25T19:56:01.973430549Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

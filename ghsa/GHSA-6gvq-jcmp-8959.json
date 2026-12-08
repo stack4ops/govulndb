@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2025-68113",
+    "GO-2025-4239",
+    "PYSEC-2026-1115"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6gvq-jcmp-8959",
+  "modified": "2026-09-10T03:50:31.591423196Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-27088",
+    "GO-2025-3477"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pp9m-qf39-hxjc",
+  "modified": "2026-09-10T03:50:22.862610277Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:N/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

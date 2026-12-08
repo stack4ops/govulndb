@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-101056",
+    "GO-2026-6287"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vx2m-jpxr-xv7w",
+  "modified": "2026-09-28T03:55:38.183380212Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

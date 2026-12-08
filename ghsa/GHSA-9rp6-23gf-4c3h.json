@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-syncthing-2022-46165",
+    "CVE-2022-46165"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9rp6-23gf-4c3h",
+  "modified": "2024-07-24T20:12:00.093170Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

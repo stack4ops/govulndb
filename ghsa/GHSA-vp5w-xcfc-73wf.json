@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2025-12044",
+    "CVE-2025-12044",
+    "GO-2025-4071"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vp5w-xcfc-73wf",
+  "modified": "2026-09-10T03:50:58.384758549Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

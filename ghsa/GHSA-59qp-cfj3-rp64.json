@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-5934"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-59qp-cfj3-rp64",
+  "modified": "2026-07-21T19:19:26.576260989Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

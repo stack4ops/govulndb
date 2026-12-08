@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2023-2119"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-7p92-x423-vwj6",
+  "modified": "2023-11-08T04:16:55.230519Z",
+  "severity": []
+}

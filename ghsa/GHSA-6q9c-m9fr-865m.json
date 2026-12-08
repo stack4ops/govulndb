@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-59163",
+    "GO-2025-3986"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-6q9c-m9fr-865m",
+  "modified": "2025-10-23T20:21:11Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:A/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

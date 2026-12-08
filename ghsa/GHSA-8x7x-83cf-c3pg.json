@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54746",
+    "GO-2026-6309"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8x7x-83cf-c3pg",
+  "modified": "2026-09-02T19:41:35.619934036Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

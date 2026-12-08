@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-27414",
+    "GO-2025-3495"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wc79-7x8x-2p58",
+  "modified": "2026-10-08T08:11:01.883563908Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

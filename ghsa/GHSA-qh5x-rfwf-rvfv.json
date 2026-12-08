@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-134455",
+    "GO-2026-5807"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qh5x-rfwf-rvfv",
+  "modified": "2026-11-21T18:10:44.620395809Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

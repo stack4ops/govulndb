@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-1000008",
+    "GO-2023-1948"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xrxm-mvqm-r553",
+  "modified": "2024-08-20T20:58:36.215106Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

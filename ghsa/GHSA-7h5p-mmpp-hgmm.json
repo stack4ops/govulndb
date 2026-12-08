@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-43405",
+    "GO-2024-3114"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7h5p-mmpp-hgmm",
+  "modified": "2024-10-14T14:19:19Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

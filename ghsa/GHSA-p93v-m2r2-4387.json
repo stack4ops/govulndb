@@ -1,0 +1,13 @@
+{
+  "aliases": [
+    "CVE-2022-25327",
+    "GHSA-8vwm-8vj8-rqjf",
+    "GO-2022-0340"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-p93v-m2r2-4387",
+  "modified": "2026-06-08T16:15:09.905787372Z",
+  "severity": []
+}

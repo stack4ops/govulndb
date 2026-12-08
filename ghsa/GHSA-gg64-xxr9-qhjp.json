@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64111",
+    "GO-2026-4448"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-gg64-xxr9-qhjp",
+  "modified": "2026-02-19T20:41:17.887715Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

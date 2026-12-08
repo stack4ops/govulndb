@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-85056",
+    "GO-2026-6589"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9993-rfwp-rhwf",
+  "modified": "2026-10-01T20:56:14.075408631Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

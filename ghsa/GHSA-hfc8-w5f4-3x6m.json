@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-5425"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hfc8-w5f4-3x6m",
+  "modified": "2026-06-25T23:11:48.977423936Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

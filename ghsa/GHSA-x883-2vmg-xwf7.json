@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2024-2744"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-x883-2vmg-xwf7",
+  "modified": "2024-04-26T20:26:46.691335Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:P/AC:H/PR:H/UI:R/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

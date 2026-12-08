@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-envoy-2021-39204",
+    "CVE-2021-39204"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5wjf-62hw-q78r",
+  "modified": "2026-02-04T03:45:50.973535Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2017-18874",
+    "GO-2025-4148"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8qg8-c7mw-6fj7",
+  "modified": "2025-12-15T21:10:54.556019Z",
+  "severity": []
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2019-14993"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qcvw-82hh-gq38",
+  "modified": "2026-09-10T03:48:20.430764488Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

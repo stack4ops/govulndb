@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-1986",
+    "GO-2022-0556"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-67mx-jc2f-jgjm",
+  "modified": "2024-08-21T15:26:55.510827Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-nats-2026-27889",
+    "CVE-2026-27889",
+    "GO-2026-4841"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pq2q-rcw4-3hr6",
+  "modified": "2026-09-10T03:50:40.301051379Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-73502",
+    "GO-2026-6112"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jpcw-4wr7-c3vq",
+  "modified": "2026-09-10T03:50:12.267113169Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

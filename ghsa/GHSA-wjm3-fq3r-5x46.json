@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-36066",
+    "GO-2022-0957"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wjm3-fq3r-5x46",
+  "modified": "2024-05-20T21:31:34Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

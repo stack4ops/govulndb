@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2017-1000069"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rrm8-32g4-w8m3",
+  "modified": "2023-11-08T03:58:42.330874Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

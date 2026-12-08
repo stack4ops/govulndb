@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2025-3925"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v2ch-c8v8-fgr7",
+  "modified": "2025-09-08T14:59:38.180625Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

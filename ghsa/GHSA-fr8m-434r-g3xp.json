@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "CVE-2023-44273",
+    "GHSA-9xfq-8j3r-xp5g",
+    "GO-2023-2096",
+    "GO-2025-4027"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fr8m-434r-g3xp",
+  "modified": "2026-02-03T03:09:38.161797Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

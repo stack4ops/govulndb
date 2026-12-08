@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-62684",
+    "GO-2026-6025"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-833g-cqhp-h72j",
+  "modified": "2026-07-22T21:11:19.569491538Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

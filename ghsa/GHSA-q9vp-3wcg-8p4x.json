@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33711",
+    "GO-2026-4885"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q9vp-3wcg-8p4x",
+  "modified": "2026-04-07T15:26:13.369692369Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

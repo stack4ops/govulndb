@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2018-1000816"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-x5fh-fvvr-892f",
+  "modified": "2023-11-08T03:59:40.377727Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

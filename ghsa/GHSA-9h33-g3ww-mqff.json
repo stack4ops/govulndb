@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-28512",
+    "GO-2026-4653"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9h33-g3ww-mqff",
+  "modified": "2026-03-23T04:56:19.070830926Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

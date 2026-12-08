@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-100353",
+    "GO-2026-6800"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vrcc-3ch7-hppw",
+  "modified": "2026-11-05T23:25:36.923366379Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

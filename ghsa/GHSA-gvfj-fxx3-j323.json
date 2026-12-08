@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-48195",
+    "GO-2023-1268"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-gvfj-fxx3-j323",
+  "modified": "2024-05-20T21:43:00Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

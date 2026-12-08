@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-helm-2026-35205",
+    "CVE-2026-35205",
+    "GO-2026-5566"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q5jf-9vfq-h4h7",
+  "modified": "2026-09-10T03:51:02.705658582Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

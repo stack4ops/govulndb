@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-59823",
+    "GO-2025-3981"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-227x-7mh8-3cf6",
+  "modified": "2025-10-23T20:12:12Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

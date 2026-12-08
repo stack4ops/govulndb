@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41642",
+    "GO-2026-5198"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7235-89m6-f4px",
+  "modified": "2026-07-24T19:11:42.596064081Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

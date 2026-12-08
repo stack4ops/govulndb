@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2022-0392"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-m6gx-rhvj-fh52",
+  "modified": "2025-01-30T14:37:03Z",
+  "severity": []
+}

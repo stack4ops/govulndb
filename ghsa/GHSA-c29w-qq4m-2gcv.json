@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-40884",
+    "GO-2026-5303"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-c29w-qq4m-2gcv",
+  "modified": "2026-06-25T19:56:36.329131132Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

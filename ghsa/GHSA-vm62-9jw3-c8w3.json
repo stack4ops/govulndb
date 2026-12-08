@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2024-39930",
+    "GHSA-p69r-v3h4-rj4f",
+    "GO-2024-2969"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vm62-9jw3-c8w3",
+  "modified": "2024-12-23T20:56:55.885554Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AC:L/AV:N/A:H/C:H/I:H/PR:L/S:C/UI:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

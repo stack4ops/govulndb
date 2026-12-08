@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-22689",
+    "GO-2026-4310"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-524m-q5m7-79mm",
+  "modified": "2026-02-03T03:01:29.999168Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

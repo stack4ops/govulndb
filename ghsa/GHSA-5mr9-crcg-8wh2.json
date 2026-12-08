@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-21386",
+    "GO-2026-4744"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5mr9-crcg-8wh2",
+  "modified": "2026-03-23T18:56:15.398070Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

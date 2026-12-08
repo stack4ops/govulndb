@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-11500",
+    "GO-2026-6140"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-jqpm-wf57-qx5c",
+  "modified": "2026-08-18T15:10:46.344316609Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

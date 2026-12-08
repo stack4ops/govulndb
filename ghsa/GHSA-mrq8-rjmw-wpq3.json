@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25882",
+    "GO-2026-4543"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mrq8-rjmw-wpq3",
+  "modified": "2026-09-10T03:50:35.414534014Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

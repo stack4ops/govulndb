@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2024-39933",
+    "GHSA-8mm6-wmpp-mmm3",
+    "GO-2024-2972"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m27m-h5gj-wwmg",
+  "modified": "2024-12-23T20:56:52.552602Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AC:L/AV:N/A:N/C:H/I:N/PR:L/S:C/UI:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

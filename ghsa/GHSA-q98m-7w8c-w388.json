@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-kyverno-2026-44245",
+    "CVE-2026-44245",
+    "GO-2026-5577"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q98m-7w8c-w388",
+  "modified": "2026-09-10T03:50:55.282219601Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

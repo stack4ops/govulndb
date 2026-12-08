@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-77560",
+    "GO-2026-6552"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-328g-jx67-v94g",
+  "modified": "2026-10-01T20:56:18.875153850Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25160",
+    "GO-2026-4414"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-8jmm-3xwx-w974",
+  "modified": "2026-02-05T10:26:19.277015Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

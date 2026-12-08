@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-8579",
+    "GO-2022-0833"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gfh2-7jg5-653p",
+  "modified": "2024-08-21T15:58:58.492731Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

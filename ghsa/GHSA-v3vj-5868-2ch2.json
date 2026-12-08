@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-58267",
+    "GO-2025-3984"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v3vj-5868-2ch2",
+  "modified": "2026-09-10T03:50:28.874966531Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

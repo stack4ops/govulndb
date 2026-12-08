@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-45087",
+    "GO-2026-5649"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-v25v-m36w-jp4h",
+  "modified": "2026-06-25T23:11:32.811626362Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2022-2584",
+    "GHSA-g3vv-g2j5-45f2",
+    "GO-2022-0422"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-967g-cjx4-h7j6",
+  "modified": "2026-02-03T03:08:19.655547Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

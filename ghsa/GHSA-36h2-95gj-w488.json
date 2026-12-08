@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2021-45328",
+    "CVE-2021-45328",
+    "GO-2022-0579"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-36h2-95gj-w488",
+  "modified": "2024-08-21T15:41:49.175200Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

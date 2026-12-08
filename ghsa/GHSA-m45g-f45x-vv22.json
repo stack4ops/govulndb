@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-31232",
+    "GO-2022-0915"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m45g-f45x-vv22",
+  "modified": "2024-08-21T15:58:46.171649Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

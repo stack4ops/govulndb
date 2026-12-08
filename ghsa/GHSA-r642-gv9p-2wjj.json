@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-29165",
+    "GO-2022-0455"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-r642-gv9p-2wjj",
+  "modified": "2024-08-21T15:41:51.034544Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

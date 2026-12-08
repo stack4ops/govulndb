@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-107215",
+    "GO-2026-6689"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x2q3-8cjh-766f",
+  "modified": "2026-10-19T21:41:17.838565606Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

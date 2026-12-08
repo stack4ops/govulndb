@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-11841",
+    "GO-2023-1992"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-x3jr-pf6g-c48f",
+  "modified": "2026-09-10T03:49:55.084265638Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

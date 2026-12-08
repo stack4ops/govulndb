@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-57208",
+    "GO-2026-5063"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2h46-9x5w-4wf7",
+  "modified": "2026-10-24T02:55:48.586760863Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:N/VI:L/VA:N/SC:N/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

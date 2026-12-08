@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-46617",
+    "GO-2026-5241"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-85g2-pmrx-r49q",
+  "modified": "2026-07-21T13:54:09Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

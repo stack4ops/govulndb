@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-openbao-2025-64761",
+    "CVE-2025-64761",
+    "GO-2025-4156"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7ff4-jw48-3436",
+  "modified": "2026-07-27T09:11:29.745312378Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

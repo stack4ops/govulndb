@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-61581",
+    "GO-2025-4033"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-9m49-p2j3-c6xm",
+  "modified": "2025-11-05T20:49:23Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

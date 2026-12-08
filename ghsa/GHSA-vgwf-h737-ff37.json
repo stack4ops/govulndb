@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-39830",
+    "GO-2026-5017"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vgwf-h737-ff37",
+  "modified": "2026-09-15T12:45:34.863978347Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

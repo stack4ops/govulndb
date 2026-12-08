@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-25173",
+    "GO-2023-1574"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hmfx-3pcx-653p",
+  "modified": "2026-09-10T03:49:52.072739629Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

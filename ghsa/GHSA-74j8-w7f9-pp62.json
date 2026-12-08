@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-33190"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-74j8-w7f9-pp62",
+  "modified": "2023-11-08T04:12:39.629571Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33619",
+    "GO-2026-4825"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xqq2-4j46-vwp7",
+  "modified": "2026-05-05T15:58:52.103044Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

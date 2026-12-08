@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2025-47908",
+    "GO-2024-2883"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mh55-gqvf-xfwm",
+  "modified": "2026-09-10T03:50:16.858447726Z",
+  "severity": []
+}

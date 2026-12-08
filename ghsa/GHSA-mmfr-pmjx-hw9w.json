@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-76905",
+    "GO-2026-6274"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mmfr-pmjx-hw9w",
+  "modified": "2026-09-10T03:51:14.378983908Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

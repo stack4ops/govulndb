@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "CVE-2024-30850",
+    "CVE-2024-33434",
+    "GHSA-p3j6-f45h-hw5f",
+    "GO-2024-2822"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-xfjj-f699-rc79",
+  "modified": "2026-04-06T23:18:42.166521Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2022-25327",
+    "GHSA-p93v-m2r2-4387",
+    "GO-2022-0340"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8vwm-8vj8-rqjf",
+  "modified": "2024-08-21T14:56:42.490471Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55438",
+    "GO-2026-5918"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5wg6-jmq2-53pw",
+  "modified": "2026-07-07T20:41:27.078522204Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

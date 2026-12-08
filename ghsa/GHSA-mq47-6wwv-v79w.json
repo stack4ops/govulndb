@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-3762",
+    "GO-2022-0346"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mq47-6wwv-v79w",
+  "modified": "2023-11-08T04:06:18.944877Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

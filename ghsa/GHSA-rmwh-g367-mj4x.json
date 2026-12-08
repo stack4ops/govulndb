@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-52901",
+    "GO-2025-3794"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rmwh-g367-mj4x",
+  "modified": "2025-08-04T17:22:24Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

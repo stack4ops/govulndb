@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-9121",
+    "GO-2020-0010"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-86r9-39j9-99wp",
+  "modified": "2023-11-08T03:58:37.751733Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

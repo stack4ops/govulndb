@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-86065",
+    "GO-2026-6581"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4fwh-wrm6-97xm",
+  "modified": "2026-10-01T20:55:46.977029123Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

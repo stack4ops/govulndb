@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-58419",
+    "GO-2026-6041"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-44qc-pgvp-wx7v",
+  "modified": "2026-07-22T21:11:39.227412924Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-6934"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-fmc8-p6q7-75cc",
+  "modified": "2026-11-23T20:41:37.939646571Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

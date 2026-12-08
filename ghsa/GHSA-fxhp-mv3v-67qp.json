@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-50163",
+    "GO-2026-5880"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fxhp-mv3v-67qp",
+  "modified": "2026-09-10T03:50:51.900265156Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

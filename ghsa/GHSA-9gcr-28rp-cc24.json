@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-0317",
+    "GO-2025-3559"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9gcr-28rp-cc24",
+  "modified": "2026-09-10T03:49:48.410913492Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

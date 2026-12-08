@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-19277"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f7rp-xx67-4pj9",
+  "modified": "2023-11-08T04:02:45.621044Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-52996",
+    "GO-2025-3790"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-3v48-283x-f2w4",
+  "modified": "2026-09-10T03:50:24.799630631Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

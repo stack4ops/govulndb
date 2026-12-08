@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-0210",
+    "GO-2021-0101"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jq7p-26h5-w78r",
+  "modified": "2026-09-10T03:49:05.007009932Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

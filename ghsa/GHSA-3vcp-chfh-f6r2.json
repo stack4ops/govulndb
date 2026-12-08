@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2026-18676",
+    "CVE-2026-45021",
+    "GO-2026-5102"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3vcp-chfh-f6r2",
+  "modified": "2026-09-10T03:50:45.346790306Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

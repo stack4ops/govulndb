@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-23991",
+    "GO-2026-4348"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-846p-jg2w-w324",
+  "modified": "2026-09-10T03:50:32.759493717Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

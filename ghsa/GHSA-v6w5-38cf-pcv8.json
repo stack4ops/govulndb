@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-102945",
+    "GO-2026-7015"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v6w5-38cf-pcv8",
+  "modified": "2026-11-23T20:40:55.419306352Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

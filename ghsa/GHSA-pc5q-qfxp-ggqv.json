@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-104774",
+    "GO-2026-6696"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pc5q-qfxp-ggqv",
+  "modified": "2026-10-19T21:40:49.940962982Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

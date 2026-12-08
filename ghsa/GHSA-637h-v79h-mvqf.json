@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-137181"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-637h-v79h-mvqf",
+  "modified": "2026-12-01T03:00:03.863922997Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

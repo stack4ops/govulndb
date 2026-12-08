@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-mattermost-2022-1337",
+    "CVE-2022-1337",
+    "GO-2022-0595"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f37q-q7p2-ccfc",
+  "modified": "2024-08-21T15:41:40.645864Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

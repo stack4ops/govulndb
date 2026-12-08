@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-28122",
+    "GO-2024-2632"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hj3v-m684-v259",
+  "modified": "2026-09-10T03:50:10.558183196Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

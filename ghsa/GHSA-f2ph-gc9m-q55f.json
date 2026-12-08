@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-68671",
+    "GO-2026-4321"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f2ph-gc9m-q55f",
+  "modified": "2026-02-03T03:17:23.428241Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

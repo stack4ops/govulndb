@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-kyverno-2026-40868",
+    "CVE-2026-40868",
+    "GO-2026-5575"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q93q-v844-jrqp",
+  "modified": "2026-09-10T03:51:02.758669709Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

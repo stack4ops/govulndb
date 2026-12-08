@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-4660",
+    "GO-2026-5058"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-92mm-2pjq-r785",
+  "modified": "2026-09-10T03:51:01.347100593Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

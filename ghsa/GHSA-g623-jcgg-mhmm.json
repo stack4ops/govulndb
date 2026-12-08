@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2023-50726",
+    "CVE-2023-50726",
+    "GO-2024-2643"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g623-jcgg-mhmm",
+  "modified": "2026-08-07T08:12:21.244830015Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

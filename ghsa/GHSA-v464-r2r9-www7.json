@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-12886",
+    "GO-2025-3548"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v464-r2r9-www7",
+  "modified": "2025-03-31T17:44:33.215400Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

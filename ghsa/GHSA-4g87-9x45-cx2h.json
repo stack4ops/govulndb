@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-12559",
+    "GO-2025-4169"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4g87-9x45-cx2h",
+  "modified": "2025-12-15T21:11:17.085319Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

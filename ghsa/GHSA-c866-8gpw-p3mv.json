@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-1329",
+    "GO-2024-2538"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c866-8gpw-p3mv",
+  "modified": "2024-09-26T21:10:36Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

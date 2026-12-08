@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-22822",
+    "GO-2026-4330"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-77v3-r3jw-j2v2",
+  "modified": "2026-04-16T02:14:29.314586906Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-consul-2024-10006",
+    "CVE-2024-10006",
+    "GO-2024-3241"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5c4w-8hhh-3c3h",
+  "modified": "2026-09-10T03:50:19.278291680Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

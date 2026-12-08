@@ -1,0 +1,13 @@
+{
+  "aliases": [
+    "CVE-2024-1753",
+    "GHSA-874v-pj72-92f3",
+    "GO-2024-2658"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pmf3-c36m-g5cf",
+  "modified": "2026-09-10T03:50:10.694645137Z",
+  "severity": []
+}

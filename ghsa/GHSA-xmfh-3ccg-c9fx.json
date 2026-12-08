@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-8823",
+    "GO-2026-6547"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-xmfh-3ccg-c9fx",
+  "modified": "2026-10-01T20:56:22.201788989Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

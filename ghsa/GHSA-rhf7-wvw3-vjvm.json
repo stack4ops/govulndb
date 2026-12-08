@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42091",
+    "GO-2026-5625"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rhf7-wvw3-vjvm",
+  "modified": "2026-06-25T23:11:45.118940020Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

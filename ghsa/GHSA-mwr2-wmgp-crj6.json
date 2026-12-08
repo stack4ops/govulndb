@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-openbao-2026-55775",
+    "CVE-2026-55775",
+    "GO-2026-5517"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-mwr2-wmgp-crj6",
+  "modified": "2026-09-25T14:25:33.332106011Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

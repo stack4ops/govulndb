@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-4105"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-g3v6-r8p9-wxg9",
+  "modified": "2023-11-08T04:13:24.065694Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

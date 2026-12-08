@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-1764",
+    "GO-2022-0631"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-64rh-r86q-75ff",
+  "modified": "2024-08-21T15:26:45.640199Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "CVE-2021-36157"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jphm-g89m-v42p",
+  "modified": "2023-11-08T04:06:12.475955Z",
+  "severity": []
+}

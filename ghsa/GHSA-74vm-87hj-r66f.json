@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-100349",
+    "GO-2026-6804"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-74vm-87hj-r66f",
+  "modified": "2026-11-05T23:25:38.424873011Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

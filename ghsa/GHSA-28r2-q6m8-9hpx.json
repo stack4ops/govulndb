@@ -1,0 +1,23 @@
+{
+  "aliases": [
+    "CVE-2022-26945",
+    "CVE-2022-30321",
+    "CVE-2022-30322",
+    "CVE-2022-30323",
+    "GHSA-cjr4-fv6c-f3mv",
+    "GHSA-fcgg-rvwg-jv58",
+    "GHSA-x24g-9w7v-vprh",
+    "GO-2022-0586"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-28r2-q6m8-9hpx",
+  "modified": "2024-05-20T21:27:04Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

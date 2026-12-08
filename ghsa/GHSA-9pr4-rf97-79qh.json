@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-40262",
+    "GO-2026-5295"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9pr4-rf97-79qh",
+  "modified": "2026-06-25T19:56:17.504613861Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

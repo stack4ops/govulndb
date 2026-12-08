@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-37917",
+    "GO-2023-1956"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-757p-vx43-fp9r",
+  "modified": "2026-09-10T03:49:54.343418927Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

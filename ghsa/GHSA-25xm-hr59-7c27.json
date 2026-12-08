@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-29482",
+    "GO-2020-0016"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-25xm-hr59-7c27",
+  "modified": "2026-07-08T06:27:46.198772354Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

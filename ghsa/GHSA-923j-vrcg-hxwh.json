@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-24846",
+    "GO-2026-4391"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-923j-vrcg-hxwh",
+  "modified": "2026-02-03T03:03:33.566595Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

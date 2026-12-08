@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "CVE-2019-10223",
+    "CVE-2019-17110",
+    "GHSA-2v6x-frw8-7r7f",
+    "GO-2022-0621"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c92w-72c5-9x59",
+  "modified": "2023-11-08T04:00:43.469724Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26314",
+    "GO-2026-4507"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2gjw-fg97-vg3r",
+  "modified": "2026-02-28T06:26:28.686606Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

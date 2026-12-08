@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-1002102",
+    "GO-2023-1977"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mm7g-f2gg-cw8g",
+  "modified": "2024-08-20T20:58:40.938651Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

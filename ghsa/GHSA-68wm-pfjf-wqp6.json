@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-32637"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-68wm-pfjf-wqp6",
+  "modified": "2026-07-08T06:27:57.069928944Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

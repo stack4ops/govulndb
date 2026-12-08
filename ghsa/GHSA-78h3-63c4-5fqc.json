@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-22688",
+    "GO-2026-4292"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-78h3-63c4-5fqc",
+  "modified": "2026-02-03T03:11:03.264220Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

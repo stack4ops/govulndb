@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4643",
+    "GO-2022-1184"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-6m4h-hfpp-x8cx",
+  "modified": "2024-05-20T21:42:18Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

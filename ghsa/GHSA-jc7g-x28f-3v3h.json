@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-49136",
+    "GO-2025-3745"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-jc7g-x28f-3v3h",
+  "modified": "2026-09-10T03:50:57.834073790Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

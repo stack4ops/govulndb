@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25773",
+    "GO-2026-5524"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p32q-v29x-wq9r",
+  "modified": "2026-06-25T23:11:42.528412570Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

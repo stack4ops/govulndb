@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-rclone-2026-49980",
+    "CVE-2026-49980",
+    "GO-2026-5596"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-qw24-gh76-8rvv",
+  "modified": "2026-09-10T03:50:50.290908238Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

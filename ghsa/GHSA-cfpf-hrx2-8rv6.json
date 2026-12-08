@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-68156",
+    "GO-2025-4245"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cfpf-hrx2-8rv6",
+  "modified": "2026-09-10T03:50:58.514765613Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

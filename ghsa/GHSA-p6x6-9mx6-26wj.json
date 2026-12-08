@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64175",
+    "GO-2026-4449"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p6x6-9mx6-26wj",
+  "modified": "2026-02-19T20:41:09.212728Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

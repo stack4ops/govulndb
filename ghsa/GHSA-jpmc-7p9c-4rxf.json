@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-6219",
+    "GO-2024-3313"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-jpmc-7p9c-4rxf",
+  "modified": "2026-06-26T19:45:10.889675532Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

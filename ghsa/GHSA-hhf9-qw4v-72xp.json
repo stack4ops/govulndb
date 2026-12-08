@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-12411",
+    "GO-2026-6917"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hhf9-qw4v-72xp",
+  "modified": "2026-11-06T00:25:49.008764303Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

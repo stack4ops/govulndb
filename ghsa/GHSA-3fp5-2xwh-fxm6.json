@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-32644",
+    "GO-2024-2715"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-3fp5-2xwh-fxm6",
+  "modified": "2026-09-10T03:50:10.906001718Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

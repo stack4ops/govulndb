@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-20291",
+    "GO-2021-0100"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7qw8-847f-pggm",
+  "modified": "2023-11-08T04:04:36.808520Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

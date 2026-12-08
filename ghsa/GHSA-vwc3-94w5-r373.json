@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-145372"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vwc3-94w5-r373",
+  "modified": "2026-12-05T18:47:40.256870162Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

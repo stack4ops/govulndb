@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-59347",
+    "GO-2025-3966"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-98x5-jw98-6c97",
+  "modified": "2025-09-26T16:16:47Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

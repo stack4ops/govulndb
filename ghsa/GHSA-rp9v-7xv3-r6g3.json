@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-107834",
+    "GO-2026-6697"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rp9v-7xv3-r6g3",
+  "modified": "2026-10-19T21:41:16.115574313Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

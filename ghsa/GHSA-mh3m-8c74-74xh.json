@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-21708",
+    "GO-2022-0300"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mh3m-8c74-74xh",
+  "modified": "2023-11-08T04:08:08.987087Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

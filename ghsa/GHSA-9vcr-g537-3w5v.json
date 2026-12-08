@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26191",
+    "GO-2026-5301"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9vcr-g537-3w5v",
+  "modified": "2026-06-25T19:56:32.609469346Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

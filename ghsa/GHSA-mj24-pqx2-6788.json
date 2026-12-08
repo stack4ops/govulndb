@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-5467",
+    "GO-2026-5509"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-mj24-pqx2-6788",
+  "modified": "2026-06-25T23:11:42.228433499Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

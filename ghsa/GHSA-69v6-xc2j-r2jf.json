@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-26241",
+    "GO-2022-0771"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-69v6-xc2j-r2jf",
+  "modified": "2026-07-08T06:00:35.934223631Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

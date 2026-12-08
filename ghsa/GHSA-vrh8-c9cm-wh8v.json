@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-56668",
+    "GO-2026-6474"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vrh8-c9cm-wh8v",
+  "modified": "2026-09-17T17:40:44.830526910Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

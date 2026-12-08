@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-51026"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5r3p-6rj5-7937",
+  "modified": "2026-10-23T10:55:57.079312361Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

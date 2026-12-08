@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-43636",
+    "GO-2026-4435"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5h7v-g49c-h887",
+  "modified": "2026-02-19T20:41:07.409452Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:P/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

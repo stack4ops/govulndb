@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-5196"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-33r7-wjfc-7w98",
+  "modified": "2023-11-08T04:13:45.852679Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-37154",
+    "GO-2024-2904"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7hrh-v6wp-53vw",
+  "modified": "2024-10-15T23:34:18Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-mattermost-2024-1952",
+    "CVE-2024-1952",
+    "GO-2024-2635"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-r4fm-g65h-cr54",
+  "modified": "2026-08-07T08:12:27.121581187Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

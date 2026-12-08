@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "CVE-2023-46480"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-392h-r46j-q24p",
+  "modified": "2023-11-28T17:58:40.104827Z",
+  "severity": []
+}

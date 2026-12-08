@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-32284",
+    "GO-2026-4513"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h9q6-hc68-35rp",
+  "modified": "2026-10-07T17:56:03.323669413Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

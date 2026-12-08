@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2018-19295"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p83v-8vmr-qfv9",
+  "modified": "2023-11-08T04:00:07.389859Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

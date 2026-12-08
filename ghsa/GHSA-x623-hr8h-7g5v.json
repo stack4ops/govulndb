@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-47762",
+    "GO-2023-1560"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x623-hr8h-7g5v",
+  "modified": "2024-08-20T20:58:53.532382Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-5300",
+    "GO-2022-0786"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3p3g-vpw6-4w66",
+  "modified": "2026-07-08T06:28:27.094037366Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

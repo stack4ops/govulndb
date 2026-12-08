@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-107222",
+    "GO-2026-6682"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rxcj-4pj5-74gr",
+  "modified": "2026-11-05T23:25:39.218614790Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

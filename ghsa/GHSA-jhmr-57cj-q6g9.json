@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2025-3873"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jhmr-57cj-q6g9",
+  "modified": "2025-08-18T13:57:31.011223Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-oauth2-proxy-2021-21411",
+    "CVE-2021-21411",
+    "GO-2025-3832"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-652x-m2gr-hppm",
+  "modified": "2026-07-08T06:28:09.484718486Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

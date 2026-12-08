@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-39137",
+    "GO-2022-0254"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9856-9gg9-qcmq",
+  "modified": "2026-07-08T06:29:39.134531916Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

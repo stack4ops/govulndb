@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-34037"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m7gr-5w5g-36jf",
+  "modified": "2026-08-07T08:12:01.611095017Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

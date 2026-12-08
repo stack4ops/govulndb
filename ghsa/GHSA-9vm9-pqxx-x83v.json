@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-62369",
+    "GO-2026-6563"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9vm9-pqxx-x83v",
+  "modified": "2026-10-01T20:55:52.777452175Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-38651",
+    "GO-2026-5588"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-qpv2-rwc8-c993",
+  "modified": "2026-06-25T23:11:06.416639971Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

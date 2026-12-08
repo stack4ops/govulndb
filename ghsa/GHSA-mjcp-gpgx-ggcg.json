@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2025-4224"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mjcp-gpgx-ggcg",
+  "modified": "2025-12-15T20:56:16.382783Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

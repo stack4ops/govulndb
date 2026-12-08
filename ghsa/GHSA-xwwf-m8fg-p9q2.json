@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-77403",
+    "GO-2026-6503"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xwwf-m8fg-p9q2",
+  "modified": "2026-10-01T20:55:38.792625193Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

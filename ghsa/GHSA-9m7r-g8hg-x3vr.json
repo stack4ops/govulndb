@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-65111",
+    "GO-2025-4151"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-9m7r-g8hg-x3vr",
+  "modified": "2026-05-14T21:03:52.519592Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

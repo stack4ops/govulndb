@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4123",
+    "GO-2022-1159"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-rprg-4v7q-87v7",
+  "modified": "2024-05-20T21:38:32Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

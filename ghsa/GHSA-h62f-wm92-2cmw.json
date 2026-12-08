@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-11468",
+    "GO-2021-0072"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h62f-wm92-2cmw",
+  "modified": "2023-11-08T03:58:49.599563Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

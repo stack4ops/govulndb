@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-95838",
+    "GO-2026-6796"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rp3h-jf77-q9p4",
+  "modified": "2026-10-19T21:40:52.337183596Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-envoy-2021-39206",
+    "CVE-2021-39206"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cfc2-wjcm-c8fm",
+  "modified": "2026-02-04T02:38:41.602246Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

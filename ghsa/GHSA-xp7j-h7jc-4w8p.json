@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-73294",
+    "GO-2026-6435"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-xp7j-h7jc-4w8p",
+  "modified": "2026-11-17T07:10:43.612648503Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

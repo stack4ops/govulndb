@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-91979",
+    "GO-2026-6756"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w7jp-mf2v-8342",
+  "modified": "2026-10-19T21:40:53.010838518Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

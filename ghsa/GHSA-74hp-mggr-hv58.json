@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55582",
+    "GO-2026-6291"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-74hp-mggr-hv58",
+  "modified": "2026-08-26T15:41:19.235688282Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

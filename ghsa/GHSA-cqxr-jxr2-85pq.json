@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-59168",
+    "GO-2026-6549"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cqxr-jxr2-85pq",
+  "modified": "2026-10-01T20:55:54.790807985Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

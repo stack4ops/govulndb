@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-41278"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6c7m-qwxj-mvhp",
+  "modified": "2026-07-08T06:27:43.112264222Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

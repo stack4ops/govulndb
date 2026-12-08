@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34157",
+    "GO-2026-6862"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-47hv-j4px-h3c9",
+  "modified": "2026-11-05T23:25:53.042500380Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:L/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

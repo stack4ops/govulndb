@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-46174"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4fv8-w65m-3932",
+  "modified": "2023-11-08T04:10:55.890554Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

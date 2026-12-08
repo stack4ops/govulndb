@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-30206",
+    "GO-2025-3612"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-j752-cjcj-w847",
+  "modified": "2025-04-23T15:09:48Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

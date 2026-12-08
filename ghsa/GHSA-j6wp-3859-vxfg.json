@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-41230",
+    "GO-2021-0258"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j6wp-3859-vxfg",
+  "modified": "2026-07-08T06:29:14.984452499Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

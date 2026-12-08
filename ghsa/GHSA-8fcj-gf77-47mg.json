@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-43756",
+    "GO-2023-1515"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8fcj-gf77-47mg",
+  "modified": "2023-11-08T04:10:46.341625Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

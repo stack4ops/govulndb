@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-38496",
+    "GO-2023-1965"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mmx5-32m4-wxvx",
+  "modified": "2026-09-10T03:49:42.498530978Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

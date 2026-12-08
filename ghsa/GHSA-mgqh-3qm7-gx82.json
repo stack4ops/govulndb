@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-3798",
+    "GO-2024-2777"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mgqh-3qm7-gx82",
+  "modified": "2024-06-05T16:43:20.969599Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

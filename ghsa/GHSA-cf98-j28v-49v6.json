@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-55170",
+    "GO-2026-5322"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-cf98-j28v-49v6",
+  "modified": "2026-09-10T03:51:08.477646859Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

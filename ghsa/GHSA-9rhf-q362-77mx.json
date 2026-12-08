@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-consul-2023-3518",
+    "CVE-2023-3518",
+    "GO-2024-2704"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9rhf-q362-77mx",
+  "modified": "2026-08-07T08:12:09.409683553Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

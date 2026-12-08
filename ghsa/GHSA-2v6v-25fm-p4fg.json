@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-seaweedfs-2026-72920",
+    "CVE-2026-72920",
+    "GO-2026-6351"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-2v6v-25fm-p4fg",
+  "modified": "2026-09-10T15:26:01.399739050Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

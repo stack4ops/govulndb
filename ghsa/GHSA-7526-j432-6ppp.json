@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-35607",
+    "GO-2026-5205"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7526-j432-6ppp",
+  "modified": "2026-07-21T13:47:07Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

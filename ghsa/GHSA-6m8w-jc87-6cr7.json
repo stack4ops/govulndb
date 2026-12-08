@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-46569",
+    "GO-2025-3660"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6m8w-jc87-6cr7",
+  "modified": "2026-09-10T03:50:24.280754088Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:H/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

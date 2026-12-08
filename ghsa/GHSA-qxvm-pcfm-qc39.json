@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54322",
+    "GO-2026-5600"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qxvm-pcfm-qc39",
+  "modified": "2026-07-20T21:30:41.656779439Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-seaweedfs-2026-55874",
+    "CVE-2026-55874",
+    "GO-2026-6327"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-56wq-x3wv-3ff4",
+  "modified": "2026-09-02T19:55:49.122518842Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

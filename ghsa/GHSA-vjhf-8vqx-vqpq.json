@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-22463",
+    "GO-2023-1283"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vjhf-8vqx-vqpq",
+  "modified": "2026-09-10T03:49:51.835437655Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

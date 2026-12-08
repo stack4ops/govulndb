@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-26265",
+    "GO-2021-0105"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xw37-57qp-9mm4",
+  "modified": "2026-09-10T03:49:15.235306786Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

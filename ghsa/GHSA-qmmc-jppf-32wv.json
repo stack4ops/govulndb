@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2014-9358",
+    "GO-2022-0705"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qmmc-jppf-32wv",
+  "modified": "2026-09-10T03:49:17.103007792Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

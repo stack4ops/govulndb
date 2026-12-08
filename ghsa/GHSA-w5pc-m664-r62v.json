@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33622",
+    "GO-2026-4824"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w5pc-m664-r62v",
+  "modified": "2026-03-27T21:32:44.052394Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:N/SC:H/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

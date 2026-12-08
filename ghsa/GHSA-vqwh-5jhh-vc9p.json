@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-47700",
+    "GO-2025-3906"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-vqwh-5jhh-vc9p",
+  "modified": "2025-08-29T20:52:24Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

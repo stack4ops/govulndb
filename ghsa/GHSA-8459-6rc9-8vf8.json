@@ -1,0 +1,13 @@
+{
+  "aliases": [
+    "CVE-2021-3907",
+    "GHSA-cqh2-vc2f-q4fh",
+    "GO-2022-0248"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-8459-6rc9-8vf8",
+  "modified": "2025-01-14T09:41:54.827947Z",
+  "severity": []
+}

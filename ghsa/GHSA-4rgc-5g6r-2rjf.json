@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2023-2398"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4rgc-5g6r-2rjf",
+  "modified": "2024-08-21T14:57:06.281854Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

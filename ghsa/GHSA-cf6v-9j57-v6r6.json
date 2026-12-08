@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2023-3515",
+    "CVE-2023-3515",
+    "GO-2023-1894"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-cf6v-9j57-v6r6",
+  "modified": "2026-09-10T03:49:57.164532356Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:H/PR:L/UI:R/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

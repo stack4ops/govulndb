@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-73564",
+    "GO-2026-6103"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-26gq-p25f-99cp",
+  "modified": "2026-08-18T15:10:56.272335772Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

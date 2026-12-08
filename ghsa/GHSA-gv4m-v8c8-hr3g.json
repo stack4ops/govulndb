@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-9091",
+    "GO-2026-5896"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gv4m-v8c8-hr3g",
+  "modified": "2026-07-07T16:11:23.584657141Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

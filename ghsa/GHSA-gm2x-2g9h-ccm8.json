@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33762",
+    "GO-2026-4909"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-gm2x-2g9h-ccm8",
+  "modified": "2026-11-02T23:15:03.598995490Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

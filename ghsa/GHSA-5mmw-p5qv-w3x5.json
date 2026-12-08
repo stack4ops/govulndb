@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-45292",
+    "GO-2023-2386"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5mmw-p5qv-w3x5",
+  "modified": "2023-12-14T22:03:11Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

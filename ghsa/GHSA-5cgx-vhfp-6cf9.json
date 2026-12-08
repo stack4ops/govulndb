@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-8568",
+    "GO-2022-0629"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5cgx-vhfp-6cf9",
+  "modified": "2023-11-08T04:04:17.363667Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

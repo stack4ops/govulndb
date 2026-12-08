@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-mattermost-2024-41926",
+    "CVE-2024-41926",
+    "GO-2024-3022"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9fpw-c9x7-cv3j",
+  "modified": "2025-07-09T16:41:20Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

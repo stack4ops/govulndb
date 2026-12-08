@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-25809",
+    "GO-2023-1682"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-m8cg-xc2p-r3fc",
+  "modified": "2026-09-10T03:49:53.094083638Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

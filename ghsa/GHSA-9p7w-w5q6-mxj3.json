@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-41184",
+    "GO-2026-5888"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9p7w-w5q6-mxj3",
+  "modified": "2026-07-07T16:11:05.825939673Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:L/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-openbao-2026-46358",
+    "CVE-2026-46358",
+    "GO-2026-5574"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q8cj-789h-vg24",
+  "modified": "2026-08-17T08:10:52.421980714Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

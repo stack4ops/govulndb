@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-73232",
+    "GO-2026-6369"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jcvh-xf52-2cwm",
+  "modified": "2026-09-10T15:25:52.698580861Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

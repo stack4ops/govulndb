@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2019-19025",
+    "GHSA-gcqm-v682-ccw6",
+    "GO-2022-0876"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rffr-c932-cpxv",
+  "modified": "2024-09-06T21:54:42Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

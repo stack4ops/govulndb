@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2024-37152",
+    "CVE-2024-37152",
+    "GO-2024-2902"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-87p9-x75h-p4j2",
+  "modified": "2026-09-10T03:50:14.980997861Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-9594",
+    "GO-2024-3204"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8jpg-62jc-hwhr",
+  "modified": "2024-11-08T22:16:25Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:H/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:A/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

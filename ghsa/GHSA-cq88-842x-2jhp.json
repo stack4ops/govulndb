@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-31483",
+    "GO-2025-3591"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cq88-842x-2jhp",
+  "modified": "2025-04-09T17:42:02.482719Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-3299",
+    "GO-2024-2669"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-9jfx-84v9-2rr2",
+  "modified": "2024-09-26T21:43:03Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:H/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

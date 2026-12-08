@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41262",
+    "GO-2026-5812"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gm7f-v959-fr2g",
+  "modified": "2026-07-07T20:41:04.894897307Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-28109"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vq59-5x26-h639",
+  "modified": "2026-09-10T03:49:56.904682485Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

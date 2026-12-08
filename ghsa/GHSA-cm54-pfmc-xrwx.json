@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2025-68938",
+    "CVE-2025-68938",
+    "GO-2025-4258"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cm54-pfmc-xrwx",
+  "modified": "2026-01-03T12:26:09.044429Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

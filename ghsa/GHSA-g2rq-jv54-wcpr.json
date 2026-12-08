@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-59346",
+    "GO-2025-3968"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-g2rq-jv54-wcpr",
+  "modified": "2025-09-26T16:16:15Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

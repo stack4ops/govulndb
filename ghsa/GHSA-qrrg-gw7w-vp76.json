@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-grafana-2023-1410",
+    "CVE-2023-1410"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qrrg-gw7w-vp76",
+  "modified": "2026-07-08T06:29:24.762272470Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

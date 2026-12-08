@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-25168",
+    "GO-2023-1555"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-66p8-j459-rq63",
+  "modified": "2026-02-04T02:29:47.002889Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

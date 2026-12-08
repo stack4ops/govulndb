@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-16886",
+    "GO-2021-0077"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h6xx-pmxh-3wgp",
+  "modified": "2026-09-10T03:49:28.808778898Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

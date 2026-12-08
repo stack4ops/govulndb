@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-nats-2026-33222",
+    "CVE-2026-33222",
+    "GO-2026-4832"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9983-vrx2-fg9c",
+  "modified": "2026-09-10T03:51:00.141834623Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

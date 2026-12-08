@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-git-lfs-2026-105802",
+    "CVE-2026-105802",
+    "GO-2026-7024"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xrgv-7vx6-5vx6",
+  "modified": "2026-11-27T06:56:03.210391504Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

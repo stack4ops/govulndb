@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-0106"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8686-4cr3-76wj",
+  "modified": "2023-11-08T04:11:05.638659Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

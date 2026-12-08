@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-1485",
+    "GO-2024-2576"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-84xv-jfrm-h4gm",
+  "modified": "2026-09-10T03:50:05.457573639Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

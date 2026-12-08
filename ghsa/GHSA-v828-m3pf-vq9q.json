@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-64868",
+    "GO-2026-6245"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v828-m3pf-vq9q",
+  "modified": "2026-08-18T15:10:43.750101561Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

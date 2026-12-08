@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-59341",
+    "GO-2025-3962"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-49pv-gwxp-532r",
+  "modified": "2026-09-10T03:50:28.013579511Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

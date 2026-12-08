@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-32172",
+    "GO-2023-1896"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7j6x-42mm-p7jm",
+  "modified": "2024-08-20T20:58:39.655453Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

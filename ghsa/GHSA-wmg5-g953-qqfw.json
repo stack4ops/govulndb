@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2023-24999",
+    "CVE-2023-24999",
+    "GO-2023-1900"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wmg5-g953-qqfw",
+  "modified": "2026-09-10T03:49:57.278956495Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

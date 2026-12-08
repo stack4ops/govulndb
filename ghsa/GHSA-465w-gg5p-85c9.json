@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-1762",
+    "GO-2022-0626"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-465w-gg5p-85c9",
+  "modified": "2024-08-21T15:27:05.358424Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

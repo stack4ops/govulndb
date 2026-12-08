@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-9639",
+    "GO-2026-6935"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j93m-3j9p-m5m8",
+  "modified": "2026-11-23T20:41:29.123766728Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

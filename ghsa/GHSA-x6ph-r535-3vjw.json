@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-53945",
+    "GO-2025-3816"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x6ph-r535-3vjw",
+  "modified": "2026-09-10T03:50:57.949638450Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

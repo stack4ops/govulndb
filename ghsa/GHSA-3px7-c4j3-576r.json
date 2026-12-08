@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-grafana-2025-3260",
+    "CVE-2025-3260",
+    "GO-2025-3740"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3px7-c4j3-576r",
+  "modified": "2026-09-10T03:50:24.785306297Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

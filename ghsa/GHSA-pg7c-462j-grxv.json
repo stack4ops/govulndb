@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-4635",
+    "GO-2026-5820"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pg7c-462j-grxv",
+  "modified": "2026-07-07T16:11:32.973521518Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

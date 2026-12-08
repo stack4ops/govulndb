@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-35936",
+    "GO-2022-0760"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f92v-grc2-w2fg",
+  "modified": "2024-08-21T15:41:39.047766Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

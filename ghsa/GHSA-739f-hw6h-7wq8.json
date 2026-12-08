@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-35930",
+    "GO-2022-0759"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-739f-hw6h-7wq8",
+  "modified": "2026-09-10T03:49:42.503477951Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

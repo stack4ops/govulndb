@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-3564",
+    "GO-2021-0088"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x4rg-4545-4w7w",
+  "modified": "2026-09-10T03:49:12.304569844Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-8396",
+    "GO-2025-3953"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-p768-c3pr-6459",
+  "modified": "2026-09-10T03:50:28.569739781Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-grafana-2020-13379",
+    "CVE-2020-13379"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wc9w-wvq2-ffm9",
+  "modified": "2023-12-06T01:00:10.672817Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N/E:F/RL:O/RC:C",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2023-40029",
+    "CVE-2023-40029",
+    "GO-2023-2049"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-fwr2-64vr-xv9m",
+  "modified": "2024-08-21T14:41:49.397772Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

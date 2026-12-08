@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-cert-manager-2026-25518",
+    "CVE-2026-25518",
+    "GO-2026-4399"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gx3x-vq4p-mhhv",
+  "modified": "2026-09-10T03:50:35.167059566Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

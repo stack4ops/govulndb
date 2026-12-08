@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-58420",
+    "GO-2026-6032"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5ggr-2f2h-jmvm",
+  "modified": "2026-07-22T21:11:43.657121427Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-101084",
+    "GO-2026-5678"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vw82-7fv8-r6gp",
+  "modified": "2026-09-28T11:55:34.404271139Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

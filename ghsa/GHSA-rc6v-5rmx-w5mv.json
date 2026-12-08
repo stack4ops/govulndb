@@ -1,0 +1,20 @@
+{
+  "aliases": [
+    "GO-2026-5614"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rc6v-5rmx-w5mv",
+  "modified": "2026-06-25T23:11:49.064929648Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:P/AC:L/PR:H/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

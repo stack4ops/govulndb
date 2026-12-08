@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-56514",
+    "GO-2025-3363"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cwrh-575j-8vr3",
+  "modified": "2025-01-07T16:27:05.372940Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

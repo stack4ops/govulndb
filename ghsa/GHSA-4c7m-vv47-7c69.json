@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-14958",
+    "GO-2022-0788"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4c7m-vv47-7c69",
+  "modified": "2024-08-21T15:58:30.165636Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

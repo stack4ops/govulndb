@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-2431",
+    "GO-2023-1864"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xc8m-28vv-4pjc",
+  "modified": "2026-09-10T03:49:57.135066720Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

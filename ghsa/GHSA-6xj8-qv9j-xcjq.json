@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-73505",
+    "GO-2026-6108"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6xj8-qv9j-xcjq",
+  "modified": "2026-08-18T15:10:42.879355671Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

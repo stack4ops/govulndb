@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-58158",
+    "GO-2025-3926"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w469-hj2f-jpr5",
+  "modified": "2025-09-17T17:27:12.391486Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

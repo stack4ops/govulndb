@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-50463",
+    "GO-2023-2394"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rxg9-hgq7-8pwx",
+  "modified": "2024-01-02T18:56:29.026970Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

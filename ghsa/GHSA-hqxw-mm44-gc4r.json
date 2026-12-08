@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-39156"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hqxw-mm44-gc4r",
+  "modified": "2026-09-10T03:49:27.092104775Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

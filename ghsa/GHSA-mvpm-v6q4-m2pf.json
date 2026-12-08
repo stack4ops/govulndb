@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33067",
+    "GO-2026-4747"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mvpm-v6q4-m2pf",
+  "modified": "2026-03-23T18:56:22.398411Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2014-6407",
+    "GO-2022-0630"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5qgp-p5jc-w2rm",
+  "modified": "2026-09-10T03:49:16.875720177Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

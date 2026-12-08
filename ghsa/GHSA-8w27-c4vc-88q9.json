@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-concourse-2026-49826",
+    "CVE-2026-49826",
+    "GO-2026-5866"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-8w27-c4vc-88q9",
+  "modified": "2026-08-19T09:55:28.952979039Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

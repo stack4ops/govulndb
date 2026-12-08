@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-36067",
+    "GO-2021-0054"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p64j-r5f4-pwwx",
+  "modified": "2023-11-08T04:03:40.257941Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

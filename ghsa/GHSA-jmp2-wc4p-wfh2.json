@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-30844",
+    "GO-2023-1764"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-jmp2-wc4p-wfh2",
+  "modified": "2024-08-20T20:58:43.745045Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

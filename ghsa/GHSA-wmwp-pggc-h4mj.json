@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-19619",
+    "GO-2021-0086"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wmwp-pggc-h4mj",
+  "modified": "2023-11-08T04:01:28.731571Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

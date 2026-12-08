@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-6476",
+    "GO-2024-2458"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-p4rx-7wvg-fwrc",
+  "modified": "2024-06-28T15:58:33.081759Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

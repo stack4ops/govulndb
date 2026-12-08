@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64432",
+    "GO-2025-4103"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-38jw-g2qx-4286",
+  "modified": "2026-09-10T03:50:30.375731387Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

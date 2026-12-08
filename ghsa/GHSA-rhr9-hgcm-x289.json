@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-29771",
+    "GO-2026-4608"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rhr9-hgcm-x289",
+  "modified": "2026-03-23T04:56:15.107150790Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

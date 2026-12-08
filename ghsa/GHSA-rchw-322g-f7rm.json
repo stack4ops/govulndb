@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-28279",
+    "GO-2026-4579"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rchw-322g-f7rm",
+  "modified": "2026-03-23T04:56:03.882983230Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:H/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

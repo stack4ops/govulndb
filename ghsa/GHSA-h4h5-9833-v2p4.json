@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-22030",
+    "GO-2024-3161"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h4h5-9833-v2p4",
+  "modified": "2026-09-10T03:50:18.186666539Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

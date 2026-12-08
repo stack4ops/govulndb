@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-32771",
+    "GO-2026-4712"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f7cq-gvh6-qr25",
+  "modified": "2026-05-05T15:55:50.022212Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

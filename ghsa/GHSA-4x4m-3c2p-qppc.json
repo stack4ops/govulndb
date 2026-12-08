@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-5187",
+    "GO-2025-3915"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4x4m-3c2p-qppc",
+  "modified": "2026-09-10T03:50:26.670712042Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-17075",
+    "GO-2021-0078"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5p4h-3377-7w67",
+  "modified": "2024-05-20T19:54:47Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-3697",
+    "GO-2021-0070"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q3j5-32m5-58c2",
+  "modified": "2026-09-10T03:49:10.275806429Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

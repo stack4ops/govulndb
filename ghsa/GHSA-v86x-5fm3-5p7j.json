@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-alertmanager-2023-40577",
+    "CVE-2023-40577",
+    "GO-2023-2020"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v86x-5fm3-5p7j",
+  "modified": "2026-09-10T03:49:57.764922277Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

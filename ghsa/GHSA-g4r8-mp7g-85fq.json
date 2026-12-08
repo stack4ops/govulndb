@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-46815",
+    "GO-2025-3671"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-g4r8-mp7g-85fq",
+  "modified": "2025-05-15T20:41:59.229412Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

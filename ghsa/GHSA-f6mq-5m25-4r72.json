@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-20329",
+    "GO-2021-0112"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f6mq-5m25-4r72",
+  "modified": "2024-09-17T15:38:07Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

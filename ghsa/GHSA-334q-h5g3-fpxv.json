@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55784",
+    "GO-2026-6326"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-334q-h5g3-fpxv",
+  "modified": "2026-09-02T19:55:41.418108937Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

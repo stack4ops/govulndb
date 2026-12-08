@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-0495",
+    "GO-2025-3527"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m4gq-fm9h-8q75",
+  "modified": "2026-09-10T03:50:56.838694902Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:L/VI:N/VA:N/SC:H/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

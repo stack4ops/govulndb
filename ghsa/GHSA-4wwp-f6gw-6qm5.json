@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2026-85175",
+    "GO-2026-6663"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4wwp-f6gw-6qm5",
+  "modified": "2026-10-07T17:55:53.527130104Z",
+  "severity": []
+}

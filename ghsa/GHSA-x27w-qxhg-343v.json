@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-14623",
+    "GO-2022-0887"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x27w-qxhg-343v",
+  "modified": "2024-08-21T15:58:39.070062Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

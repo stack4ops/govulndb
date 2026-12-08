@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-145366"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jjv7-h974-mjch",
+  "modified": "2026-12-05T18:48:25.161376646Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

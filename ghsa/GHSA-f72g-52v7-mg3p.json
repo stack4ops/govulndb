@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-9081",
+    "GO-2025-3978"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-f72g-52v7-mg3p",
+  "modified": "2025-09-26T16:23:18Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

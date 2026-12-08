@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-45721",
+    "GO-2026-5772"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-xwcr-wm99-g9jc",
+  "modified": "2026-06-25T23:11:38.757764688Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-49823",
+    "GO-2026-5846"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3r8v-2xmj-5c39",
+  "modified": "2026-07-07T16:11:17.250544506Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

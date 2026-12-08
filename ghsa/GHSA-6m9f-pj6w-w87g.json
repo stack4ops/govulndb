@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-22651"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-6m9f-pj6w-w87g",
+  "modified": "2026-07-08T06:27:39.606854118Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-26279",
+    "GO-2022-0779"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-27pv-q55r-222g",
+  "modified": "2026-09-10T03:49:14.888691728Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

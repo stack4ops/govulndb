@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-golang-2022-27664",
+    "CVE-2022-27664",
+    "GO-2022-0969"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-69cg-p879-7622",
+  "modified": "2026-09-10T03:50:07.184512749Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

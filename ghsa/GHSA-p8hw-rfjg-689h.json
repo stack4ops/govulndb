@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2025-54286",
+    "GO-2025-4003"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p8hw-rfjg-689h",
+  "modified": "2026-09-10T03:50:29.980184458Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:A/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-71493",
+    "GO-2026-6439"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mmg6-4qmv-6pc8",
+  "modified": "2026-09-10T15:25:35.065057258Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-47952",
+    "GO-2025-3719"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-vrch-868g-9jx5",
+  "modified": "2025-11-27T08:59:46.377512Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

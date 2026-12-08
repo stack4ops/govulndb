@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-134454",
+    "GO-2026-5809"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vgrc-hq28-p3xp",
+  "modified": "2026-11-21T18:11:01.823494179Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

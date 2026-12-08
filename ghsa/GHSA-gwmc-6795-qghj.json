@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-24686",
+    "GO-2022-0600"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gwmc-6795-qghj",
+  "modified": "2024-08-21T15:41:50.046177Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2024-3339"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8wcc-m6j2-qxvm",
+  "modified": "2024-12-23T17:13:22Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

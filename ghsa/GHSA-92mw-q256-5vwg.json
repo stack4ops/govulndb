@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2024-22424"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-92mw-q256-5vwg",
+  "modified": "2026-09-10T03:50:09.284977620Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

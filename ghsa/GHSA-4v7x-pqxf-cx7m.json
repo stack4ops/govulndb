@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-golang-2023-45288",
+    "CVE-2023-45288",
+    "GO-2024-2687"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4v7x-pqxf-cx7m",
+  "modified": "2026-09-10T03:50:11.106451165Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

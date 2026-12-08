@@ -1,0 +1,20 @@
+{
+  "aliases": [
+    "BIT-seaweedfs-2026-54917",
+    "BIT-seaweedfs-2026-58372",
+    "CVE-2026-54917",
+    "CVE-2026-58372",
+    "GO-2026-6221"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w62w-66v9-vvgv",
+  "modified": "2026-09-25T14:25:32.933982123Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

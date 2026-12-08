@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2022-42968",
+    "CVE-2022-42968",
+    "GO-2022-1065"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-w8xw-7crf-h23x",
+  "modified": "2024-08-21T16:28:35.419206Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

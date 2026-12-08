@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-oauth2-proxy-2026-40574",
+    "CVE-2026-40574",
+    "GO-2026-5314"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c5c4-8r6x-56w3",
+  "modified": "2026-07-21T13:56:41Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

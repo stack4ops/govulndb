@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42571",
+    "GO-2026-5632"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-rpfr-x88x-xwcw",
+  "modified": "2026-06-25T23:11:34.995761124Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

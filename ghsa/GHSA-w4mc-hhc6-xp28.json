@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55187",
+    "GO-2026-5688"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w4mc-hhc6-xp28",
+  "modified": "2026-09-02T23:45:04.683184025Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

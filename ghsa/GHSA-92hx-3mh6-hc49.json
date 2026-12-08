@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-1260"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-92hx-3mh6-hc49",
+  "modified": "2026-05-04T09:00:06.750168469Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

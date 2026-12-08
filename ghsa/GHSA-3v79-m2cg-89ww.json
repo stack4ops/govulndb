@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-52833",
+    "GO-2026-6004"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3v79-m2cg-89ww",
+  "modified": "2026-07-21T19:18:54.329479600Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

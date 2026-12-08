@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-harbor-2024-22278",
+    "CVE-2024-22278",
+    "GO-2024-3013"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hw28-333w-qxp3",
+  "modified": "2024-11-18T16:26:57Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:H/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

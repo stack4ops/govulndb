@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-9301",
+    "GO-2026-5844"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-qm7q-rcm2-3frc",
+  "modified": "2026-07-07T16:11:25.628007041Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

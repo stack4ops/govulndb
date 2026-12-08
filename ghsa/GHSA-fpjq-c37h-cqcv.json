@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-kyverno-2026-41485",
+    "CVE-2026-41485",
+    "GO-2026-5374"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fpjq-c37h-cqcv",
+  "modified": "2026-09-10T03:50:44.191503634Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

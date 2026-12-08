@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-70963",
+    "GO-2026-4455"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9f8m-9547-2gqm",
+  "modified": "2026-02-19T20:41:22.361003Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

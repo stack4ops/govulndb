@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26292",
+    "GO-2026-6344"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-rc56-rj3f-xggf",
+  "modified": "2026-09-10T15:25:36.275746967Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-12283"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mx43-r985-5h4m",
+  "modified": "2023-11-08T04:02:09.885872Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

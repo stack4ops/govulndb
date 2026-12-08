@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-47215",
+    "GO-2026-5715"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wqcr-7rf3-f64m",
+  "modified": "2026-06-25T23:11:43.816610101Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

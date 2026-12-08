@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-11769",
+    "GO-2026-5355"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fcw4-wwqm-m8cf",
+  "modified": "2026-06-25T19:56:33.711532303Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

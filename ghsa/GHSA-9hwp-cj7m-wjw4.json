@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-5195"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9hwp-cj7m-wjw4",
+  "modified": "2023-11-08T04:13:45.789786Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

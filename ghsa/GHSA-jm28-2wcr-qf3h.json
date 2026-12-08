@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-67439",
+    "GO-2026-6144"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jm28-2wcr-qf3h",
+  "modified": "2026-08-18T15:10:56.335401826Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

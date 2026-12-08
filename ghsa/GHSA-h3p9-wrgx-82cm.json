@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "CVE-2019-19316",
+    "GHSA-4rvg-555h-r626",
+    "GO-2022-0839"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h3p9-wrgx-82cm",
+  "modified": "2026-09-10T03:49:14.757553090Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2026-55797",
+    "CVE-2026-55797",
+    "GO-2026-6701"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-j6cw-g6p4-7hch",
+  "modified": "2026-10-21T03:11:56.486094067Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

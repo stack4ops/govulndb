@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-18883",
+    "GO-2025-4198"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w8cc-3h7q-jhc3",
+  "modified": "2025-12-09T17:57:50.668315Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-56750",
+    "GO-2026-6072"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-rgv6-xp99-6mgj",
+  "modified": "2026-07-27T17:11:30.612072240Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

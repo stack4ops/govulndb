@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25726",
+    "GO-2026-5350"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f8xp-wvcx-p6f4",
+  "modified": "2026-06-25T19:56:09.241472515Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

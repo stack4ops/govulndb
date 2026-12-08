@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2015-3630",
+    "GO-2022-0638"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8fvr-5rqf-3wwh",
+  "modified": "2024-08-21T15:41:49.584230Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

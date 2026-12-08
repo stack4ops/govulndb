@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-84320",
+    "GO-2026-6788"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jrq7-xrjx-pcfw",
+  "modified": "2026-10-19T21:40:47.037315547Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

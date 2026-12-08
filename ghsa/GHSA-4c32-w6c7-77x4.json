@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-33967"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4c32-w6c7-77x4",
+  "modified": "2026-09-10T03:50:01.907578157Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

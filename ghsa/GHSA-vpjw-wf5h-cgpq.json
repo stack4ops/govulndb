@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-72804",
+    "GO-2026-6407"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vpjw-wf5h-cgpq",
+  "modified": "2026-09-10T15:25:51.866926336Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

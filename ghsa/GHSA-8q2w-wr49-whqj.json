@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-29777",
+    "GO-2026-4679"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8q2w-wr49-whqj",
+  "modified": "2026-09-10T03:50:38.348460363Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:N/SC:H/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

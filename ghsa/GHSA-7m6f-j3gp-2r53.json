@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-145236"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7m6f-j3gp-2r53",
+  "modified": "2026-12-05T18:48:25.159805624Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

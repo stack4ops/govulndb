@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-16884",
+    "GO-2021-0085"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fgv8-vj5c-2ppq",
+  "modified": "2026-09-10T03:48:32.085889707Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

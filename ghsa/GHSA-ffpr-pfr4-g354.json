@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-3636",
+    "GO-2026-5818"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-ffpr-pfr4-g354",
+  "modified": "2026-07-07T16:11:09.574673447Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

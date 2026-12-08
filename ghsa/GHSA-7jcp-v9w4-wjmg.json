@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-7374",
+    "GO-2026-5848"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-7jcp-v9w4-wjmg",
+  "modified": "2026-09-10T03:50:46.239164927Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

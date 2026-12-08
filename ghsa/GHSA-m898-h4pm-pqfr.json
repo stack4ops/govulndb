@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-28955"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-m898-h4pm-pqfr",
+  "modified": "2026-07-08T06:28:20.942777853Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

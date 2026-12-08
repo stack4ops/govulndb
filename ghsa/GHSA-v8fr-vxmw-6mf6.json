@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-46702",
+    "GO-2025-3796"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v8fr-vxmw-6mf6",
+  "modified": "2025-07-28T20:42:15.186805Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

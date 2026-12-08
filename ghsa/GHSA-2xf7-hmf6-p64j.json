@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-20796",
+    "GO-2026-4495"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-2xf7-hmf6-p64j",
+  "modified": "2026-02-23T19:41:17.607287Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

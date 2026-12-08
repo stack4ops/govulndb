@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-workflows-2025-62157",
+    "CVE-2025-62157",
+    "GO-2025-4024"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c2hv-4pfj-mm2r",
+  "modified": "2026-09-10T03:50:29.581224253Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

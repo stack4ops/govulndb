@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-cosign-2026-39395",
+    "CVE-2026-39395",
+    "GO-2026-5694"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w6c6-c85g-mmv6",
+  "modified": "2026-11-12T18:30:04.016897487Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

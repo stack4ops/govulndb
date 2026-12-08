@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-31022",
+    "GO-2022-0470"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9w9f-6mg8-jp7w",
+  "modified": "2026-09-10T03:49:49.271805470Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

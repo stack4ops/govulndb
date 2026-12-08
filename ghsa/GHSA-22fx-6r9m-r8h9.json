@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-29659"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-22fx-6r9m-r8h9",
+  "modified": "2026-11-12T22:45:03.578496051Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

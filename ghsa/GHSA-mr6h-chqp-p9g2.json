@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2014-8681",
+    "GO-2020-0021"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mr6h-chqp-p9g2",
+  "modified": "2023-11-08T03:57:45.844565Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

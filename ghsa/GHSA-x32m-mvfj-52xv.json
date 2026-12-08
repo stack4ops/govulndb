@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2024-21652",
+    "BIT-argo-cd-2024-21662",
+    "CVE-2024-21652",
+    "CVE-2024-21662",
+    "GHSA-2vgg-9h6w-m454",
+    "GO-2024-2652"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-x32m-mvfj-52xv",
+  "modified": "2026-08-07T08:12:19.844646241Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

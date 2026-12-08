@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-22545",
+    "GO-2026-4786"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-rv67-7w2g-7976",
+  "modified": "2026-03-23T18:56:23.696710Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44670",
+    "GO-2026-4992"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-2h64-c999-c9r6",
+  "modified": "2026-06-08T20:11:15Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

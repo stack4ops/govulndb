@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-43565",
+    "GO-2022-0968"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-gwc9-m7rh-j2ww",
+  "modified": "2026-09-10T03:49:45.727312449Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

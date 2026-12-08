@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-10846",
+    "GO-2025-3412"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-36gq-35j3-p9r9",
+  "modified": "2025-04-28T14:09:27Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

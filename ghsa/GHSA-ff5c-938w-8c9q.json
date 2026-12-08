@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-grafana-2022-35957",
+    "CVE-2022-35957",
+    "GO-2024-2847"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-ff5c-938w-8c9q",
+  "modified": "2026-09-10T03:50:00.263101057Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

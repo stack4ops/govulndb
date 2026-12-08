@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-47909",
+    "GO-2025-3884"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-82ff-hg59-8x73",
+  "modified": "2026-09-10T03:50:58.061253458Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

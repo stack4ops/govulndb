@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-48788",
+    "GO-2026-5804"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4c8j-mgm4-qqvp",
+  "modified": "2026-07-07T16:11:13.898247373Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

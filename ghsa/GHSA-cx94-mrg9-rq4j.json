@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-29189",
+    "GO-2022-0461"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cx94-mrg9-rq4j",
+  "modified": "2023-11-08T04:09:09.299323Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

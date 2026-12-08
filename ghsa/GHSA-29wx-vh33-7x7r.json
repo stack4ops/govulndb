@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-51744",
+    "GO-2024-3250"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-29wx-vh33-7x7r",
+  "modified": "2026-09-10T03:50:20.232143805Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

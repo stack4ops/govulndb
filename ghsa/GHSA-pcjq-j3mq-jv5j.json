@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-23645",
+    "GO-2026-4324"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pcjq-j3mq-jv5j",
+  "modified": "2026-02-03T22:41:08.534097Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

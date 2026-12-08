@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-41091",
+    "GO-2024-2500"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3fwx-pjgw-3558",
+  "modified": "2026-09-10T03:50:04.752424169Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

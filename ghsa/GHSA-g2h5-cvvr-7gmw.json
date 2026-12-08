@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-59342",
+    "GO-2025-3967"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g2h5-cvvr-7gmw",
+  "modified": "2026-09-10T03:50:28.407413552Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

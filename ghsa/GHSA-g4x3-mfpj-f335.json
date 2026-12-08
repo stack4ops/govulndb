@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-52354",
+    "GO-2024-2478"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-g4x3-mfpj-f335",
+  "modified": "2026-09-10T03:50:00.231931079Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

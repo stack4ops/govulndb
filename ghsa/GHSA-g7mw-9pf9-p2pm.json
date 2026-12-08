@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2014-125064",
+    "GO-2023-1494"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-g7mw-9pf9-p2pm",
+  "modified": "2023-11-08T03:57:34.390027Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

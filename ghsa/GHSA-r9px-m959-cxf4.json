@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-21614",
+    "GO-2025-3367"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-r9px-m959-cxf4",
+  "modified": "2026-09-10T03:50:22.178489689Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

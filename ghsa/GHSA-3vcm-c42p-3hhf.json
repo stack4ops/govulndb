@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-9076",
+    "GO-2025-3950"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3vcm-c42p-3hhf",
+  "modified": "2025-09-17T17:42:10.953954Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

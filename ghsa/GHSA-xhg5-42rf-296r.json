@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-33959",
+    "GO-2023-1832"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xhg5-42rf-296r",
+  "modified": "2026-09-10T03:49:57.187077055Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

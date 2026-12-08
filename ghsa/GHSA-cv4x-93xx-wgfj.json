@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33022",
+    "GO-2026-4730"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cv4x-93xx-wgfj",
+  "modified": "2026-09-10T03:50:38.709503818Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2025-6203",
+    "CVE-2025-6203",
+    "GO-2025-3924"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8f82-53h8-2p34",
+  "modified": "2026-09-10T03:50:57.952830940Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

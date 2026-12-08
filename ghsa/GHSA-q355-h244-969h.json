@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-55300",
+    "GO-2025-3874"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q355-h244-969h",
+  "modified": "2025-08-19T04:59:36.107083Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-51699",
+    "GO-2024-2644"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wx8q-4gm9-rj2g",
+  "modified": "2026-09-10T03:50:10.895707861Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

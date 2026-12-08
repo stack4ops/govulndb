@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-3801",
+    "GO-2024-2775"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m738-584h-26p6",
+  "modified": "2024-06-05T16:43:13.427195Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

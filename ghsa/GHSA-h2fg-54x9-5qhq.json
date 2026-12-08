@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2020-26521",
+    "GHSA-hmm9-r2m2-qg9w",
+    "GO-2022-0402"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h2fg-54x9-5qhq",
+  "modified": "2026-09-10T03:49:12.147242460Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

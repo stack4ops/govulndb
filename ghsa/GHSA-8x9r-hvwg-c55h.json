@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-35454",
+    "GO-2026-5270"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8x9r-hvwg-c55h",
+  "modified": "2026-06-25T19:56:08.232001451Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "aliases": [
+    "BIT-cilium-2022-29178",
+    "BIT-cilium-operator-2022-29178",
+    "BIT-cilium-proxy-2022-29178",
+    "BIT-hubble-2022-29178",
+    "BIT-hubble-relay-2022-29178",
+    "BIT-hubble-ui-2022-29178",
+    "BIT-hubble-ui-backend-2022-29178",
+    "CVE-2022-29178",
+    "GO-2022-0457"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6p8v-8cq8-v2r3",
+  "modified": "2026-09-10T03:49:31.277999630Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

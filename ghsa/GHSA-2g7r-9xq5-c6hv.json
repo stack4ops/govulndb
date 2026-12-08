@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-5036",
+    "GO-2023-2065"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2g7r-9xq5-c6hv",
+  "modified": "2024-08-21T14:56:48.598162Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

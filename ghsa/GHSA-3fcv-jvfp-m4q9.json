@@ -1,0 +1,20 @@
+{
+  "aliases": [
+    "BIT-cilium-2026-49445",
+    "BIT-cilium-operator-2026-49445",
+    "BIT-hubble-relay-2026-49445",
+    "CVE-2026-49445",
+    "GO-2026-5905"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-3fcv-jvfp-m4q9",
+  "modified": "2026-07-20T08:41:18.912957805Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-47262",
+    "GO-2026-5475"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jpcc-p29g-p8mq",
+  "modified": "2026-09-10T03:50:50.032144703Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

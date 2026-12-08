@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54680",
+    "GO-2026-6142"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-mjqf-28ph-426h",
+  "modified": "2026-09-10T03:50:52.755484247Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

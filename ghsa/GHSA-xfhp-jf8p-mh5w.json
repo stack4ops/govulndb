@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-6257",
+    "GO-2024-2948"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xfhp-jf8p-mh5w",
+  "modified": "2026-09-10T03:50:16.139584626Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

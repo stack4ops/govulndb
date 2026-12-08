@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-26277",
+    "GO-2022-0787"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-47wr-426j-fr82",
+  "modified": "2026-07-08T05:59:50.632396529Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

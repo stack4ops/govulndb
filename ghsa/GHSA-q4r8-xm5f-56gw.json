@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-30836",
+    "GO-2026-4775"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-q4r8-xm5f-56gw",
+  "modified": "2026-09-10T03:50:40.575660871Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

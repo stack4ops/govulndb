@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-35183",
+    "GO-2024-2863"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8fg7-hp93-qhvr",
+  "modified": "2026-09-10T03:50:13.554423734Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

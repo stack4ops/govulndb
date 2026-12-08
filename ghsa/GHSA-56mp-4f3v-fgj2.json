@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-50551",
+    "GO-2026-5967"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-56mp-4f3v-fgj2",
+  "modified": "2026-07-21T19:19:09.843167582Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

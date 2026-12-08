@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-18903",
+    "GO-2026-4305"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fcwg-45jh-5qhf",
+  "modified": "2026-02-26T18:56:14.893765Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-59824",
+    "GO-2025-3979"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-hqrf-67pm-wgfq",
+  "modified": "2025-10-23T20:12:50Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:H/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

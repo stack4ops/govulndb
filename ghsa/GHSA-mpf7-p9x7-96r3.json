@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-27808",
+    "GO-2026-4558"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mpf7-p9x7-96r3",
+  "modified": "2026-03-09T01:13:05.377768113Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-prometheus-2026-42154",
+    "CVE-2026-42154",
+    "GO-2026-5264"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8rm2-7qqf-34qm",
+  "modified": "2026-09-10T03:50:46.300420602Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

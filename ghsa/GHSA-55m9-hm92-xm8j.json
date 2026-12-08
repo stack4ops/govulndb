@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-45004"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-55m9-hm92-xm8j",
+  "modified": "2023-11-08T04:10:49.588587Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

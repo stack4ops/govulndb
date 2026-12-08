@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44594",
+    "GO-2026-5620"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rg65-45m7-hq57",
+  "modified": "2026-06-25T23:11:31.219941117Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-27507",
+    "GO-2025-3499"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-f3gh-529w-v32x",
+  "modified": "2025-03-11T17:18:47Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2023-5954",
+    "CVE-2023-5954",
+    "GO-2023-2329"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4qhc-v8r6-8vwm",
+  "modified": "2026-09-10T03:50:04.037645183Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

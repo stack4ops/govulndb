@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-48978",
+    "GO-2026-5885"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-xf85-363p-868w",
+  "modified": "2026-09-10T03:50:53.167387814Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44474",
+    "GO-2026-5502"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-mc29-hmx6-856q",
+  "modified": "2026-06-25T23:11:16.042165725Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

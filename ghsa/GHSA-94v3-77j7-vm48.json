@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54481",
+    "GO-2026-6048"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-94v3-77j7-vm48",
+  "modified": "2026-07-22T21:11:26.009776426Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

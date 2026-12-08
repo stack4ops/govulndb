@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-21493",
+    "GO-2024-2564"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8h95-jcp5-pjpr",
+  "modified": "2024-06-28T15:58:30.931249Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

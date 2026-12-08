@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-41089",
+    "GO-2024-2913"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-v994-f8vw-g7j4",
+  "modified": "2026-09-10T03:50:15.851360441Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

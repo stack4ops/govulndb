@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26994",
+    "GO-2025-3638"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pmc3-p9hx-jq96",
+  "modified": "2026-09-10T03:50:23.931003647Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

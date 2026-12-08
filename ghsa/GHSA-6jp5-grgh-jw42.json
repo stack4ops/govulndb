@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-43632",
+    "GO-2026-4422"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6jp5-grgh-jw42",
+  "modified": "2026-02-05T03:56:07.902243Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-32737",
+    "GO-2026-4714"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fgm3-q9r5-43v9",
+  "modified": "2026-03-26T21:11:07.992972Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

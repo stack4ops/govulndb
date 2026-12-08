@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-53604",
+    "GO-2026-5984"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2p2f-px33-4vv5",
+  "modified": "2026-07-21T19:18:50.912916787Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

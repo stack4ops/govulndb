@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-34079",
+    "GO-2024-2833"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-75r6-6jg8-pfcq",
+  "modified": "2026-09-10T03:50:13.274231043Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

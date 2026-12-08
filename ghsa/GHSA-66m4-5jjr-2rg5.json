@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-58440",
+    "GO-2026-6033"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-66m4-5jjr-2rg5",
+  "modified": "2026-07-22T21:11:21.725146092Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

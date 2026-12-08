@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33816",
+    "GO-2026-4772"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-9jj7-4m8r-rfcm",
+  "modified": "2026-09-10T03:50:43.842159740Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

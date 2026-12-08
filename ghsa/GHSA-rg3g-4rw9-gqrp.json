@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2026-45737",
+    "CVE-2026-45737",
+    "GO-2026-5618"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rg3g-4rw9-gqrp",
+  "modified": "2026-09-10T03:50:47.473958514Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

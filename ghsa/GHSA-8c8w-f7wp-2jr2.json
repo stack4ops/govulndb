@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-43616",
+    "GO-2023-2071"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8c8w-f7wp-2jr2",
+  "modified": "2026-09-10T03:49:57.867223532Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

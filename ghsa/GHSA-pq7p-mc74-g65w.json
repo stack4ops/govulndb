@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44166",
+    "GO-2026-5548"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pq7p-mc74-g65w",
+  "modified": "2026-07-24T19:11:28.110305996Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

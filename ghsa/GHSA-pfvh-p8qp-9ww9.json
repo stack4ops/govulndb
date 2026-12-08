@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-2024",
+    "GO-2023-1596"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-pfvh-p8qp-9ww9",
+  "modified": "2024-08-20T20:58:40.866183Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

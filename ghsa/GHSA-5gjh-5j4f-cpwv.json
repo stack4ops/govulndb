@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-0415",
+    "GO-2022-0554"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5gjh-5j4f-cpwv",
+  "modified": "2024-08-21T15:26:55.091749Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

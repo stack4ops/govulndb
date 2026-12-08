@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-openbao-2025-59043",
+    "CVE-2025-59043",
+    "GO-2025-4039"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-g46h-2rq9-gw5m",
+  "modified": "2026-07-27T09:11:37.253277712Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

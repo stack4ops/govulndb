@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-29192",
+    "GO-2026-4605"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6rx5-m2rc-hmf7",
+  "modified": "2026-03-23T04:56:12.011800612Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

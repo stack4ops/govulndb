@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-142651"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2mwr-p8j5-rm33",
+  "modified": "2026-12-03T18:00:04.050708837Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

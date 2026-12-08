@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-57813",
+    "GO-2025-3913"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-27r7-3m9x-r533",
+  "modified": "2025-08-29T21:03:36Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-6143"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xvg2-cgv6-6h7v",
+  "modified": "2026-08-18T15:11:06.019886818Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

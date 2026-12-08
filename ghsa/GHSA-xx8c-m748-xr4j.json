@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-1905",
+    "GO-2022-0893"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xx8c-m748-xr4j",
+  "modified": "2026-09-10T03:49:12.818954005Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

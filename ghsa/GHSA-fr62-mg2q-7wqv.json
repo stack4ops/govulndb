@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-27155",
+    "GO-2025-3500"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fr62-mg2q-7wqv",
+  "modified": "2025-03-11T17:16:40Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

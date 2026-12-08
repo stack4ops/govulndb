@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-118261",
+    "GO-2026-6842"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h7wr-284f-5qvc",
+  "modified": "2026-11-05T23:25:47.730471727Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

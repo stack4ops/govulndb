@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-grafana-2023-6152",
+    "CVE-2023-6152"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3hv4-r2fm-h27f",
+  "modified": "2026-08-07T08:12:23.832138912Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

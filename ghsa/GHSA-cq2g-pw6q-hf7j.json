@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-23536",
+    "GO-2022-1175"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cq2g-pw6q-hf7j",
+  "modified": "2023-11-08T04:08:21.294648Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

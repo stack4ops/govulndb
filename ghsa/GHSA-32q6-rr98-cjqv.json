@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-56323",
+    "GO-2025-3384"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-32q6-rr98-cjqv",
+  "modified": "2026-09-10T03:50:21.772273283Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

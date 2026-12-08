@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-27475",
+    "GO-2023-1611"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fx2v-qfhr-4chv",
+  "modified": "2023-11-08T04:12:04.357925Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

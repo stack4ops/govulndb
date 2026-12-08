@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-21483",
+    "GO-2026-4277"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jmr4-p576-v565",
+  "modified": "2026-02-03T03:14:11.589130Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

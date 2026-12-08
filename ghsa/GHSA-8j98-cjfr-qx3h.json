@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-49292",
+    "GO-2023-2380"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8j98-cjfr-qx3h",
+  "modified": "2023-12-11T15:56:20.742463Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

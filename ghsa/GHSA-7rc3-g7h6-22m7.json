@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-62685",
+    "GO-2026-6024"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7rc3-g7h6-22m7",
+  "modified": "2026-07-22T21:11:40.261802198Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

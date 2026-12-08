@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-33221",
+    "GO-2026-4759"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-g9f6-9775-hffm",
+  "modified": "2026-06-09T12:00:12.447772351Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

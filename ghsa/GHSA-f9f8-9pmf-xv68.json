@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-helm-2025-55198",
+    "CVE-2025-55198",
+    "GO-2025-3888"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f9f8-9pmf-xv68",
+  "modified": "2026-09-10T03:50:26.950698254Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

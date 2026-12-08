@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34585",
+    "GO-2026-5357"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-ff66-236v-p4fg",
+  "modified": "2026-06-25T19:56:37.607959141Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

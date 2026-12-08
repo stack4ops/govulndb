@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33029",
+    "GO-2026-4902"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cp8r-8jvw-v3qg",
+  "modified": "2026-09-10T03:50:38.654207605Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4689",
+    "GO-2022-1191"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w57v-6xp4-rm2v",
+  "modified": "2024-08-21T16:28:43.424603Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

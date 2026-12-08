@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-66719",
+    "GO-2026-5570"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-q7c8-gfjh-8v4p",
+  "modified": "2026-07-07T20:41:17.748951611Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

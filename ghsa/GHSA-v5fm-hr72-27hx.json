@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-3300",
+    "GO-2024-2671"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v5fm-hr72-27hx",
+  "modified": "2024-04-05T15:34:59Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

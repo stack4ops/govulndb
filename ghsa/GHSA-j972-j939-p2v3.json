@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-29785",
+    "GO-2025-3735"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-j972-j939-p2v3",
+  "modified": "2025-06-04T20:57:25Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

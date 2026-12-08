@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-144421"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8jw7-82jp-wr2c",
+  "modified": "2026-12-05T18:48:25.156247630Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

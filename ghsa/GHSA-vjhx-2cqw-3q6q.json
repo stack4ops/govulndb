@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-53941",
+    "GO-2026-6254"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vjhx-2cqw-3q6q",
+  "modified": "2026-08-26T01:21:31.838537077Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

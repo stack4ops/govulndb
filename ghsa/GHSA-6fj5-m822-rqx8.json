@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-21285"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6fj5-m822-rqx8",
+  "modified": "2026-09-10T03:50:04.797788419Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-23488",
+    "GO-2024-2595"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-xgxj-j98c-59rv",
+  "modified": "2026-09-10T03:50:00.232265350Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

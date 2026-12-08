@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-15104",
+    "GO-2022-0866"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q9vw-wr57-xjv3",
+  "modified": "2024-08-21T15:58:47.508931Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

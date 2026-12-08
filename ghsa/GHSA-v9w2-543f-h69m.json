@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "BIT-hyperledger-fabric-orderer-2023-46132",
+    "BIT-hyperledger-fabric-peer-2023-46132",
+    "BIT-hyperledger-fabric-tools-2023-46132",
+    "CVE-2023-46132"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v9w2-543f-h69m",
+  "modified": "2026-09-10T03:49:59.228192150Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

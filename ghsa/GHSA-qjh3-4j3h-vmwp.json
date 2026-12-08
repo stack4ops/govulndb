@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-51491",
+    "GO-2025-3382"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-qjh3-4j3h-vmwp",
+  "modified": "2026-09-10T03:50:22.163721529Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

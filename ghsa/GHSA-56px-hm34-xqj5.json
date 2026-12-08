@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-workflows-2026-28229",
+    "CVE-2026-28229",
+    "GO-2026-4678"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-56px-hm34-xqj5",
+  "modified": "2026-09-10T03:50:37.396004190Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

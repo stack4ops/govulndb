@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-44779",
+    "GO-2025-3851"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-93jv-pvg8-hf3v",
+  "modified": "2026-06-10T12:11:13.740084634Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

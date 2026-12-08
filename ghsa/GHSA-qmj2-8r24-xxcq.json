@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25059",
+    "GO-2026-4396"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qmj2-8r24-xxcq",
+  "modified": "2026-02-05T08:56:06.445047Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

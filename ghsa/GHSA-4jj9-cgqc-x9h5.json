@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-66001",
+    "GO-2025-4235"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4jj9-cgqc-x9h5",
+  "modified": "2026-09-10T03:50:31.500340405Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2023-0665",
+    "CVE-2023-0665",
+    "GO-2023-1708"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hwc3-3qh6-r4gg",
+  "modified": "2026-09-10T03:49:53.052031671Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

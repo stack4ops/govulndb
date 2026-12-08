@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-openbao-2026-55774",
+    "CVE-2026-55774",
+    "GO-2026-5304"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-c36x-h252-g9x2",
+  "modified": "2026-09-25T14:25:35.312159194Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

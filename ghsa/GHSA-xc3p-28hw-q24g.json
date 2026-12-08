@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-grafana-2022-21702",
+    "CVE-2022-21702"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xc3p-28hw-q24g",
+  "modified": "2024-05-14T22:15:09Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

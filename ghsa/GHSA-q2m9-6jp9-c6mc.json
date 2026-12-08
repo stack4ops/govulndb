@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44840",
+    "GO-2026-5837"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q2m9-6jp9-c6mc",
+  "modified": "2026-07-07T16:11:05.575880212Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

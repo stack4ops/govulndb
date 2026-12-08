@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-kyverno-2026-22039",
+    "CVE-2026-22039",
+    "GO-2026-4381"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-8p9x-46gm-qfx2",
+  "modified": "2026-09-10T03:50:32.934519571Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

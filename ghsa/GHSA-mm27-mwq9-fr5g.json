@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-64655",
+    "GO-2026-6767"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-mm27-mwq9-fr5g",
+  "modified": "2026-10-19T21:41:04.715150068Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

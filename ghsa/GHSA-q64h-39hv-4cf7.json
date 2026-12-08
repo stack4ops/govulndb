@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-3817",
+    "GO-2024-2800"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-q64h-39hv-4cf7",
+  "modified": "2026-09-10T03:49:18.813397728Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

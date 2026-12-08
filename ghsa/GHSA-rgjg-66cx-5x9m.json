@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-15727",
+    "GO-2022-0707"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-rgjg-66cx-5x9m",
+  "modified": "2024-08-21T15:58:33.883991Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

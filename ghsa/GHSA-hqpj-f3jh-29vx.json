@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-4273",
+    "GO-2026-5432"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-hqpj-f3jh-29vx",
+  "modified": "2026-06-25T23:11:31.446397134Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

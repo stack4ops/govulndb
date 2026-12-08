@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-46331",
+    "GO-2025-3657"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w222-m46c-mgh6",
+  "modified": "2026-09-10T03:49:36.550292281Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2022-4685",
+    "GO-2022-1205"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9v48-2h5x-fvpm",
+  "modified": "2024-08-21T16:28:58.086286Z",
+  "severity": []
+}

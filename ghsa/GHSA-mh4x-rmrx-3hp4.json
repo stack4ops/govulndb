@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-3590",
+    "GO-2026-5507"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mh4x-rmrx-3hp4",
+  "modified": "2026-06-25T23:11:44.105865703Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-66406",
+    "GO-2025-4181"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j7c9-79x7-8hpr",
+  "modified": "2026-09-10T03:50:31.999339414Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

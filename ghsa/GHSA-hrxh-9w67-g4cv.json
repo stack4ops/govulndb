@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-rclone-2024-52522",
+    "CVE-2024-52522",
+    "GO-2024-3271"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hrxh-9w67-g4cv",
+  "modified": "2026-09-10T03:50:20.808520882Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:A/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

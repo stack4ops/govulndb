@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-22133",
+    "GO-2022-0706"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-qqc5-rgcc-cjqh",
+  "modified": "2023-11-08T04:04:54.317159Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

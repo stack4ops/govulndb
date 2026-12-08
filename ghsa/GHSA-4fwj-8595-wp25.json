@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-6227",
+    "GO-2025-3818"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-4fwj-8595-wp25",
+  "modified": "2025-07-29T19:14:39.181830Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-12118",
+    "GO-2022-0769"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-399h-cmvp-qgx5",
+  "modified": "2024-08-21T15:42:04.764269Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N/E:U/RL:O/RC:R",
+      "type": "CVSS_V3"
+    }
+  ]
+}

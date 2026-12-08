@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-git-lfs-2026-105803",
+    "CVE-2026-105803",
+    "GO-2026-7022"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x72p-hmqp-46hw",
+  "modified": "2026-11-27T06:55:46.706966509Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

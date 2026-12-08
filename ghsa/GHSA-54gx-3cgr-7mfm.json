@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-4677"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-54gx-3cgr-7mfm",
+  "modified": "2026-03-23T04:56:29.257112722Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

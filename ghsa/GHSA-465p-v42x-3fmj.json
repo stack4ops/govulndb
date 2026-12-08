@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-sealed-secrets-2026-22728",
+    "CVE-2026-22728",
+    "GO-2026-4565"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-465p-v42x-3fmj",
+  "modified": "2026-09-10T03:50:34.020538821Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

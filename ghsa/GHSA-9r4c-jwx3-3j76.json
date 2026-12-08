@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-24786",
+    "GO-2025-3456"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-9r4c-jwx3-3j76",
+  "modified": "2025-02-07T23:11:52.602387Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

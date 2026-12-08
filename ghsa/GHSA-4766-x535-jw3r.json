@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64323",
+    "GO-2025-4094"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4766-x535-jw3r",
+  "modified": "2025-11-17T21:38:28Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

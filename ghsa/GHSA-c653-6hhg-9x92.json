@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-22460",
+    "GO-2023-1269"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c653-6hhg-9x92",
+  "modified": "2023-11-08T04:11:35.552164Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

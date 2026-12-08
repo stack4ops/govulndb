@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-53893",
+    "GO-2025-3811"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7xqm-7738-642x",
+  "modified": "2026-09-10T03:50:25.942146209Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

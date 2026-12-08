@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-5981",
+    "GO-2025-3767"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2hcm-q3f4-fjgw",
+  "modified": "2025-08-07T18:21:23Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:A/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

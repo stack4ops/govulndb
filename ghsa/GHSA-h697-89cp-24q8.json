@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25718",
+    "GO-2026-6340"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-h697-89cp-24q8",
+  "modified": "2026-09-02T19:41:25.388052346Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

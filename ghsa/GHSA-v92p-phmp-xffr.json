@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-4694"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v92p-phmp-xffr",
+  "modified": "2023-11-08T04:10:58.636889Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-54470",
+    "GO-2025-4044"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qqj3-g7mx-5p4w",
+  "modified": "2026-09-10T03:50:30.174166483Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

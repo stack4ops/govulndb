@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-12421",
+    "GO-2025-4170"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-mp6x-97xj-9x62",
+  "modified": "2025-12-15T21:11:10.008786Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

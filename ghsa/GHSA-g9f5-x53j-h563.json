@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2025-48938",
+    "GO-2025-3732"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g9f5-x53j-h563",
+  "modified": "2026-09-10T03:50:57.499680752Z",
+  "severity": []
+}

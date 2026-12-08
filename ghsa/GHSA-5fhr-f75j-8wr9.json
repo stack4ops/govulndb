@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-72800",
+    "GO-2026-6395"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5fhr-f75j-8wr9",
+  "modified": "2026-09-10T15:25:49.896754076Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

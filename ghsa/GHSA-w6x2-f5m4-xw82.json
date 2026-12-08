@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-121716",
+    "GO-2026-7008"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w6x2-f5m4-xw82",
+  "modified": "2026-11-23T20:40:44.751226349Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

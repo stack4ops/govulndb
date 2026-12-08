@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-11075",
+    "GO-2025-4061"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q3g9-hgrx-hwhx",
+  "modified": "2025-11-05T19:57:40.844447Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

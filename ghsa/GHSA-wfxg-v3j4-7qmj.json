@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-22952",
+    "GO-2025-3492"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wfxg-v3j4-7qmj",
+  "modified": "2025-03-03T19:42:03.451464Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

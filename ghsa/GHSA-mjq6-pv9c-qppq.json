@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-43801"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mjq6-pv9c-qppq",
+  "modified": "2026-09-10T03:50:04.031863075Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

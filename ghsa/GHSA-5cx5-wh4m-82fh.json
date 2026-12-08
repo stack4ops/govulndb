@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33322",
+    "GO-2026-4779"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-5cx5-wh4m-82fh",
+  "modified": "2026-10-08T08:11:02.122364367Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

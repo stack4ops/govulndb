@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-34205",
+    "GO-2023-1826"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-jqvr-j2vg-gjrv",
+  "modified": "2025-01-13T15:41:52Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

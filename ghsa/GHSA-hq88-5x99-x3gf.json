@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55502",
+    "GO-2026-6101"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hq88-5x99-x3gf",
+  "modified": "2026-08-18T15:10:34.688472833Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

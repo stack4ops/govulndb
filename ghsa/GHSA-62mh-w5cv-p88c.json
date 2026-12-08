@@ -1,0 +1,15 @@
+{
+  "aliases": [
+    "BIT-nats-2021-3127",
+    "CVE-2021-3127",
+    "GHSA-9r5x-fjv3-q6h4",
+    "GHSA-j756-f273-xhp4",
+    "GO-2022-0386"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-62mh-w5cv-p88c",
+  "modified": "2026-09-10T03:49:11.651939472Z",
+  "severity": []
+}

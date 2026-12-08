@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-24359",
+    "GO-2022-0824"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f9fq-vjvh-779p",
+  "modified": "2024-08-21T15:58:31.011451Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

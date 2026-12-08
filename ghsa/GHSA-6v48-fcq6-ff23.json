@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-27598",
+    "GO-2026-4542"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6v48-fcq6-ff23",
+  "modified": "2026-02-28T06:26:47.378016Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

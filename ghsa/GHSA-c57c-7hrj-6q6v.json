@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-consul-2023-1297",
+    "CVE-2023-1297",
+    "GO-2023-1827"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c57c-7hrj-6q6v",
+  "modified": "2026-09-10T03:50:02.243899042Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

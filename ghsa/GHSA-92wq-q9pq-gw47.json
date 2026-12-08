@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-31135"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-92wq-q9pq-gw47",
+  "modified": "2023-11-08T04:12:29.634712Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

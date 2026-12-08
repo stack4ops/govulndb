@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2023-46740",
+    "GO-2024-2431"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4248-p65p-hcrm",
+  "modified": "2026-09-10T03:50:04.702917631Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:L/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

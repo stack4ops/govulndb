@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-git-lfs-2025-26625",
+    "CVE-2025-26625",
+    "GO-2025-4038"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6pvw-g552-53c5",
+  "modified": "2026-05-31T18:45:14.086652809Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

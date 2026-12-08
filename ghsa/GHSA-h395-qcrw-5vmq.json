@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2020-28483",
+    "GO-2021-0052",
+    "SNYK-GOLANG-GITHUBCOMGINGONICGIN-1041736"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h395-qcrw-5vmq",
+  "modified": "2026-09-10T03:49:05.801847827Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

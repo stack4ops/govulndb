@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2021-23365",
+    "GO-2022-0906",
+    "SNYK-GOLANG-GITHUBCOMTYKTECHNOLOGIESTYKIDENTITYBROKER-1089720"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-599h-8wpj-75xj",
+  "modified": "2026-07-08T06:50:00.359649527Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

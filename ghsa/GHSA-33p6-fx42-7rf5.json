@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-harbor-2020-13788",
+    "CVE-2020-13788",
+    "GO-2022-0781"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-33p6-fx42-7rf5",
+  "modified": "2024-08-21T15:58:34.888401Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C",
+      "type": "CVSS_V3"
+    }
+  ]
+}

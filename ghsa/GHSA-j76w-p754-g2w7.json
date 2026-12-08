@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-4054",
+    "GO-2026-5454"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j76w-p754-g2w7",
+  "modified": "2026-06-25T23:11:39.197468242Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

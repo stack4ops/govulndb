@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-envoy-2026-26308",
+    "CVE-2026-26308"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-ghc4-35x6-crw5",
+  "modified": "2026-04-13T17:46:32.629556Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

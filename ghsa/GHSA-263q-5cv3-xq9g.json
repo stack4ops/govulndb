@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2025-68939",
+    "CVE-2025-68939",
+    "GO-2025-4261"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-263q-5cv3-xq9g",
+  "modified": "2026-11-03T16:45:04.012845273Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "aliases": [
+    "BIT-argo-workflows-2021-37914",
+    "CVE-2021-37914",
+    "GO-2022-0928"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h563-xh25-x54q",
+  "modified": "2024-08-21T16:28:50.154419Z",
+  "severity": []
+}

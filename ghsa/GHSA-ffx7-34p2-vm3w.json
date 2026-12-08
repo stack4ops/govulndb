@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-13523",
+    "GO-2026-4456"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-ffx7-34p2-vm3w",
+  "modified": "2026-02-22T23:23:59.802707Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

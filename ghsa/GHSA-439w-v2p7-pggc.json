@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-32693",
+    "GO-2026-4777"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-439w-v2p7-pggc",
+  "modified": "2026-03-23T18:56:02.114829Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

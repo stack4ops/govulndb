@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-66410",
+    "GO-2025-4171"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jrhg-82w2-vvj7",
+  "modified": "2025-12-03T19:43:47.214960Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

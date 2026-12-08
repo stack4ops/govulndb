@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26201",
+    "GO-2026-4504"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f5p9-j34q-pwcc",
+  "modified": "2026-02-23T19:41:15.897023Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-4108"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9rww-66w7-7vjx",
+  "modified": "2023-11-08T04:13:24.616673Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

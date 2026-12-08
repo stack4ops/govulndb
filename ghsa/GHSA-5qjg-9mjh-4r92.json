@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2025-62714",
+    "GO-2025-4072"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-5qjg-9mjh-4r92",
+  "modified": "2026-07-06T15:15:12.480738153Z",
+  "severity": []
+}

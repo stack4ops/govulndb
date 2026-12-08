@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2025-59538",
+    "CVE-2025-59538",
+    "GO-2025-3995"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-gpx4-37g2-c8pv",
+  "modified": "2025-10-23T20:29:02Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

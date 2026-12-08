@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-56443",
+    "GO-2026-6045"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7p4h-3gxq-x3h3",
+  "modified": "2026-09-24T16:00:05.021531980Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-45090",
+    "GO-2026-4999"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2g4x-fq3j-cgq4",
+  "modified": "2026-06-08T20:15:13.755373484Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

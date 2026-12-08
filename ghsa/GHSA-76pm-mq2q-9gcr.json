@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-84317",
+    "GO-2026-6779"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-76pm-mq2q-9gcr",
+  "modified": "2026-10-19T21:41:06.485505015Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

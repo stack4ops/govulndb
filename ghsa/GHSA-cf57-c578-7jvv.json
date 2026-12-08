@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2025-64716",
+    "GO-2025-4086"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cf57-c578-7jvv",
+  "modified": "2025-11-15T03:11:17Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

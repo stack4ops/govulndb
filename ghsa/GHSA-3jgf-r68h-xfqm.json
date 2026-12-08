@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2024-34478",
+    "GO-2024-2818"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3jgf-r68h-xfqm",
+  "modified": "2024-08-07T19:55:49Z",
+  "severity": []
+}

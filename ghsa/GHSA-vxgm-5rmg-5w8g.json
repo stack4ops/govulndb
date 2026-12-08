@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2026-50134",
+    "GO-2026-5681"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vxgm-5rmg-5w8g",
+  "modified": "2026-07-07T20:41:30.298194307Z",
+  "severity": []
+}

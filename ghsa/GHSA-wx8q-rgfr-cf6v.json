@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-22565",
+    "GO-2022-0270"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wx8q-rgfr-cf6v",
+  "modified": "2026-07-08T06:27:48.613685541Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

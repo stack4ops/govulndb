@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44321",
+    "GO-2026-5109"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-44qj-cghf-9p97",
+  "modified": "2026-06-25T18:56:29.739801640Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

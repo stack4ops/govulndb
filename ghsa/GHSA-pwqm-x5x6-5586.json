@@ -1,0 +1,24 @@
+{
+  "aliases": [
+    "BIT-cilium-2024-28860",
+    "BIT-cilium-operator-2024-28860",
+    "BIT-cilium-proxy-2024-28860",
+    "BIT-hubble-2024-28860",
+    "BIT-hubble-relay-2024-28860",
+    "BIT-hubble-ui-2024-28860",
+    "BIT-hubble-ui-backend-2024-28860",
+    "CVE-2024-28860",
+    "GO-2024-2666"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pwqm-x5x6-5586",
+  "modified": "2026-09-10T03:50:10.760592503Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

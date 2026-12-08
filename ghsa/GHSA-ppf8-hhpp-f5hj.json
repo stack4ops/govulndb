@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-32875",
+    "GO-2024-2747"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-ppf8-hhpp-f5hj",
+  "modified": "2026-09-10T03:50:11.361864953Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

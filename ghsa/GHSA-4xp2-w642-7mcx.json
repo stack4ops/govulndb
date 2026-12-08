@@ -1,0 +1,24 @@
+{
+  "aliases": [
+    "BIT-cilium-2023-41333",
+    "BIT-cilium-operator-2023-41333",
+    "BIT-cilium-proxy-2023-41333",
+    "BIT-hubble-2023-41333",
+    "BIT-hubble-relay-2023-41333",
+    "BIT-hubble-ui-2023-41333",
+    "BIT-hubble-ui-backend-2023-41333",
+    "CVE-2023-41333",
+    "GO-2023-2080"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4xp2-w642-7mcx",
+  "modified": "2026-09-10T03:49:57.766721289Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:H/UI:N/S:C/C:L/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

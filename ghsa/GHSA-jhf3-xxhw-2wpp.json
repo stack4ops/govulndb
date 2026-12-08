@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34165",
+    "GO-2026-4910"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jhf3-xxhw-2wpp",
+  "modified": "2026-09-10T03:50:39.836995976Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

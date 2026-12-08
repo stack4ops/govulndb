@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-consul-2023-2816",
+    "CVE-2023-2816",
+    "GO-2023-1828"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rqjq-ww83-wv5c",
+  "modified": "2024-08-20T20:58:57.420734Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

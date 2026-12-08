@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-12099",
+    "GO-2024-2510"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v5gq-qvjq-8p53",
+  "modified": "2024-06-28T15:58:31.790589Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

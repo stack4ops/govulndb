@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-58259",
+    "GO-2025-3923"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4h45-jpvh-6p5j",
+  "modified": "2025-09-08T14:59:25.509739Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-53859",
+    "GO-2024-3295"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-55v3-xh23-96gh",
+  "modified": "2026-09-10T03:50:20.344866743Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

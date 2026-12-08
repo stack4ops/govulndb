@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-1992",
+    "GO-2022-0570"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-994f-7g86-qr56",
+  "modified": "2024-08-21T15:27:05.152888Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

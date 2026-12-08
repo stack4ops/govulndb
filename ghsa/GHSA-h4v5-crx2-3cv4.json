@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-72793",
+    "GO-2026-6424"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h4v5-crx2-3cv4",
+  "modified": "2026-09-10T15:25:34.584977109Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

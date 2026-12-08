@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2022-0393"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-c66w-hq56-4q97",
+  "modified": "2024-08-21T14:57:06.574307Z",
+  "severity": []
+}

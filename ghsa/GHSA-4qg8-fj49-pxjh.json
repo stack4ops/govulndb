@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-66564",
+    "GO-2025-4192"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4qg8-fj49-pxjh",
+  "modified": "2026-09-10T03:50:31.413997158Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

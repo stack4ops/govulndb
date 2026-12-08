@@ -1,0 +1,20 @@
+{
+  "aliases": [
+    "BIT-cilium-2025-30162",
+    "BIT-cilium-operator-2025-30162",
+    "BIT-hubble-relay-2025-30162",
+    "CVE-2025-30162",
+    "GO-2025-3560"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-24qp-4xx8-3jvj",
+  "modified": "2026-09-10T03:50:06.165871995Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

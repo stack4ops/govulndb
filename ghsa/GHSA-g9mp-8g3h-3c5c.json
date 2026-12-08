@@ -1,0 +1,13 @@
+{
+  "aliases": [
+    "CVE-2021-4239",
+    "GHSA-6cr6-fmvc-vw2p",
+    "GO-2022-0425"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g9mp-8g3h-3c5c",
+  "modified": "2023-11-08T04:07:06.025033Z",
+  "severity": []
+}

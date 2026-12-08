@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2013-10005",
+    "GO-2020-0024"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-gxgj-xjcw-fv9p",
+  "modified": "2023-11-08T03:57:13.970387Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-72812",
+    "GO-2026-6408"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wgwx-479j-23vq",
+  "modified": "2026-09-10T15:25:49.259335056Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

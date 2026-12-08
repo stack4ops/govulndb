@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41178",
+    "GO-2026-5158"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5wrp-cwcj-q835",
+  "modified": "2026-09-10T03:51:04.741693305Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

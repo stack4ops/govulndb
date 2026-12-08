@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-35393",
+    "GO-2026-5468"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-jg56-wf8x-qrv5",
+  "modified": "2026-06-25T23:11:41.217973423Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

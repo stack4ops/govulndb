@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-kyverno-2026-4789",
+    "CVE-2026-4789",
+    "GO-2026-5621"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rggm-jjmc-3394",
+  "modified": "2026-09-10T03:51:03.075785416Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

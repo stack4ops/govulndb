@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-0821",
+    "GO-2023-1581"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w479-w22g-cffh",
+  "modified": "2024-08-20T20:58:34.378514Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

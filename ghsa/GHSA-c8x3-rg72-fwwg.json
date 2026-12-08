@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-37218",
+    "GO-2022-0591"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c8x3-rg72-fwwg",
+  "modified": "2024-08-21T15:26:39.994545Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

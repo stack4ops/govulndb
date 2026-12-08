@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-47723",
+    "GO-2026-5698"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w7w5-5gcp-38rw",
+  "modified": "2026-06-25T23:11:13.458201523Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

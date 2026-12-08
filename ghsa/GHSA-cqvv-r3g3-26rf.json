@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-46324"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cqvv-r3g3-26rf",
+  "modified": "2023-11-08T04:13:42.359663Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

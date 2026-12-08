@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-14359"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jh6m-3pqw-242h",
+  "modified": "2023-11-08T04:02:26.597517Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

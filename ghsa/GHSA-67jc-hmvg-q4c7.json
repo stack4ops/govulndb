@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-23267",
+    "GO-2025-3998"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-67jc-hmvg-q4c7",
+  "modified": "2025-11-05T20:32:01Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

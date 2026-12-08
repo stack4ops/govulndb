@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33503",
+    "GO-2026-4801"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hgx2-28f8-6g2r",
+  "modified": "2026-03-27T21:20:15.936696Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

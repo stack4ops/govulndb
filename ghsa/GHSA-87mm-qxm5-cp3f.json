@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-3346",
+    "GO-2022-0979"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-87mm-qxm5-cp3f",
+  "modified": "2023-11-08T04:09:39.785061Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

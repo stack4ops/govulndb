@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-40188",
+    "GO-2026-4953"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2943-crp8-38xx",
+  "modified": "2026-06-08T20:08:46Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26018",
+    "GO-2026-4635"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h75p-j8xm-m278",
+  "modified": "2026-09-10T03:50:39.384954513Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

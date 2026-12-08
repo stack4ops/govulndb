@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-git-lfs-2020-27955",
+    "CVE-2020-27955"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-4g4p-42wc-9f3m",
+  "modified": "2023-12-06T01:00:29.553451Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2019-13068"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7phr-6cc9-4m5q",
+  "modified": "2023-11-08T04:01:07.169168Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

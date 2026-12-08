@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-52997",
+    "GO-2025-3792"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cm2r-rg7r-p7gg",
+  "modified": "2026-09-10T03:50:25.218366493Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

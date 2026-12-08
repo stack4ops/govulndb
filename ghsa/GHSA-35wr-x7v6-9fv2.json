@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-45088",
+    "GO-2026-5070"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-35wr-x7v6-9fv2",
+  "modified": "2026-06-25T18:56:35.128210482Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34042",
+    "GO-2026-4890"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x34h-54cw-9825",
+  "modified": "2026-04-02T21:26:09.803073852Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-1543",
+    "GO-2023-1655"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-79hx-g43v-xfmr",
+  "modified": "2024-08-20T20:58:59.000528Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

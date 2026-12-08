@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-40297",
+    "GO-2024-2865"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x8xm-wrjq-5g54",
+  "modified": "2024-06-05T16:43:24.892468Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

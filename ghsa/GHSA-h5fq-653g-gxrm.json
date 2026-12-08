@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-5413"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h5fq-653g-gxrm",
+  "modified": "2026-07-21T14:49:20Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

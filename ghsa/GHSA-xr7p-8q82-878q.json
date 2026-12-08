@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-23466"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-xr7p-8q82-878q",
+  "modified": "2025-07-08T19:39:18Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

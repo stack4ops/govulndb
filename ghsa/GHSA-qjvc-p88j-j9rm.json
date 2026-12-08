@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-kyverno-2024-48921",
+    "CVE-2024-48921",
+    "GO-2024-3230"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qjvc-p88j-j9rm",
+  "modified": "2026-09-10T03:50:20.040051739Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

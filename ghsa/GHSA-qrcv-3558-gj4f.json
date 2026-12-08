@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-nats-2026-58213",
+    "CVE-2026-58213",
+    "GO-2026-7000"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qrcv-3558-gj4f",
+  "modified": "2026-11-23T20:41:34.329638750Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

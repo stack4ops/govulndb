@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-2306"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xv59-gc3r-rf92",
+  "modified": "2023-11-08T04:08:15.974040Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

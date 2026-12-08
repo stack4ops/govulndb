@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-31866",
+    "GO-2026-4674"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rmrf-g9r3-73pm",
+  "modified": "2026-03-23T04:56:28.159883682Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-1052",
+    "GO-2024-2532"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vh73-q3rw-qx7w",
+  "modified": "2024-06-28T15:58:33.006056Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

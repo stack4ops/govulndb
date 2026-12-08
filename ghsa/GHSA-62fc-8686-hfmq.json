@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-71325",
+    "GO-2026-6203"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-62fc-8686-hfmq",
+  "modified": "2026-08-18T15:11:01.191262367Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

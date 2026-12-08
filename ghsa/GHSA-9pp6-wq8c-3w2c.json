@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2024-39932",
+    "GHSA-hf29-9hfh-w63j",
+    "GO-2024-2971"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-9pp6-wq8c-3w2c",
+  "modified": "2024-12-23T20:57:01.809999Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AC:L/AV:N/A:H/C:H/I:H/PR:L/S:C/UI:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-67819",
+    "GO-2025-4238"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hmmh-292h-3364",
+  "modified": "2025-12-18T01:11:41.740121Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

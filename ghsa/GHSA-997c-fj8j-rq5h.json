@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2014-9357",
+    "GO-2022-0640"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-997c-fj8j-rq5h",
+  "modified": "2026-09-10T03:49:16.952115298Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

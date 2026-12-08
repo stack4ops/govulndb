@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-107813",
+    "GO-2026-6706"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h246-wpgf-vmq5",
+  "modified": "2026-10-19T21:40:57.819406134Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

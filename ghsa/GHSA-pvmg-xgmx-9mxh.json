@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-25745"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pvmg-xgmx-9mxh",
+  "modified": "2026-08-07T08:12:06.631396625Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

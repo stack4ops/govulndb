@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34940",
+    "GO-2026-4920"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-324q-cwx9-7crr",
+  "modified": "2026-04-15T21:18:57.706782Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

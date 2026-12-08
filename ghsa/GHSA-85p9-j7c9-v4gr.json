@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-10214",
+    "GO-2021-0081"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-85p9-j7c9-v4gr",
+  "modified": "2024-05-20T19:46:40Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

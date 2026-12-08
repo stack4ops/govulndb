@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-11243",
+    "GO-2025-3645"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-gc2p-g4fg-29vh",
+  "modified": "2025-05-05T16:41:57.914022Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

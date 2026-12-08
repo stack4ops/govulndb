@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-32873",
+    "CVE-2024-37158",
+    "CVE-2024-37159",
+    "GO-2024-2891",
+    "GO-2024-2926",
+    "GO-2024-2927"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-pxv8-qhrh-jc7v",
+  "modified": "2026-09-10T03:50:15.693743484Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

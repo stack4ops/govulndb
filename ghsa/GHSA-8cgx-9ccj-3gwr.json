@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-2571",
+    "GO-2025-3729"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8cgx-9ccj-3gwr",
+  "modified": "2025-06-03T18:57:03.541093Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

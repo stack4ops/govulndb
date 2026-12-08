@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-29162",
+    "GO-2022-0452"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f3fp-gc8g-vw66",
+  "modified": "2026-09-10T03:49:33.065857528Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

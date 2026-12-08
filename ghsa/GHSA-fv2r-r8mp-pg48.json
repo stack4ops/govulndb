@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64494",
+    "GO-2025-4106"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fv2r-r8mp-pg48",
+  "modified": "2025-11-17T21:49:09Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-45141",
+    "GO-2023-2116"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mv73-f69x-444p",
+  "modified": "2026-09-10T03:50:03.931371334Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

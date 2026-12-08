@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-git-lfs-2026-69261",
+    "CVE-2026-69261",
+    "GO-2026-7023"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x7xj-4j4f-88xr",
+  "modified": "2026-11-27T06:55:38.505879891Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

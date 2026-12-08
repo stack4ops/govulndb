@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55429",
+    "GO-2026-5909"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9rjw-3gwp-f59v",
+  "modified": "2026-07-07T16:11:28.345197958Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

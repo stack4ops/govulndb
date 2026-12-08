@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33505",
+    "GO-2026-4800"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c38g-mx2c-9wf2",
+  "modified": "2026-03-27T21:33:42.129221Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55065",
+    "GO-2026-6313"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-gg93-x632-9ccv",
+  "modified": "2026-09-02T19:55:47.539526064Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

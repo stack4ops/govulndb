@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-54458",
+    "GO-2025-3867"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j66h-xhpr-7q5g",
+  "modified": "2025-08-18T13:57:15.082204Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-71405",
+    "GO-2025-3770"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vrw8-fxc6-2r93",
+  "modified": "2026-10-02T23:30:06.689984674Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

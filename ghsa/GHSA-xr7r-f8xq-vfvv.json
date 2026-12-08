@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-21626",
+    "GO-2024-2491"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xr7r-f8xq-vfvv",
+  "modified": "2026-09-10T03:50:05.196975581Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

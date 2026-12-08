@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-39828",
+    "GO-2026-5014"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-45gg-vh54-h5m9",
+  "modified": "2026-09-10T03:51:07.761861882Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

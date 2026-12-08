@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-consul-2020-13250",
+    "CVE-2020-13250",
+    "GO-2022-0879"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rqjq-mrgx-85hp",
+  "modified": "2024-08-21T15:58:49.598835Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

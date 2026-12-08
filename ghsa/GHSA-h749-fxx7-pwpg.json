@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-39414",
+    "GO-2026-5415"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h749-fxx7-pwpg",
+  "modified": "2026-10-08T08:11:02.463283739Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

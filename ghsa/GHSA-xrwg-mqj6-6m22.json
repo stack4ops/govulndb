@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-envoy-gateway-2026-22771",
+    "CVE-2026-22771",
+    "GO-2026-4312"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xrwg-mqj6-6m22",
+  "modified": "2026-09-10T03:50:59.323502450Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

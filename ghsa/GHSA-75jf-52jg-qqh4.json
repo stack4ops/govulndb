@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-32231",
+    "GO-2024-3070"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-75jf-52jg-qqh4",
+  "modified": "2024-11-22T22:24:01Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-53469",
+    "GO-2026-6224"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-6xvf-9742-48w2",
+  "modified": "2026-08-18T15:11:05.840727168Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-0317",
+    "GO-2022-0294"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-99cg-575x-774p",
+  "modified": "2026-05-04T08:46:07.220262724Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-101090",
+    "GO-2026-6486"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-rf68-8gjr-36q7",
+  "modified": "2026-09-28T17:11:14.221598075Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

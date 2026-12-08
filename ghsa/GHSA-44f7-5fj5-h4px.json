@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-27403",
+    "GO-2025-3511"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-44f7-5fj5-h4px",
+  "modified": "2025-03-14T20:00:47Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:N/VA:N/SC:H/SI:H/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

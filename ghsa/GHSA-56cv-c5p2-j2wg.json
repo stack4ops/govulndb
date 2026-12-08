@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-32110",
+    "GO-2026-4685"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-56cv-c5p2-j2wg",
+  "modified": "2026-11-05T21:45:05.084667324Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

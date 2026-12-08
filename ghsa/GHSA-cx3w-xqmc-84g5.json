@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-git-lfs-2021-21237",
+    "CVE-2021-21237",
+    "GO-2021-0098"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cx3w-xqmc-84g5",
+  "modified": "2026-07-08T06:29:13.454794397Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

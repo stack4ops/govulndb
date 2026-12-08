@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33743",
+    "GO-2026-4886"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vg76-xmhg-j5x3",
+  "modified": "2026-04-07T15:26:03.241983931Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

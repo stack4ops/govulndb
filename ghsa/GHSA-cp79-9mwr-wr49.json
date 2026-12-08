@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-79666",
+    "GO-2026-5328"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cp79-9mwr-wr49",
+  "modified": "2026-08-27T04:10:27.932583570Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-40586",
+    "GO-2023-1874"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c2pj-v37r-2p6h",
+  "modified": "2023-11-08T04:13:22.295580Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

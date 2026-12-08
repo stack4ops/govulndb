@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-75521",
+    "GO-2026-6997"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-8fh7-7q4q-cq52",
+  "modified": "2026-11-23T20:41:23.658439823Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

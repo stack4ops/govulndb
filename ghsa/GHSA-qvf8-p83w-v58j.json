@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-27649",
+    "GO-2022-0416"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qvf8-p83w-v58j",
+  "modified": "2026-07-08T06:29:57.582937066Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

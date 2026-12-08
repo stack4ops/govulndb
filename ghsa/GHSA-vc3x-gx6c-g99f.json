@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-18206",
+    "GO-2021-0079"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vc3x-gx6c-g99f",
+  "modified": "2023-11-08T04:00:04.877978Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

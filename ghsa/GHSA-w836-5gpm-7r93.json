@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-23847",
+    "GO-2026-4343"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-w836-5gpm-7r93",
+  "modified": "2026-02-03T22:41:00.312284Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

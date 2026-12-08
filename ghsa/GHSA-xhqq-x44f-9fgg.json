@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-golang-2020-29509",
+    "CVE-2020-29509",
+    "GO-2021-0060"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-xhqq-x44f-9fgg",
+  "modified": "2026-09-10T03:49:12.821542716Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

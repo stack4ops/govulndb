@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-33958",
+    "GO-2023-1831"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rvrx-rrwh-r9p6",
+  "modified": "2026-09-10T03:50:02.360601255Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

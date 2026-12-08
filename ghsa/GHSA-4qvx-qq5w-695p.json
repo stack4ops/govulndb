@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-19653",
+    "GO-2023-1850"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4qvx-qq5w-695p",
+  "modified": "2026-09-10T03:49:37.495348649Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

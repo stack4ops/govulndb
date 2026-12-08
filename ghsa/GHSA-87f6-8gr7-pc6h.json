@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-37916",
+    "GO-2023-1957"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-87f6-8gr7-pc6h",
+  "modified": "2026-09-10T03:49:42.593391229Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

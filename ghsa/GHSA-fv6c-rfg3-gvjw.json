@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4687",
+    "GO-2022-1217"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fv6c-rfg3-gvjw",
+  "modified": "2024-08-21T16:28:29.854440Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

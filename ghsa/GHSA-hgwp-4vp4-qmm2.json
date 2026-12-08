@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-24356",
+    "GO-2022-0845"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hgwp-4vp4-qmm2",
+  "modified": "2026-09-10T03:49:14.744293855Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

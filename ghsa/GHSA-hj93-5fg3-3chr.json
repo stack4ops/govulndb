@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-consul-2022-24687",
+    "CVE-2022-24687",
+    "GO-2022-0953"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hj93-5fg3-3chr",
+  "modified": "2024-08-21T16:28:32.475852Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26287",
+    "GO-2026-6667"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q7hv-xx6h-q2x8",
+  "modified": "2026-10-20T00:55:45.081616683Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

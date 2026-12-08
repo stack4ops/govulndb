@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-10678",
+    "GO-2025-4040"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-g3j4-58mp-3x25",
+  "modified": "2025-11-05T19:57:11.371402Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

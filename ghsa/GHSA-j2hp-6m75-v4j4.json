@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-24354",
+    "GO-2025-3422"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j2hp-6m75-v4j4",
+  "modified": "2025-01-28T15:41:48.647690Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

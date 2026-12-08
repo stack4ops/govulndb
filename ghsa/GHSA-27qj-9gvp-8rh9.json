@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26933",
+    "GO-2026-4789"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-27qj-9gvp-8rh9",
+  "modified": "2026-09-10T03:50:36.274896332Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

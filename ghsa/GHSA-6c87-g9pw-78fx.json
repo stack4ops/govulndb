@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-100837",
+    "GO-2026-5865"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-6c87-g9pw-78fx",
+  "modified": "2026-09-27T11:55:37.747659462Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-9084",
+    "GO-2025-3960"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-hm95-jx66-g2gh",
+  "modified": "2025-09-17T17:42:24.520016Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

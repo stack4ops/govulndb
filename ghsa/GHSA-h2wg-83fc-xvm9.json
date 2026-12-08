@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-1541",
+    "GO-2023-1658"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-h2wg-83fc-xvm9",
+  "modified": "2024-08-20T20:58:47.307192Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

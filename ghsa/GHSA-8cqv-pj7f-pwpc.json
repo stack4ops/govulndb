@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-49825",
+    "GO-2025-3763"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-8cqv-pj7f-pwpc",
+  "modified": "2025-07-28T20:42:04.560050Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

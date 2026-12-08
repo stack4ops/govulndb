@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55984",
+    "GO-2026-6064"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-m932-crvm-gcp5",
+  "modified": "2026-07-27T17:11:23.116619690Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-48785",
+    "GO-2026-5805"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cr2j-534f-mf3g",
+  "modified": "2026-07-07T16:11:14.797679488Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

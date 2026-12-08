@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-140395"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-r48v-r4vw-h9v8",
+  "modified": "2026-12-01T16:11:17.277878512Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

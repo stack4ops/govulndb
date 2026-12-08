@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-68120",
+    "GO-2025-4249"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fjmr-7667-8v4p",
+  "modified": "2026-02-03T03:14:52.553475Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

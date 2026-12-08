@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2020-16250",
+    "CVE-2020-16250",
+    "GO-2022-0825"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fp52-qw33-mfmw",
+  "modified": "2026-09-10T03:49:07.910796623Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

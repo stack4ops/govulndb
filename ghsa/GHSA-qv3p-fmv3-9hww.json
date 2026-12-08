@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2025-6014",
+    "CVE-2025-6014",
+    "GO-2025-3841"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qv3p-fmv3-9hww",
+  "modified": "2026-09-10T03:50:27.433463040Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

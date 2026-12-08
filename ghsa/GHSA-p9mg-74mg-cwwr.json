@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44328",
+    "GO-2026-5537"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p9mg-74mg-cwwr",
+  "modified": "2026-06-25T23:11:38.695637745Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

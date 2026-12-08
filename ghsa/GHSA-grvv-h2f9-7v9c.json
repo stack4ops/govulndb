@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-36009",
+    "GO-2022-0952"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-grvv-h2f9-7v9c",
+  "modified": "2023-11-08T04:09:57.073105Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

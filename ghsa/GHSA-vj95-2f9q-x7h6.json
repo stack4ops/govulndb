@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2018-15747"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vj95-2f9q-x7h6",
+  "modified": "2026-09-10T03:49:41.181460571Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

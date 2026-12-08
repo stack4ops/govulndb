@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-34296",
+    "GO-2022-0494"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qx2j-85q5-ffp8",
+  "modified": "2024-08-21T15:26:39.370212Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

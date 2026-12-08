@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-27101",
+    "GO-2024-2597"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h3m7-rqc4-7h9p",
+  "modified": "2026-09-10T03:50:10.562223169Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:C/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-55070",
+    "GO-2025-4128"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xpg8-8xpv-948p",
+  "modified": "2025-11-17T19:58:36.335728Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

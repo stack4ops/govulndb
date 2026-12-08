@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-32024",
+    "GO-2025-3598"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q7rw-w4cq-2j6w",
+  "modified": "2026-09-10T03:50:24.040657614Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

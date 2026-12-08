@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-33199",
+    "GO-2023-1795"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-frqx-jfcm-6jjr",
+  "modified": "2026-09-10T03:50:01.390734533Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2026-60004",
+    "CVE-2026-60004",
+    "GO-2026-6433"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-rcr6-4jqh-j84m",
+  "modified": "2026-09-10T15:25:46.385543493Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

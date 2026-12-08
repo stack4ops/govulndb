@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4802",
+    "GO-2022-1248"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rx2m-xr4x-54hh",
+  "modified": "2024-08-21T16:28:49.124395Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

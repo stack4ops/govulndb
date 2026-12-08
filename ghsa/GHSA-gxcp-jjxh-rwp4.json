@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-grafana-2026-33380",
+    "CVE-2026-33380",
+    "GO-2026-5409"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gxcp-jjxh-rwp4",
+  "modified": "2026-09-10T03:51:05.729773455Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

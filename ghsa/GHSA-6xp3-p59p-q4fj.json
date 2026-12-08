@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-44905",
+    "GO-2025-3764"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6xp3-p59p-q4fj",
+  "modified": "2026-09-10T03:50:25.022588375Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54072",
+    "GO-2026-5959"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-h29v-hj44-q8cv",
+  "modified": "2026-07-21T19:19:13.137949324Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

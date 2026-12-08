@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-40161",
+    "GO-2026-5711"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wjxp-xrpv-xpff",
+  "modified": "2026-09-10T03:51:03.718202700Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

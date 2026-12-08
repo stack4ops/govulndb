@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2021-45330",
+    "CVE-2021-45330",
+    "GO-2022-0982"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-pg38-r834-g45j",
+  "modified": "2024-08-21T16:28:40.512530Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

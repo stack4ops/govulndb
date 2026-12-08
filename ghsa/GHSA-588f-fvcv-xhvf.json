@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-50554",
+    "GO-2026-5948"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-588f-fvcv-xhvf",
+  "modified": "2026-07-21T19:19:11.129840725Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-grafana-2020-24303",
+    "CVE-2020-24303",
+    "GO-2024-2520"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mvpr-q6rh-8vrp",
+  "modified": "2026-09-10T03:49:35.028179722Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

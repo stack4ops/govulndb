@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-8074",
+    "GO-2026-6481"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-g5vr-6pgg-74qv",
+  "modified": "2026-09-28T17:10:42.638956104Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-2026"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-877x-32pm-p28x",
+  "modified": "2023-11-08T04:02:48.383045Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2020-12757",
+    "CVE-2020-12757",
+    "GO-2022-0804"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-75pc-qvwc-jf3g",
+  "modified": "2024-08-21T15:58:30.935205Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

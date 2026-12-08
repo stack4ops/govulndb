@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2026-5807",
+    "CVE-2026-5807",
+    "GO-2026-5247"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-88v5-9hxc-f85r",
+  "modified": "2026-09-10T03:50:43.840008232Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

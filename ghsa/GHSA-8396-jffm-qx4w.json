@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-48096",
+    "GO-2026-5239"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8396-jffm-qx4w",
+  "modified": "2026-09-10T03:51:08.128297117Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

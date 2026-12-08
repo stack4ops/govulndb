@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-118652",
+    "GO-2026-6876"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h9g5-28mm-hx3g",
+  "modified": "2026-11-05T23:26:16.338998832Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

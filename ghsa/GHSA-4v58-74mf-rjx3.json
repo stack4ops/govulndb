@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-77412",
+    "GO-2026-6494"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4v58-74mf-rjx3",
+  "modified": "2026-10-01T20:55:54.975644527Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

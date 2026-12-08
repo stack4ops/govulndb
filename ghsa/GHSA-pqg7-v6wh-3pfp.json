@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-5982"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pqg7-v6wh-3pfp",
+  "modified": "2026-07-21T19:19:26.417432263Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

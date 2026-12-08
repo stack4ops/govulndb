@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-7625",
+    "GO-2024-3073"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-25qx-vfw2-fw8r",
+  "modified": "2024-09-25T19:27:54Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:H/UI:N/VC:N/VI:N/VA:N/SC:N/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

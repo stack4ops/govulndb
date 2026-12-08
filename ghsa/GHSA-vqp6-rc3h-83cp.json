@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-41924",
+    "GO-2022-1120"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vqp6-rc3h-83cp",
+  "modified": "2024-08-21T16:28:33.231826Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

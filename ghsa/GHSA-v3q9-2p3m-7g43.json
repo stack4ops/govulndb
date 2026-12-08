@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-15222",
+    "GO-2021-0110"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v3q9-2p3m-7g43",
+  "modified": "2026-07-08T06:29:01.430297048Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

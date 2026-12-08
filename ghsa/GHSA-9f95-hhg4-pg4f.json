@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-26046",
+    "GO-2023-1597"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9f95-hhg4-pg4f",
+  "modified": "2024-05-20T21:48:03Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

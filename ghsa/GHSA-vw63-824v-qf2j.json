@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-harbor-2024-22261",
+    "CVE-2024-22261",
+    "GO-2024-2916"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-vw63-824v-qf2j",
+  "modified": "2026-07-08T06:53:07.766703212Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

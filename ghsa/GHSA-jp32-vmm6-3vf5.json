@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2015-5305",
+    "GO-2022-0701"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jp32-vmm6-3vf5",
+  "modified": "2023-11-08T03:57:57.616331Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

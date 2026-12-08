@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-11254",
+    "GO-2020-0036"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wxc4-f4m6-wwqv",
+  "modified": "2026-09-10T03:49:10.563747792Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

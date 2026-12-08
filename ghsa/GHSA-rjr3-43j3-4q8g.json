@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-77596",
+    "GO-2026-6956"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-rjr3-43j3-4q8g",
+  "modified": "2026-11-23T20:41:32.331344609Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

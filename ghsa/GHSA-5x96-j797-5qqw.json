@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-8566",
+    "GO-2024-2754"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5x96-j797-5qqw",
+  "modified": "2024-06-04T16:56:36.264238Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

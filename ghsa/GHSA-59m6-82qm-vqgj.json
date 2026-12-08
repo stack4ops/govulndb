@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-37918",
+    "GO-2023-1955"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-59m6-82qm-vqgj",
+  "modified": "2026-09-10T03:49:54.328619840Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

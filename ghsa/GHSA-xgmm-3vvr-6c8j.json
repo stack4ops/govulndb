@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-36307"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xgmm-3vvr-6c8j",
+  "modified": "2024-03-21T19:12:58.262369Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

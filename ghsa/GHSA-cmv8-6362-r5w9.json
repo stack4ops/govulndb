@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-argo-workflows-2022-29164",
+    "CVE-2022-29164"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cmv8-6362-r5w9",
+  "modified": "2026-09-10T03:49:32.800634271Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

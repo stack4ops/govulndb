@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-31920"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6q5m-22mq-q2xv",
+  "modified": "2026-09-10T03:49:38.068368427Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

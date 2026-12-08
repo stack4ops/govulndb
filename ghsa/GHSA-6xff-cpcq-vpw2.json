@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-27878",
+    "GO-2026-6325"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6xff-cpcq-vpw2",
+  "modified": "2026-09-10T03:50:48.631810314Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

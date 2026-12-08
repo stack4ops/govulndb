@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-14316",
+    "GO-2024-2756"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-828r-r2c8-rfw3",
+  "modified": "2024-06-04T16:56:46.447869Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

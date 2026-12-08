@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-11080",
+    "GO-2025-4063"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g3f3-p9rc-775p",
+  "modified": "2025-11-05T19:57:33.153776Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

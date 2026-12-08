@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-40938",
+    "GO-2026-5272"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-94jr-7pqp-xhcq",
+  "modified": "2026-09-10T03:51:01.307015843Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

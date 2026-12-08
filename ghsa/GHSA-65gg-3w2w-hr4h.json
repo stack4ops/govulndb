@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-6032",
+    "GO-2025-3777"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-65gg-3w2w-hr4h",
+  "modified": "2026-09-10T03:50:24.887080188Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

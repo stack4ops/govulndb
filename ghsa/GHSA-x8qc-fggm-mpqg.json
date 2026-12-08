@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2026-7482",
+    "GO-2026-5748"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x8qc-fggm-mpqg",
+  "modified": "2026-09-10T03:51:07.267076997Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/AU:Y/R:A/V:D/RE:L/U:Red",
+      "type": "CVSS_V4"
+    }
+  ]
+}

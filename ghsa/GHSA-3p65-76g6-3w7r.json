@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33540",
+    "GO-2026-5094"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3p65-76g6-3w7r",
+  "modified": "2026-09-10T03:50:42.426312501Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

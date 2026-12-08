@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-24731",
+    "GO-2022-0358"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h6h5-6fmq-rh28",
+  "modified": "2024-08-21T14:56:57.560983Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

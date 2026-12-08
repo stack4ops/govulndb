@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-49254",
+    "GO-2026-5901"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-4q9j-6299-gxmr",
+  "modified": "2026-07-07T16:11:14.472596198Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

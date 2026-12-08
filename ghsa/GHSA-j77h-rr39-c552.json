@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-32301",
+    "GO-2026-4702"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-j77h-rr39-c552",
+  "modified": "2026-03-27T21:32:49.818235Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

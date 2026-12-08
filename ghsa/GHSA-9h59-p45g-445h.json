@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33904",
+    "GO-2026-4874"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9h59-p45g-445h",
+  "modified": "2026-04-02T21:26:07.838047470Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

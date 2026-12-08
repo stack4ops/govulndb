@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-1975",
+    "GO-2025-3695"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wrh5-cmwx-q2qr",
+  "modified": "2026-09-10T03:50:24.688447750Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

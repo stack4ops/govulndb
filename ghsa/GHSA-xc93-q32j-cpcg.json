@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64178",
+    "GO-2025-4091"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xc93-q32j-cpcg",
+  "modified": "2025-11-17T19:58:51.707710Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

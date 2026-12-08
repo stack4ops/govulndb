@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-28681",
+    "GO-2021-0104"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-74xm-qj29-cq8p",
+  "modified": "2026-07-08T06:28:01.869413904Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

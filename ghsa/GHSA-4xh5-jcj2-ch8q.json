@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-23990",
+    "GO-2026-4351"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4xh5-jcj2-ch8q",
+  "modified": "2026-09-10T03:49:54.329049168Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

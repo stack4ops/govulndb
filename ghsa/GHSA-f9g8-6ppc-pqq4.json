@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-kyverno-2026-41323",
+    "CVE-2026-41323",
+    "GO-2026-5351"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f9g8-6ppc-pqq4",
+  "modified": "2026-09-10T03:51:01.659888553Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

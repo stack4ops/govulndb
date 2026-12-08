@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-28348",
+    "GO-2022-0770"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5x92-p4p5-33c4",
+  "modified": "2024-08-21T15:41:48.898299Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

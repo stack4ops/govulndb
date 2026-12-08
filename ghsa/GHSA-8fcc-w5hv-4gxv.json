@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-11717",
+    "GO-2026-5251"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-8fcc-w5hv-4gxv",
+  "modified": "2026-06-25T19:56:37.781543822Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

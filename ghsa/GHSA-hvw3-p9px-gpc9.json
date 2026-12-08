@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-25295",
+    "GO-2022-0987"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hvw3-p9px-gpc9",
+  "modified": "2024-08-21T16:28:58.334873Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

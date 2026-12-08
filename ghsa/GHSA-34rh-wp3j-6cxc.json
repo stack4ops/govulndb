@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54909",
+    "GO-2026-6163"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-34rh-wp3j-6cxc",
+  "modified": "2026-09-10T03:50:51.344851444Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

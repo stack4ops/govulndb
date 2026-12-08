@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-77564"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-7cxh-94cf-mfp6",
+  "modified": "2026-10-26T14:45:05.684976414Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

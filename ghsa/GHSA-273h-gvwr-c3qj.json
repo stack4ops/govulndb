@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44981",
+    "GO-2026-5041"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-273h-gvwr-c3qj",
+  "modified": "2026-06-17T00:26:11.609038661Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

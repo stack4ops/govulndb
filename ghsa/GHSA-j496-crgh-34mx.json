@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2024-2694"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-j496-crgh-34mx",
+  "modified": "2024-05-20T20:14:02.042338Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

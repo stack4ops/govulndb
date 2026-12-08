@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-61681",
+    "GO-2026-6565"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fjwv-jf2v-j499",
+  "modified": "2026-11-04T23:45:05.748429348Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

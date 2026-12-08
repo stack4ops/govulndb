@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-47282",
+    "GO-2025-3697"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-xwgg-m7fx-83wx",
+  "modified": "2025-05-23T16:13:17.817202Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

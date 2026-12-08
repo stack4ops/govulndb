@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-16844"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-82mm-ffjr-h86c",
+  "modified": "2023-11-08T04:02:39.497559Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

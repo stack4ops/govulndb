@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-6290",
+    "GO-2026-5438"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-hv5g-26jg-pc45",
+  "modified": "2026-06-25T23:11:23.539124769Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

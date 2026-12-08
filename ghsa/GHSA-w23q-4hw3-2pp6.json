@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-28433"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w23q-4hw3-2pp6",
+  "modified": "2026-10-08T08:11:02.392575410Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

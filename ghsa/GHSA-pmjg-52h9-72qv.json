@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-31102",
+    "GO-2022-0517"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-pmjg-52h9-72qv",
+  "modified": "2024-08-21T15:41:45.788815Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

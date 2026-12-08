@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-grafana-2026-42127",
+    "CVE-2026-42127",
+    "GO-2026-6541"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3w66-95m3-8jxg",
+  "modified": "2026-09-28T17:10:47.965467801Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

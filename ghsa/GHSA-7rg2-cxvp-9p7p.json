@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-46146",
+    "GO-2022-1130"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7rg2-cxvp-9p7p",
+  "modified": "2026-09-10T03:49:47.410396491Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

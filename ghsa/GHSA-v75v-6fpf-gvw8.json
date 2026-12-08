@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-104252",
+    "GO-2026-6798"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-v75v-6fpf-gvw8",
+  "modified": "2026-11-05T23:26:16.935068403Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

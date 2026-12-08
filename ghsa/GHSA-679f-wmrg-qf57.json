@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-2458",
+    "GO-2026-4729"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-679f-wmrg-qf57",
+  "modified": "2026-03-23T18:56:02.455815Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

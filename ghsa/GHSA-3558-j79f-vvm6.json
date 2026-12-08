@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-22786",
+    "GO-2026-4313"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3558-j79f-vvm6",
+  "modified": "2026-02-03T03:01:02.653500Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

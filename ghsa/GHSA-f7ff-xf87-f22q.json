@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-29637"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f7ff-xf87-f22q",
+  "modified": "2026-09-10T03:49:22.285123133Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

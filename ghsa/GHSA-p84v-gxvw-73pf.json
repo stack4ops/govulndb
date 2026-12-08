@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-workflows-2025-62156",
+    "CVE-2025-62156",
+    "GO-2025-4023"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p84v-gxvw-73pf",
+  "modified": "2026-09-10T03:50:30.029091815Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

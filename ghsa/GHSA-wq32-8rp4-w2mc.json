@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-29072",
+    "GO-2025-3583"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wq32-8rp4-w2mc",
+  "modified": "2025-04-01T22:11:59.068577Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

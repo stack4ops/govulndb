@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-openbao-2026-77285",
+    "CVE-2026-77285",
+    "GO-2026-6554"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-444v-8vxr-p36h",
+  "modified": "2026-10-01T20:56:23.916979102Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:H/UI:A/VC:L/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

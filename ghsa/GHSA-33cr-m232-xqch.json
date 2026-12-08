@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2025-3514"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-33cr-m232-xqch",
+  "modified": "2025-03-14T20:05:07Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

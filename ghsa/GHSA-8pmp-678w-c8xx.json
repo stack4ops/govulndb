@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-51746",
+    "GO-2024-3252"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-8pmp-678w-c8xx",
+  "modified": "2024-11-06T19:55:44Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:A/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

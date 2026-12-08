@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25891",
+    "GO-2026-4540"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m3c2-496v-cw3v",
+  "modified": "2026-02-27T20:04:39Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

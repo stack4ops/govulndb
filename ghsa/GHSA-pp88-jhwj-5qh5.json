@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2026-61874",
+    "CVE-2026-62683",
+    "GO-2026-6977"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-pp88-jhwj-5qh5",
+  "modified": "2026-11-23T20:41:29.029248931Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

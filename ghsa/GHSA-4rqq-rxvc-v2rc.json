@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2022-1058",
+    "CVE-2022-1058",
+    "GO-2024-2752"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4rqq-rxvc-v2rc",
+  "modified": "2024-06-04T16:56:47.833235Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

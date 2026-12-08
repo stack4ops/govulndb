@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2024-5798",
+    "CVE-2024-5798",
+    "GO-2024-2921"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-32cj-5wx4-gq8p",
+  "modified": "2026-08-07T08:12:02.364272330Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

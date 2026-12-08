@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2020-35177",
+    "CVE-2020-35177",
+    "GO-2024-2508"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rpgp-9hmg-j25x",
+  "modified": "2024-06-28T15:58:27.741811Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N/E:U/RL:O/RC:R",
+      "type": "CVSS_V3"
+    }
+  ]
+}

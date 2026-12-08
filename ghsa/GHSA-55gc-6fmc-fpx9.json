@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42572",
+    "GO-2026-5134"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-55gc-6fmc-fpx9",
+  "modified": "2026-06-25T18:56:26.654747989Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-24193",
+    "GO-2022-0606"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-jh63-28gx-7p26",
+  "modified": "2024-08-21T15:26:41.180239Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

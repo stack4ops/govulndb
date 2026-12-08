@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-3135",
+    "GO-2024-2705"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jhvf-7c85-3c9g",
+  "modified": "2024-06-05T16:43:15.641403Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

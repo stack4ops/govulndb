@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-32191",
+    "GO-2024-2930"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-6gr4-52w6-vmqx",
+  "modified": "2024-10-16T17:26:10Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

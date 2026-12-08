@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-53534",
+    "GO-2025-3844"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fm3m-jrgm-5ppg",
+  "modified": "2025-08-11T18:14:44.811090Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

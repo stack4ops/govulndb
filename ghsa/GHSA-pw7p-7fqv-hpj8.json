@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-37462",
+    "GO-2026-5971"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pw7p-7fqv-hpj8",
+  "modified": "2026-07-24T19:11:43.839546193Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

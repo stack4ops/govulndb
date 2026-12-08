@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-11579",
+    "GO-2025-4020"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rwvp-r38j-9rgg",
+  "modified": "2026-09-10T03:50:58.307699283Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

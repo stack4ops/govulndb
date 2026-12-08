@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-29583"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xm99-6pv5-q363",
+  "modified": "2026-09-10T03:49:28.951756457Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

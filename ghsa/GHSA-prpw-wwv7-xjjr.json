@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41504",
+    "GO-2026-6669"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-prpw-wwv7-xjjr",
+  "modified": "2026-10-20T00:40:33.971199199Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

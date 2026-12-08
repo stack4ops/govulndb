@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33528",
+    "GO-2026-4817"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4753-cmc8-8j9v",
+  "modified": "2026-03-27T21:33:43.890577Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

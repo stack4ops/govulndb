@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2022-25891",
+    "GO-2022-0528",
+    "SNYK-GOLANG-GITHUBCOMCONTAINRRRSHOUTRRRPKGUTIL-2849059"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-477v-w82m-634j",
+  "modified": "2026-07-08T06:49:33.539012721Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

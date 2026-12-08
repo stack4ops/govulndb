@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-62253",
+    "GO-2026-6673"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-rqcc-94gv-wjm9",
+  "modified": "2026-10-20T00:55:52.571323559Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

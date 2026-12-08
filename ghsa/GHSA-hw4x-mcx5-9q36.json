@@ -1,0 +1,9 @@
+{
+  "aliases": [],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-hw4x-mcx5-9q36",
+  "modified": "2024-09-06T21:40:28Z",
+  "severity": []
+}

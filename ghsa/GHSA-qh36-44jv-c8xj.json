@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-8562"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-qh36-44jv-c8xj",
+  "modified": "2026-09-10T03:49:17.135092991Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

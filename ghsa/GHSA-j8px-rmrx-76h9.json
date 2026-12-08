@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "CVE-2026-77281",
+    "CVE-2026-92284",
+    "CVE-2026-92700",
+    "GO-2026-6512"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j8px-rmrx-76h9",
+  "modified": "2026-10-03T05:30:03.692995897Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

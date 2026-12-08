@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-53433",
+    "GO-2026-6620"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mvmf-94v6-879g",
+  "modified": "2026-10-01T20:56:21.610832605Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

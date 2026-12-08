@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-34068",
+    "GO-2024-2815"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qq22-jj8x-4wwv",
+  "modified": "2026-02-04T03:41:00.221956Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

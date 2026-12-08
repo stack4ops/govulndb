@@ -1,0 +1,13 @@
+{
+  "aliases": [
+    "CVE-2022-2582",
+    "GHSA-6jvc-q2x7-pchv",
+    "GO-2022-0391"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-76wf-9vgp-pj7w",
+  "modified": "2026-09-10T03:49:11.693611166Z",
+  "severity": []
+}

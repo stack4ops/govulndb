@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-27090",
+    "GO-2025-3472"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fh4v-v779-4g2w",
+  "modified": "2025-03-03T19:41:53.796812Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

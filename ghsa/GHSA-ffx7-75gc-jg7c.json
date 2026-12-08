@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-32759",
+    "GO-2026-4713"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-ffx7-75gc-jg7c",
+  "modified": "2026-06-09T12:00:12.377399390Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

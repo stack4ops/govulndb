@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-20786",
+    "GO-2020-0038"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-7gfg-6934-mqq2",
+  "modified": "2023-11-08T04:01:31.054282Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

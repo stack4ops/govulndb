@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2023-47090",
+    "GO-2023-2133"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fr2g-9hjm-wr23",
+  "modified": "2026-09-10T03:50:03.627050215Z",
+  "severity": []
+}

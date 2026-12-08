@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-rclone-2026-54572",
+    "CVE-2026-54572",
+    "GO-2026-6191"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cf44-9pgv-m4xc",
+  "modified": "2026-09-10T03:51:13.771225551Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:L/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

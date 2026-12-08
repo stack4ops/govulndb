@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-54801",
+    "GO-2025-3845"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qx2q-88mx-vhg7",
+  "modified": "2026-09-10T03:50:27.479656573Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

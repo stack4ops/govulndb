@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-73842",
+    "GO-2026-6428"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-rh53-xvx2-j327",
+  "modified": "2026-09-10T15:25:39.596419207Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

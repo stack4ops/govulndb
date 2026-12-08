@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-25204",
+    "GO-2025-3467"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fgw4-v983-mgp8",
+  "modified": "2026-09-10T03:50:22.712855427Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

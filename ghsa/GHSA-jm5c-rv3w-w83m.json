@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-26242",
+    "GO-2021-0103"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jm5c-rv3w-w83m",
+  "modified": "2026-07-08T05:59:51.548470893Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

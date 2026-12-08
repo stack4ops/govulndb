@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33494",
+    "GO-2026-4804"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-p224-6x5r-fjpm",
+  "modified": "2026-03-27T21:20:18.952645Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

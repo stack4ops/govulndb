@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-4454"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-26gq-grmh-6xm6",
+  "modified": "2026-02-19T20:41:26.142855Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

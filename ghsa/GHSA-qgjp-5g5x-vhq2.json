@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-65799",
+    "GO-2025-4218"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qgjp-5g5x-vhq2",
+  "modified": "2025-12-17T01:20:16.403528Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

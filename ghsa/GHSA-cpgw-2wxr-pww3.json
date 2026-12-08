@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-15178",
+    "GO-2022-0822"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cpgw-2wxr-pww3",
+  "modified": "2024-08-21T15:58:35.052113Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

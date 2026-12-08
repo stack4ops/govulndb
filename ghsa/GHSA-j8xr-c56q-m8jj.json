@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "BIT-gitea-2026-20883",
+    "CVE-2026-20883",
+    "GHSA-644v-xv3j-xgqg",
+    "GO-2026-4368"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-j8xr-c56q-m8jj",
+  "modified": "2026-02-03T03:08:39.260276Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

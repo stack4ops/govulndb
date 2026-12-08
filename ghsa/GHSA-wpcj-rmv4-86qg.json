@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-52832",
+    "GO-2026-6012"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wpcj-rmv4-86qg",
+  "modified": "2026-07-21T19:18:53.882453423Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

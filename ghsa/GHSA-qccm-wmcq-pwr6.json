@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-41925",
+    "GO-2022-1119"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-qccm-wmcq-pwr6",
+  "modified": "2024-08-21T16:28:57.767895Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:A/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

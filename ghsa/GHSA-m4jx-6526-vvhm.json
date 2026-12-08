@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "BIT-nats-2020-28466",
+    "CVE-2020-28466",
+    "GO-2022-0855",
+    "SNYK-GOLANG-GITHUBCOMNATSIONATSSERVERSERVER-1042967"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m4jx-6526-vvhm",
+  "modified": "2026-09-10T03:49:12.251251153Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

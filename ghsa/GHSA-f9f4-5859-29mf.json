@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-61141",
+    "GO-2025-4088"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f9f4-5859-29mf",
+  "modified": "2025-11-05T22:15:57Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

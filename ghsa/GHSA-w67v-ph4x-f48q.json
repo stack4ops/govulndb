@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-mattermost-2024-29221",
+    "CVE-2024-29221",
+    "GO-2024-2706"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w67v-ph4x-f48q",
+  "modified": "2024-12-16T13:41:52.517664Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

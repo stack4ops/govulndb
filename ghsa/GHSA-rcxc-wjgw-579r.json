@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-56515",
+    "GO-2025-3400"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rcxc-wjgw-579r",
+  "modified": "2025-08-20T17:40:24Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

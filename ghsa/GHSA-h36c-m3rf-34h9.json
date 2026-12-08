@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-workflows-2024-53862",
+    "CVE-2024-53862",
+    "GO-2024-3303"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h36c-m3rf-34h9",
+  "modified": "2026-09-10T03:50:21.588368904Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

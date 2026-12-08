@@ -1,0 +1,23 @@
+{
+  "aliases": [
+    "BIT-openbao-2024-9180",
+    "BIT-vault-2024-9180",
+    "CVE-2024-9180",
+    "GO-2024-3191"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rr8j-7w34-xp5j",
+  "modified": "2026-07-27T09:11:28.506959585Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

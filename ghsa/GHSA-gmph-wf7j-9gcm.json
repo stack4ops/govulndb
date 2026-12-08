@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-etcd-2021-28235",
+    "CVE-2021-28235"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-gmph-wf7j-9gcm",
+  "modified": "2023-12-06T01:01:00.695165Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

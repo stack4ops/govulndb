@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-100394",
+    "GO-2026-6794"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qjpp-gffx-2wm9",
+  "modified": "2026-10-19T21:41:12.039280394Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42591",
+    "GO-2026-5627"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rm4c-xj6x-49mw",
+  "modified": "2026-06-25T23:11:17.876952652Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

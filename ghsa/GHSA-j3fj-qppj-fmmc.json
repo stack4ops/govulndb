@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-45709",
+    "GO-2026-5446"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j3fj-qppj-fmmc",
+  "modified": "2026-09-02T23:45:04.685651976Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

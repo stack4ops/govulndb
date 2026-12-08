@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-mattermost-2023-47858",
+    "CVE-2023-47858",
+    "GO-2024-2450"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w88v-pjr8-cmv2",
+  "modified": "2026-09-10T03:50:05.197175059Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

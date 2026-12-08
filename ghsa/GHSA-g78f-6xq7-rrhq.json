@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-18885",
+    "GO-2025-4200"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-g78f-6xq7-rrhq",
+  "modified": "2026-01-06T23:41:17.979183Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

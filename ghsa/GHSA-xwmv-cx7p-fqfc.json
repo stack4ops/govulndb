@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-52430",
+    "GO-2024-2549"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xwmv-cx7p-fqfc",
+  "modified": "2024-10-16T17:03:49Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

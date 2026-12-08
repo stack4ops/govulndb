@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-29947",
+    "GO-2022-0440"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vmp5-c5hp-6c65",
+  "modified": "2024-08-21T15:41:43.277383Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

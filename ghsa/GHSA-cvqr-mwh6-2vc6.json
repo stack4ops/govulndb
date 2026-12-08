@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-29217",
+    "GO-2024-2743"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cvqr-mwh6-2vc6",
+  "modified": "2025-02-13T19:00:40Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

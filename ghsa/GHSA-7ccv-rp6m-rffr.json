@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-openbao-2026-39388",
+    "CVE-2026-39388",
+    "GO-2026-5213"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-7ccv-rp6m-rffr",
+  "modified": "2026-09-10T03:50:43.643918213Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

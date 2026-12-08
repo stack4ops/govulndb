@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2020-16251",
+    "CVE-2020-16251",
+    "GO-2024-2488"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4mp7-2m29-gqxf",
+  "modified": "2024-09-16T17:21:31Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

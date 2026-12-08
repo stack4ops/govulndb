@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-58445",
+    "GO-2026-6067"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-pgqf-926r-548m",
+  "modified": "2026-07-27T17:11:14.742988013Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

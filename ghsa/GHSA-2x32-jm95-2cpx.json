@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2020-26290",
+    "CVE-2020-27847",
+    "GHSA-m9hp-7r99-94h5"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-2x32-jm95-2cpx",
+  "modified": "2026-09-10T03:49:10.072897849Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

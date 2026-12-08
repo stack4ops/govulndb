@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-1237",
+    "GO-2026-4388"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-j477-6vpg-6c8x",
+  "modified": "2026-02-03T03:03:41.346172Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:A/AC:H/AT:P/PR:L/UI:N/VC:L/VI:L/VA:L/SC:L/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

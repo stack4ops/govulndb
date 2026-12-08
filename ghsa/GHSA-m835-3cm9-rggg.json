@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-59172",
+    "GO-2026-6450"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m835-3cm9-rggg",
+  "modified": "2026-09-17T17:41:02.160584664Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

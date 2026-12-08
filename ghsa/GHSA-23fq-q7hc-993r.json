@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2021-38553",
+    "CVE-2021-38553",
+    "GO-2022-0620"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-23fq-q7hc-993r",
+  "modified": "2024-08-21T15:26:58.574030Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

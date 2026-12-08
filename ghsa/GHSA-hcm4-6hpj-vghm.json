@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-29064",
+    "GO-2026-4636"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hcm4-6hpj-vghm",
+  "modified": "2026-03-23T04:56:26.712815386Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

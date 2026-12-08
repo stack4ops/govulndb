@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33906",
+    "GO-2026-4873"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-87j9-m7x6-hvw2",
+  "modified": "2026-04-02T21:26:14.658842107Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

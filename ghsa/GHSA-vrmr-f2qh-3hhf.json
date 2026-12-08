@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-38599"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vrmr-f2qh-3hhf",
+  "modified": "2026-09-10T03:49:08.820067617Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

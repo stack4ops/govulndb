@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-39183",
+    "GO-2022-0291"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2hfj-cxw7-g45p",
+  "modified": "2026-07-08T06:27:31.747948110Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

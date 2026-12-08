@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-15234"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-grfp-q2mm-hfp6",
+  "modified": "2026-09-10T03:49:26.784913554Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

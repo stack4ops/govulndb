@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-11245",
+    "GO-2024-2780"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-r76g-g87f-vw8f",
+  "modified": "2024-06-10T19:33:51Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-4573",
+    "GO-2025-3756"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4r67-4x4p-fprg",
+  "modified": "2025-06-11T18:27:21.419861Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

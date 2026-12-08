@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-36182"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xqv2-3vvq-qg6r",
+  "modified": "2023-11-08T04:10:02.271886Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

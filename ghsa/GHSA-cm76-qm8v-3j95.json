@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-47290",
+    "GO-2025-3699"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cm76-qm8v-3j95",
+  "modified": "2026-09-10T03:50:24.480755251Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

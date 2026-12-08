@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-mattermost-2023-1775",
+    "CVE-2023-1775"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8jhh-3jf2-pfwr",
+  "modified": "2023-12-06T01:02:47.904466Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

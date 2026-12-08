@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54719",
+    "GO-2026-6133"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rmxw-pq4x-3fvh",
+  "modified": "2026-08-18T15:11:05.088220496Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

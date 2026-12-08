@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-mattermost-2022-1982",
+    "CVE-2022-1982"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gwpf-95jc-63rv",
+  "modified": "2023-12-06T01:01:53.852903Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

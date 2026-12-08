@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-14350",
+    "GO-2026-4521"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-57cc-2pf4-mhmx",
+  "modified": "2026-04-01T17:34:52.830031Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

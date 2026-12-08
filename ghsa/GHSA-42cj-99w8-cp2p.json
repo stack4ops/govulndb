@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-45404",
+    "GO-2026-6258"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-42cj-99w8-cp2p",
+  "modified": "2026-09-10T03:51:12.925826807Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

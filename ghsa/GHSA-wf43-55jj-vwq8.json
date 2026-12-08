@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2018-1099"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wf43-55jj-vwq8",
+  "modified": "2026-09-10T03:49:12.883049299Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

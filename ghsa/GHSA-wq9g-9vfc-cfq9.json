@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-30153",
+    "GO-2025-3533"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wq9g-9vfc-cfq9",
+  "modified": "2026-09-10T03:50:23.380607590Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

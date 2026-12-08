@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34530",
+    "GO-2026-5754"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xfqj-3vmx-63wv",
+  "modified": "2026-06-25T23:11:32.755205672Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "BIT-gitea-2026-20750",
+    "CVE-2026-20750",
+    "GHSA-h4fh-pc4w-8w27",
+    "GO-2026-4370"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rw22-5hhq-pfpf",
+  "modified": "2026-02-03T03:08:47.706513Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

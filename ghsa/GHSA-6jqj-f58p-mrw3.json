@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-15091",
+    "GO-2021-0090"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6jqj-f58p-mrw3",
+  "modified": "2026-07-08T06:29:36.572560696Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

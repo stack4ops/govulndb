@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-5199",
+    "GO-2026-5766"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-xpg8-3hhp-p7w8",
+  "modified": "2026-09-10T03:50:45.053934138Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

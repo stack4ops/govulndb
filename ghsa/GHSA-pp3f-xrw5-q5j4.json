@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-41920",
+    "GO-2022-1114"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pp3f-xrw5-q5j4",
+  "modified": "2023-11-08T04:10:35.692001Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

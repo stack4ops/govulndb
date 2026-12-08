@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-47671",
+    "GO-2026-5166"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-64cj-qvx5-m4f3",
+  "modified": "2026-06-25T18:56:16.236929704Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

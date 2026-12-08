@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64507",
+    "GO-2025-4115"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-56mx-8g9f-5crf",
+  "modified": "2026-03-30T14:06:52.464013Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

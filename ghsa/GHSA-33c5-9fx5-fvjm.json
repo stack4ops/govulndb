@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-8559",
+    "GO-2024-2748"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-33c5-9fx5-fvjm",
+  "modified": "2026-09-10T03:50:10.993460921Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

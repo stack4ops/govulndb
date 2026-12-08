@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-37298",
+    "GO-2024-2958"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3669-72x9-r9p3",
+  "modified": "2026-09-10T03:50:16.191599309Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

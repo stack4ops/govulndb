@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-authentik-2025-64708",
+    "CVE-2025-64708",
+    "GO-2025-4136"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-ch7q-53v8-73pc",
+  "modified": "2026-04-17T04:57:11.733595493Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

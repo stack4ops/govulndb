@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-1239",
+    "GO-2023-1620"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vxhr-p2vp-7gf8",
+  "modified": "2024-08-20T20:59:04.590490Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-rclone-2026-88013",
+    "CVE-2026-88013",
+    "GO-2026-6463"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-486v-q2wf-fp2r",
+  "modified": "2026-09-19T09:25:46.964765936Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

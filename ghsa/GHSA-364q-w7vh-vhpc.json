@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-31817",
+    "GO-2026-4670"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-364q-w7vh-vhpc",
+  "modified": "2026-03-23T04:56:10.740060407Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

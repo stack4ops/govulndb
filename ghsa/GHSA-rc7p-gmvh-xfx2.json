@@ -1,0 +1,9 @@
+{
+  "aliases": [],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rc7p-gmvh-xfx2",
+  "modified": "2021-08-02T17:18:32Z",
+  "severity": []
+}

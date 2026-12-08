@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-32760",
+    "GO-2022-0921"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c72p-9xmj-rx3w",
+  "modified": "2026-09-10T03:49:06.349612736Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

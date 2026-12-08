@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2021-32026",
+    "GO-2024-2850"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-jj54-5q2m-q7pj",
+  "modified": "2026-09-10T03:49:18.741197795Z",
+  "severity": []
+}

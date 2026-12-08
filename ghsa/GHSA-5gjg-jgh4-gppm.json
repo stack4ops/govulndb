@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2021-4236",
+    "GHSA-jpgg-cp2x-qrw3",
+    "GO-2021-0107"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-5gjg-jgh4-gppm",
+  "modified": "2026-02-03T03:08:03.985538Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

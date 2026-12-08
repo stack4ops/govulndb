@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25499",
+    "GO-2026-4395"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-gwch-7m8v-7544",
+  "modified": "2026-02-05T06:56:04.104744Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

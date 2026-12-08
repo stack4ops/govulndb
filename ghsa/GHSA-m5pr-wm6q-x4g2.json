@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4812",
+    "GO-2022-1260"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m5pr-wm6q-x4g2",
+  "modified": "2024-08-21T16:28:29.768265Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-0928",
+    "GO-2025-3805"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4vc8-wvhw-m5gv",
+  "modified": "2025-08-26T20:21:38Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

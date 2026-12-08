@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-91972",
+    "GO-2026-6721"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6rvj-qwjf-3m4q",
+  "modified": "2026-10-19T21:41:17.124911538Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

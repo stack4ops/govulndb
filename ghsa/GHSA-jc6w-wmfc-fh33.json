@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-46403",
+    "GO-2026-5461"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jc6w-wmfc-fh33",
+  "modified": "2026-06-25T23:11:17.097520326Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

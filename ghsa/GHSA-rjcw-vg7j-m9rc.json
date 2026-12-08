@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33481",
+    "GO-2026-4809"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rjcw-vg7j-m9rc",
+  "modified": "2026-09-10T03:50:40.814854523Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

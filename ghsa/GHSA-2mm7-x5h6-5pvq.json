@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-24769",
+    "GO-2022-0390"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2mm7-x5h6-5pvq",
+  "modified": "2026-09-10T03:50:10.899566194Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

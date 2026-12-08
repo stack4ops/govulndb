@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-39984",
+    "GO-2026-5763"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xm5m-wgh2-rrg3",
+  "modified": "2026-09-10T03:50:44.895516756Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-grafana-2020-12245",
+    "CVE-2020-12245",
+    "GO-2024-2517"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-ccmg-w4xm-p28v",
+  "modified": "2026-09-10T03:49:32.704957599Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

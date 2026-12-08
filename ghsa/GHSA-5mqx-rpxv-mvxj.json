@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-6717",
+    "GO-2026-4278"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5mqx-rpxv-mvxj",
+  "modified": "2026-02-04T20:24:02.411698Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

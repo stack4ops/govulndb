@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55667",
+    "GO-2026-6021"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fmm7-x4gx-8jhr",
+  "modified": "2026-07-22T21:11:17.018126899Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

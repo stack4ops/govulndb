@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41889",
+    "GO-2026-5004"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-j88v-2chj-qfwx",
+  "modified": "2026-09-10T03:51:02.204456790Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

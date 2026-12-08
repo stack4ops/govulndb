@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-9901",
+    "GHSA-xcx5-93pw-jw2w"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-2wmf-p7f8-w42h",
+  "modified": "2026-09-10T03:49:07.252622383Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

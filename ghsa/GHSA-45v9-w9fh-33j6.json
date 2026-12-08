@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-20088",
+    "GO-2025-3394"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-45v9-w9fh-33j6",
+  "modified": "2026-09-10T03:50:21.847809157Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

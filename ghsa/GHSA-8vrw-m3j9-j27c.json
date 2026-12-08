@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-35381",
+    "GO-2021-0057"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8vrw-m3j9-j27c",
+  "modified": "2024-05-20T19:28:16Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

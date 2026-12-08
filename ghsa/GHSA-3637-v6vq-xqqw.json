@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-harbor-2022-31670",
+    "CVE-2022-31670"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3637-v6vq-xqqw",
+  "modified": "2024-11-20T07:57:06.332310Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

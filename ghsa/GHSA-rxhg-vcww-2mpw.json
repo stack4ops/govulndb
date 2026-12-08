@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-101046",
+    "GO-2026-6269"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-rxhg-vcww-2mpw",
+  "modified": "2026-09-28T03:55:39.119389082Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

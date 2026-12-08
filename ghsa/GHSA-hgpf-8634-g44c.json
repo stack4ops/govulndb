@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-seaweedfs-2026-55873",
+    "CVE-2026-55873",
+    "GO-2026-6329"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hgpf-8634-g44c",
+  "modified": "2026-09-02T19:55:26.604070243Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

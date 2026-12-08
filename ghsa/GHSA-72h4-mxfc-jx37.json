@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42273",
+    "GO-2026-5200"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-72h4-mxfc-jx37",
+  "modified": "2026-06-25T19:56:09.400522685Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

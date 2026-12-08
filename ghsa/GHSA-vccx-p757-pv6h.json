@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-4765"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-vccx-p757-pv6h",
+  "modified": "2026-03-23T18:56:25.781957Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

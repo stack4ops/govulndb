@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-54682",
+    "GO-2024-3340"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v647-h8jj-fw5r",
+  "modified": "2024-12-18T17:12:32.128042Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

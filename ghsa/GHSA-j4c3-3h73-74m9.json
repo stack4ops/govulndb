@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-48268"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j4c3-3h73-74m9",
+  "modified": "2026-09-10T03:49:59.021843581Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-92542"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6m9p-4h64-m6vh",
+  "modified": "2026-12-03T01:30:03.251997912Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34388",
+    "GO-2026-4915"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w254-4hp5-7cvv",
+  "modified": "2026-04-02T21:26:25.290885842Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

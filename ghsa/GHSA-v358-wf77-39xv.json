@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55763",
+    "GO-2026-6323"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v358-wf77-39xv",
+  "modified": "2026-09-02T19:41:36.642596142Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

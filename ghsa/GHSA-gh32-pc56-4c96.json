@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-jaeger-2020-10750",
+    "CVE-2020-10750",
+    "GO-2022-0834"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gh32-pc56-4c96",
+  "modified": "2026-09-10T03:49:26.887295783Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

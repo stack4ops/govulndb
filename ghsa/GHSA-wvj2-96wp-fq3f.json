@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-27896",
+    "GO-2026-4569"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wvj2-96wp-fq3f",
+  "modified": "2026-09-10T03:50:36.139524509Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

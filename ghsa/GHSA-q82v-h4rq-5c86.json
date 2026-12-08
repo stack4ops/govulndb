@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-58260",
+    "GO-2025-3983"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q82v-h4rq-5c86",
+  "modified": "2026-09-10T03:50:28.662351329Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

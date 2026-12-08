@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-52811",
+    "GO-2026-5249"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-89mr-xqfv-758m",
+  "modified": "2026-07-21T13:45:26.580922675Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

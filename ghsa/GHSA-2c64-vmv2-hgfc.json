@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64751",
+    "GO-2025-4150"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2c64-vmv2-hgfc",
+  "modified": "2026-09-10T03:50:30.373070149Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

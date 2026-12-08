@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-48494",
+    "GO-2025-3737"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-95rc-wc32-gm53",
+  "modified": "2025-08-26T20:09:18Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

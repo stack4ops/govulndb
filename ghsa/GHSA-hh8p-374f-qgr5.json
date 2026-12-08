@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-grafana-2024-6322",
+    "CVE-2024-6322",
+    "GO-2024-3079"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hh8p-374f-qgr5",
+  "modified": "2026-09-10T03:50:18.159775297Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:N/VI:N/VA:H/SC:N/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2024-39832",
+    "GO-2024-3020"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-762m-4cx6-6mf4",
+  "modified": "2024-08-07T19:33:54Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:N/SC:N/SI:N/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-14370",
+    "GO-2024-2766"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c3wv-qmjj-45r6",
+  "modified": "2024-06-04T16:56:43.819001Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

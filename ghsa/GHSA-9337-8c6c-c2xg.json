@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-30512"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9337-8c6c-c2xg",
+  "modified": "2023-11-08T04:12:23.323927Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

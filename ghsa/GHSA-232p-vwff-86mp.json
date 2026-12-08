@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-28840",
+    "GO-2023-1699"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-232p-vwff-86mp",
+  "modified": "2026-09-10T03:49:53.209500865Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

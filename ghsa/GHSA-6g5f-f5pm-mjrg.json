@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2019-12243"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6g5f-f5pm-mjrg",
+  "modified": "2023-11-08T04:01:03.200373Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N/E:H/RL:O/RC:C",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-13915",
+    "GO-2023-1924"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6452-jr93-r5qm",
+  "modified": "2024-08-20T20:58:42.020236Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

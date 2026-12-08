@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-25132",
+    "GO-2025-3536"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c392-wrgw-jjfw",
+  "modified": "2025-03-25T20:22:10.334250Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-53512",
+    "GO-2025-3806"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-r64v-82fh-xc63",
+  "modified": "2025-07-28T20:42:15.788089Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

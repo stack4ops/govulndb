@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "CVE-2018-17847",
+    "CVE-2018-17848",
+    "GHSA-4r78-hx75-jjj2",
+    "GO-2022-0197"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mv93-wvcp-7m7r",
+  "modified": "2026-09-10T03:49:23.896743505Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-12055",
+    "GO-2025-3558"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-89qx-m49c-8crf",
+  "modified": "2026-09-10T03:50:23.086263057Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

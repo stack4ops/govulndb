@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2022-24968",
+    "GHSA-h289-x5wc-xcv8",
+    "GO-2022-0370"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m658-p24x-p74r",
+  "modified": "2024-05-20T21:04:24Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-54123",
+    "GO-2025-3944"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-r4h8-hfp2-ggmf",
+  "modified": "2025-09-17T17:42:06.792469Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

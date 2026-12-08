@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-95837",
+    "GO-2026-6791"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p7v4-vr35-mj6f",
+  "modified": "2026-10-19T21:41:22.608698004Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

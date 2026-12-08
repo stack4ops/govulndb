@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-97394",
+    "GO-2026-6790"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p6wj-qrr4-pgh5",
+  "modified": "2026-11-05T23:25:44.119693709Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

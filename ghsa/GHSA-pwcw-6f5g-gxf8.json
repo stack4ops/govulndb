@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-helm-2023-25165",
+    "CVE-2023-25165",
+    "GO-2023-1547"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pwcw-6f5g-gxf8",
+  "modified": "2026-09-10T03:50:07.877081483Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

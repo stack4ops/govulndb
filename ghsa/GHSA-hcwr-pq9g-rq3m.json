@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42575",
+    "GO-2026-5422"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hcwr-pq9g-rq3m",
+  "modified": "2026-09-10T03:50:47.142072035Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

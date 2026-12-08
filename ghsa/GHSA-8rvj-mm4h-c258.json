@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-cert-manager-2026-62290",
+    "CVE-2026-62290",
+    "GO-2026-6889"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8rvj-mm4h-c258",
+  "modified": "2026-11-05T23:25:44.048366474Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

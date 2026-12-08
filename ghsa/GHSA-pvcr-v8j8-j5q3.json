@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-21664",
+    "GO-2024-2454"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pvcr-v8j8-j5q3",
+  "modified": "2026-09-10T03:50:05.133510331Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

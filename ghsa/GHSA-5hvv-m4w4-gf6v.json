@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-oauth2-proxy-2026-34457",
+    "CVE-2026-34457",
+    "GO-2026-5147"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-5hvv-m4w4-gf6v",
+  "modified": "2026-06-25T18:56:29.674113323Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

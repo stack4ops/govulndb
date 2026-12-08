@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-48936",
+    "GO-2025-3721"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-93m4-mfpg-c3xf",
+  "modified": "2026-04-01T17:33:34.727924Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

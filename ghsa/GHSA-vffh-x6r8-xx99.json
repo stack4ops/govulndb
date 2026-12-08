@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-prometheus-2026-40179",
+    "CVE-2026-40179",
+    "GO-2026-5662"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vffh-x6r8-xx99",
+  "modified": "2026-10-06T19:00:43.118066486Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

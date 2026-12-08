@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-50135",
+    "GO-2026-5380"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fw87-fv5r-9fpw",
+  "modified": "2026-07-07T20:41:13.656314687Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2014-0177"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-x5m6-jh4r-34mv",
+  "modified": "2024-02-16T08:03:34.350985Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

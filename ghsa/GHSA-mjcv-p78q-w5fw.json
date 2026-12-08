@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-61801",
+    "GO-2026-6686"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mjcv-p78q-w5fw",
+  "modified": "2026-10-19T21:40:47.349593935Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

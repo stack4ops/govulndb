@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-2476",
+    "GO-2026-4784"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4ppj-6chv-5pgc",
+  "modified": "2026-03-23T18:56:06.542195Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

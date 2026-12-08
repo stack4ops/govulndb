@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-64866",
+    "GO-2026-6244"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-p845-629j-rcj6",
+  "modified": "2026-08-18T15:11:02.304833171Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2020-8828",
+    "CVE-2020-8828"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h8jc-jmrf-9h8f",
+  "modified": "2024-08-07T19:44:16Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

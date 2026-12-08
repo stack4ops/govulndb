@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-54467",
+    "GO-2025-3919"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w54x-xfxg-4gxq",
+  "modified": "2026-09-10T03:50:27.456001217Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

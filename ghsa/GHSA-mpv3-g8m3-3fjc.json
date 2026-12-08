@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-grafana-2023-3128",
+    "CVE-2023-3128",
+    "GHSA-gxh2-6vvc-rrgp"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-mpv3-g8m3-3fjc",
+  "modified": "2026-08-07T08:12:06.689630782Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

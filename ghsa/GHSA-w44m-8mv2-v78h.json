@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "GHSA-j2cr-jc39-wpx5",
+    "GO-2023-1861"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w44m-8mv2-v78h",
+  "modified": "2024-05-07T21:32:36Z",
+  "severity": []
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-27734",
+    "GO-2026-4571"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-phwh-4f42-gwf3",
+  "modified": "2026-03-23T04:56:15.407121319Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

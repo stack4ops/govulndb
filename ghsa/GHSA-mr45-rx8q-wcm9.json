@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-nats-2023-46129",
+    "CVE-2023-46129",
+    "GO-2023-2163"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mr45-rx8q-wcm9",
+  "modified": "2026-09-10T03:50:03.954498447Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

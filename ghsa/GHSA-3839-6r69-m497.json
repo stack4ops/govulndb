@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2021-4238",
+    "GHSA-xg2h-wx96-xgxr",
+    "GO-2022-0411"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-3839-6r69-m497",
+  "modified": "2026-09-10T03:49:50.235826783Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

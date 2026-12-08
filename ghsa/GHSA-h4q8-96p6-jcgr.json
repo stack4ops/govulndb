@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-39304",
+    "GO-2022-1178"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h4q8-96p6-jcgr",
+  "modified": "2023-11-08T04:10:18.331336Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

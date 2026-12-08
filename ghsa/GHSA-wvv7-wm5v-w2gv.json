@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-51735",
+    "GO-2024-3254"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-wvv7-wm5v-w2gv",
+  "modified": "2024-11-06T19:55:13Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

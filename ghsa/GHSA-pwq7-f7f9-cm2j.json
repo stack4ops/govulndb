@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-40931"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pwq7-f7f9-cm2j",
+  "modified": "2023-11-08T04:10:26.539092Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

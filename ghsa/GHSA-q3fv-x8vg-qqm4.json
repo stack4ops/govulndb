@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54448",
+    "GO-2026-5983"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q3fv-x8vg-qqm4",
+  "modified": "2026-09-10T03:50:52.806890655Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2022-23542",
+    "GO-2022-1179"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m3q4-7qmj-657m",
+  "modified": "2024-08-21T16:28:31.301605Z",
+  "severity": []
+}

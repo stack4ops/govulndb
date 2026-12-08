@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-32445",
+    "GO-2025-3608"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-hmp7-x699-cvhq",
+  "modified": "2026-09-10T03:50:57.184447974Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

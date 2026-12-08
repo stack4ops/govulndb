@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-51667",
+    "GO-2025-3916"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f2m2-4q6r-cwc4",
+  "modified": "2025-09-08T14:59:16.093786Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

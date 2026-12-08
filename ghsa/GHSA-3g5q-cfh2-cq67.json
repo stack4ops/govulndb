@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-nats-2026-58250",
+    "CVE-2026-58250"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3g5q-cfh2-cq67",
+  "modified": "2026-12-01T21:30:04.219224455Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

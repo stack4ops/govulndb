@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-31080",
+    "GO-2022-0512"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6wvc-6pww-qr4r",
+  "modified": "2024-08-21T15:41:42.873574Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

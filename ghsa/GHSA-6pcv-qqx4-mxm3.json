@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-1002103",
+    "GO-2023-1961"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6pcv-qqx4-mxm3",
+  "modified": "2024-08-20T20:58:33.372871Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-102748"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-qj98-gp63-54xj",
+  "modified": "2026-10-15T20:30:07.056401611Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

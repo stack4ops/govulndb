@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-77410",
+    "GO-2026-6500"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-r9c8-gcjp-xfwh",
+  "modified": "2026-10-01T20:56:22.805183146Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

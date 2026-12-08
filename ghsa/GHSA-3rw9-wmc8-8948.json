@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-71435",
+    "GO-2025-3921"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-3rw9-wmc8-8948",
+  "modified": "2026-10-18T10:55:50.653723823Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

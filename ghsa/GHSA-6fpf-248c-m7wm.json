@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34227",
+    "GO-2026-5175"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6fpf-248c-m7wm",
+  "modified": "2026-06-25T18:56:05.877151569Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:A/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

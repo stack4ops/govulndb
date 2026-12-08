@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-grafana-2024-1442",
+    "CVE-2024-1442",
+    "GO-2024-2629"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5mxf-42f5-j782",
+  "modified": "2026-09-10T03:50:10.088257420Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

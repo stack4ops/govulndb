@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-77405",
+    "GO-2026-6492"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-33mj-cw25-m34h",
+  "modified": "2026-10-01T20:56:07.689506743Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:H/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

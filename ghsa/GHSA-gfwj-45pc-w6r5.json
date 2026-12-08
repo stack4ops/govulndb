@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-103033",
+    "GO-2026-7011"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gfwj-45pc-w6r5",
+  "modified": "2026-11-23T20:41:27.322890006Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

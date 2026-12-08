@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-62820",
+    "GO-2025-4068"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-x6fh-7qmf-69xh",
+  "modified": "2026-09-10T03:50:30.406059388Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

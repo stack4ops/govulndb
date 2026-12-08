@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-58424",
+    "GO-2026-6044"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-777r-4v59-6486",
+  "modified": "2026-07-22T21:11:22.492355870Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

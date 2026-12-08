@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-40025",
+    "GO-2023-2018"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c8xw-vjgf-94hr",
+  "modified": "2025-06-24T17:14:53Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

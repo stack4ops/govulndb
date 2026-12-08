@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-grafana-pyroscope-2025-41118",
+    "CVE-2025-41118",
+    "GO-2026-5501"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-m9hq-h476-h2g8",
+  "modified": "2026-09-10T03:51:02.299522883Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

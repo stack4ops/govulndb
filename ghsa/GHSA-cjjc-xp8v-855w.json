@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-golang-2020-7919",
+    "CVE-2020-7919",
+    "GO-2022-0229"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cjjc-xp8v-855w",
+  "modified": "2026-09-10T03:49:05.755494596Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

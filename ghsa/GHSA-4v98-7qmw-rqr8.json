@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-23652",
+    "GO-2024-2494"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-4v98-7qmw-rqr8",
+  "modified": "2026-09-10T03:50:04.779734057Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

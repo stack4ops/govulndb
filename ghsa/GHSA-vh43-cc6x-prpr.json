@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4848",
+    "GO-2022-1266"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vh43-cc6x-prpr",
+  "modified": "2024-08-21T16:28:47.764539Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

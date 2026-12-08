@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-4272"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gw62-c7w4-x449",
+  "modified": "2023-11-08T04:07:07.501539Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

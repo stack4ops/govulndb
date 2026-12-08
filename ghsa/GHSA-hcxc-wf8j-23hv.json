@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55689",
+    "GO-2026-5423"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hcxc-wf8j-23hv",
+  "modified": "2026-09-10T03:50:49.785960404Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

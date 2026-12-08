@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-11881",
+    "GO-2024-2761"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2p4g-jrmx-r34m",
+  "modified": "2024-12-04T16:23:15Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

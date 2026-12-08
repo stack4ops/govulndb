@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55588",
+    "GO-2026-6317"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-298f-872v-2rcx",
+  "modified": "2026-09-02T19:41:41.252454697Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

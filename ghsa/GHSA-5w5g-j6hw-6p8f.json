@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-62284",
+    "GO-2026-6928"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5w5g-j6hw-6p8f",
+  "modified": "2026-11-23T20:41:32.134087240Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

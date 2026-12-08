@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33281",
+    "GO-2026-4783"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q669-4gmv-g8mf",
+  "modified": "2026-03-25T21:05:00.496216Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

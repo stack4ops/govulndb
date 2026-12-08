@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-35930",
+    "GO-2023-1871"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-m54h-5x5f-5m6r",
+  "modified": "2026-09-10T03:50:08.372207792Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

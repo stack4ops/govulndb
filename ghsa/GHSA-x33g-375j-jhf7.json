@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-18916",
+    "GO-2026-4467"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-x33g-375j-jhf7",
+  "modified": "2026-02-22T23:06:34.988796Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

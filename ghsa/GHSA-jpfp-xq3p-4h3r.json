@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-15036",
+    "GO-2023-2422"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jpfp-xq3p-4h3r",
+  "modified": "2024-08-21T14:56:51.699586Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

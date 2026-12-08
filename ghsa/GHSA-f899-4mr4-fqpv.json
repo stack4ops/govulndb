@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-49619",
+    "GO-2024-2457"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-f899-4mr4-fqpv",
+  "modified": "2024-06-28T15:58:25.117028Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

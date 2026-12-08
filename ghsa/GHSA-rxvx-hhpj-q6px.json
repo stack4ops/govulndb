@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44671",
+    "GO-2026-5648"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rxvx-hhpj-q6px",
+  "modified": "2026-06-25T23:11:09.181966797Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

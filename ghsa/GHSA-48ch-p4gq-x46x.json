@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-35598",
+    "GO-2026-5114"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-48ch-p4gq-x46x",
+  "modified": "2026-06-25T18:56:16.068797331Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

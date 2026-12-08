@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-grafana-2025-3415",
+    "CVE-2025-3415",
+    "GO-2025-3814"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-46m5-8hpj-p5p5",
+  "modified": "2026-09-10T03:50:25.691669761Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

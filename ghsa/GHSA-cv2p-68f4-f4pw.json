@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-36045",
+    "GO-2026-5867"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cv2p-68f4-f4pw",
+  "modified": "2026-07-07T16:11:09.761145824Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

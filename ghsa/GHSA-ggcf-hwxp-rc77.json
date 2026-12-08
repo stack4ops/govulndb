@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-4126",
+    "GO-2023-1996"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-ggcf-hwxp-rc77",
+  "modified": "2024-08-20T20:58:31.685707Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:H/PR:H/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

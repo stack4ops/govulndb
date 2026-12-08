@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55075",
+    "GO-2026-5908"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9r87-mvcw-x35f",
+  "modified": "2026-07-07T16:11:23.526009918Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

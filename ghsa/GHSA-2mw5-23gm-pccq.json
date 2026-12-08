@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-73667",
+    "GO-2026-6357"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2mw5-23gm-pccq",
+  "modified": "2026-09-10T15:25:37.394035Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-27589",
+    "GO-2026-4537"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-879p-475x-rqh2",
+  "modified": "2026-02-27T19:54:36Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

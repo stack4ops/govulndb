@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-56138",
+    "GO-2025-3381"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-45v3-38pc-874v",
+  "modified": "2026-09-10T03:50:21.902976341Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

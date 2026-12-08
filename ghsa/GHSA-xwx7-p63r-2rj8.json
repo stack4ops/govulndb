@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-56362",
+    "GO-2024-3357"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xwx7-p63r-2rj8",
+  "modified": "2025-01-15T20:47:44Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

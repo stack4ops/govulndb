@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-52881",
+    "GO-2025-4098"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cgrx-mc8f-2prm",
+  "modified": "2026-09-10T03:50:30.902557357Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:A/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

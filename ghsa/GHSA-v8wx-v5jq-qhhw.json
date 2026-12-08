@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2024-41666",
+    "CVE-2024-41666",
+    "GO-2024-3006"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v8wx-v5jq-qhhw",
+  "modified": "2026-08-07T08:12:11.755591306Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

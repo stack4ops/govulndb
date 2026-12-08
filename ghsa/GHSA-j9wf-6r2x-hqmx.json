@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2026-4528"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j9wf-6r2x-hqmx",
+  "modified": "2026-02-23T19:41:19.423703Z",
+  "severity": []
+}

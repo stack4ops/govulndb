@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-helm-2020-11013",
+    "CVE-2020-11013"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q8q8-93cv-v6h8",
+  "modified": "2026-09-10T03:49:14.778452536Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

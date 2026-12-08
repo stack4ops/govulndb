@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-8561"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-74j8-88mm-7496",
+  "modified": "2026-09-10T03:49:08.708639983Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

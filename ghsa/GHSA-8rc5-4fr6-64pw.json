@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-63328",
+    "GO-2026-6250"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8rc5-4fr6-64pw",
+  "modified": "2026-09-10T03:51:13.512779826Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

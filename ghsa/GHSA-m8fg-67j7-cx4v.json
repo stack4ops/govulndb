@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44885",
+    "GO-2026-5498"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m8fg-67j7-cx4v",
+  "modified": "2026-07-07T20:41:18.673043752Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

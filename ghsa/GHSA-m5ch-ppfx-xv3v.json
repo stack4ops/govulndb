@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26247",
+    "GO-2026-6342"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-m5ch-ppfx-xv3v",
+  "modified": "2026-09-02T19:41:26.264195457Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

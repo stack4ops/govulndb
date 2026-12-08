@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-41135"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2p6r-37p9-89p2",
+  "modified": "2026-07-08T06:28:41.904459282Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

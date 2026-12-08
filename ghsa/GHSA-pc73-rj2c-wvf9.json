@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2025-69413",
+    "CVE-2025-69413",
+    "GO-2026-4274"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pc73-rj2c-wvf9",
+  "modified": "2026-02-03T03:14:32.347471Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

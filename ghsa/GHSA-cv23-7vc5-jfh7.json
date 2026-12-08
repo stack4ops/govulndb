@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-102941"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-cv23-7vc5-jfh7",
+  "modified": "2026-10-16T16:00:45.389675499Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

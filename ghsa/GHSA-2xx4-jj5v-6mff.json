@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-37896",
+    "GO-2023-1998"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2xx4-jj5v-6mff",
+  "modified": "2026-09-10T03:50:08.588771152Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

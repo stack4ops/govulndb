@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2021-20206",
+    "GO-2022-0230",
+    "SNYK-GOLANG-GITHUBCOMCONTAINERNETWORKINGCNIPKGINVOKE-1070549"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xjqr-g762-pxwp",
+  "modified": "2026-09-10T03:49:01.035847321Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

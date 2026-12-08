@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-28268",
+    "GO-2026-4575"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-rfjg-6m84-crj2",
+  "modified": "2026-03-23T04:56:16.699144280Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

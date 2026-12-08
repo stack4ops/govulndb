@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-openbao-2026-71543",
+    "CVE-2026-71543",
+    "GO-2026-6556"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-59w7-v8rr-pr4p",
+  "modified": "2026-10-01T20:55:48.582867357Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

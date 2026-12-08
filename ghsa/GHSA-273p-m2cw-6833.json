@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-23831",
+    "GO-2026-4354"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-273p-m2cw-6833",
+  "modified": "2026-09-10T03:50:32.343012154Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

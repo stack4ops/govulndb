@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-54478",
+    "GO-2025-3875"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qpjq-c5hr-7925",
+  "modified": "2025-09-24T18:03:40Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

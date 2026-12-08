@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-25039"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w6v2-qchm-grj7",
+  "modified": "2026-09-10T03:49:10.540856552Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-58208",
+    "GO-2026-7013"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-p957-7v2w-g93g",
+  "modified": "2026-11-23T20:41:34.911822398Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

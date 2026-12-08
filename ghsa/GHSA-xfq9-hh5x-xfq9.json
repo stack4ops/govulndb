@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-24866",
+    "GO-2025-3604"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-xfq9-hh5x-xfq9",
+  "modified": "2026-09-10T03:49:36.480379367Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-43620",
+    "GO-2023-2068"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-364c-vvqx-446c",
+  "modified": "2026-09-10T03:50:03.177529293Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

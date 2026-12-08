@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2022-31053",
+    "GO-2022-0564",
+    "HSEC-2023-0002"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-75rw-34q6-72cr",
+  "modified": "2026-02-04T04:12:23.445350Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

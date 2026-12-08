@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33623",
+    "GO-2026-4823"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-p8mm-644p-phmh",
+  "modified": "2026-03-27T21:32:48.288546Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

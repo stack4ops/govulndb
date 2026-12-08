@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-40242",
+    "GO-2026-5356"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-ff24-4prj-gpmj",
+  "modified": "2026-07-21T14:02:57Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

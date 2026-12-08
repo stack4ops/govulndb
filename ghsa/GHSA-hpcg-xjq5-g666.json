@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-37904",
+    "GO-2024-2934"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hpcg-xjq5-g666",
+  "modified": "2026-09-10T03:50:15.435942185Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

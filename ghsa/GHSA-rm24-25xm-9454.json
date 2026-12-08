@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-11083",
+    "GO-2025-4065"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rm24-25xm-9454",
+  "modified": "2025-11-05T19:57:13.832578Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

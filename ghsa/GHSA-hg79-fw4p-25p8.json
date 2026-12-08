@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-32777",
+    "GO-2025-3656"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hg79-fw4p-25p8",
+  "modified": "2025-05-06T19:12:07Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

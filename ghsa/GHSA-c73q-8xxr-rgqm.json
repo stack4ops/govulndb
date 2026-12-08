@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55884",
+    "GO-2026-5317"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-c73q-8xxr-rgqm",
+  "modified": "2026-06-25T19:56:17.448713522Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

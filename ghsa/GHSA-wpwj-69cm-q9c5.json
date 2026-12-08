@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-59937",
+    "GO-2025-3988"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wpwj-69cm-q9c5",
+  "modified": "2026-09-10T03:50:28.963332533Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

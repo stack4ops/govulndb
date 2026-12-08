@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-62160",
+    "GO-2026-6890"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rhj7-vh3v-mcq6",
+  "modified": "2026-11-05T23:25:57.488731079Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

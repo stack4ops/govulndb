@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44317",
+    "GO-2026-5731"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wwqh-7jm5-gj7w",
+  "modified": "2026-06-25T23:11:40.739799420Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

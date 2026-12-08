@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-1975",
+    "GO-2023-1716"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-65v8-6pvw-jwvq",
+  "modified": "2024-08-20T20:58:31.528255Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

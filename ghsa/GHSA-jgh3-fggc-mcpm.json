@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-101064",
+    "GO-2026-6522"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jgh3-fggc-mcpm",
+  "modified": "2026-09-28T17:10:39.543870163Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

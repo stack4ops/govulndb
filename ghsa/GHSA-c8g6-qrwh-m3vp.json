@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-54469",
+    "GO-2025-4042"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-c8g6-qrwh-m3vp",
+  "modified": "2026-09-10T03:50:29.673458765Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

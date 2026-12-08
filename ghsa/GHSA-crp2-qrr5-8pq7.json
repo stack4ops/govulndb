@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-23648",
+    "GO-2022-0344"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-crp2-qrr5-8pq7",
+  "modified": "2026-09-10T03:49:17.357851100Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

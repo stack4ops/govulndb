@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-23390",
+    "GO-2025-3649"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xgpc-q899-67p8",
+  "modified": "2025-05-05T22:00:39Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

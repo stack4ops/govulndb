@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-39220",
+    "GO-2022-1015"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cf7g-cm7q-rq7f",
+  "modified": "2024-08-21T16:28:58.169040Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

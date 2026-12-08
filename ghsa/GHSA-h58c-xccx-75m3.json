@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-111932",
+    "GO-2026-6267"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-h58c-xccx-75m3",
+  "modified": "2026-10-18T10:55:43.815551258Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

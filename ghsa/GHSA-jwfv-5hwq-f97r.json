@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-18902",
+    "GO-2025-4185"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jwfv-5hwq-f97r",
+  "modified": "2025-12-09T17:42:26.234451Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

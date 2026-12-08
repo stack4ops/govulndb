@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-harbor-2020-13794",
+    "CVE-2020-13794",
+    "GO-2022-0865"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q9p8-33wc-h432",
+  "modified": "2026-07-08T06:00:50.292793154Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

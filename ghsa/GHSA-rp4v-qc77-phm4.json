@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-3433",
+    "GO-2026-6286"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rp4v-qc77-phm4",
+  "modified": "2026-09-10T03:50:50.492429298Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

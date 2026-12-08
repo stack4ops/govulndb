@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55671",
+    "GO-2026-5059"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-29jh-8cfq-rr8x",
+  "modified": "2026-06-25T18:56:22.822009604Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

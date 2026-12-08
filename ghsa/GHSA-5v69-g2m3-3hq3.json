@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26232",
+    "GO-2026-6336"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-5v69-g2m3-3hq3",
+  "modified": "2026-09-02T19:55:39.641435457Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

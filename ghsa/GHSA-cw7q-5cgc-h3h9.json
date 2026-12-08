@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-mattermost-2025-27715",
+    "CVE-2025-27715",
+    "GO-2025-3555"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-cw7q-5cgc-h3h9",
+  "modified": "2025-03-28T08:46:15.998314Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

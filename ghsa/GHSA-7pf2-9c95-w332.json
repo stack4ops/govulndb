@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-3473",
+    "GO-2026-5817"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7pf2-9c95-w332",
+  "modified": "2026-07-07T16:11:24.216662055Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

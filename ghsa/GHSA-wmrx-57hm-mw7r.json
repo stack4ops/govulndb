@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-24683",
+    "GO-2022-0584"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wmrx-57hm-mw7r",
+  "modified": "2024-08-21T15:26:38.658288Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

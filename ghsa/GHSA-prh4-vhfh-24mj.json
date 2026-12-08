@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-4876"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-prh4-vhfh-24mj",
+  "modified": "2026-04-08T05:18:55.793745Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

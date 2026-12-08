@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-0092"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-x5rv-w9pm-8qp8",
+  "modified": "2025-02-07T20:45:09Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

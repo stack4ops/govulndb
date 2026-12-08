@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-41492",
+    "GO-2026-5675"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vvf7-6rmr-m29q",
+  "modified": "2026-09-10T03:51:03.463520689Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

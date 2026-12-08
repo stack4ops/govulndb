@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-118653",
+    "GO-2026-6872"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-246p-cpwv-v3jq",
+  "modified": "2026-12-01T14:45:06.053254121Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

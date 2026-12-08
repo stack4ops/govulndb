@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-57894",
+    "GO-2026-6027"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-82f7-87hm-852x",
+  "modified": "2026-07-22T21:11:24.339087133Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

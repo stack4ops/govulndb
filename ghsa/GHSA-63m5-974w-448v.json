@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-23518",
+    "GO-2026-4335"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-63m5-974w-448v",
+  "modified": "2026-02-28T06:27:31.335156Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

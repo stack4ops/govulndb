@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-19921",
+    "GO-2021-0087"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fh74-hm69-rqjw",
+  "modified": "2026-09-10T03:49:14.632691018Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:U/RC:U",
+      "type": "CVSS_V3"
+    }
+  ]
+}

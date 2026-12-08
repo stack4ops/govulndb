@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26062",
+    "GO-2026-5744"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x67p-9m2r-fxqv",
+  "modified": "2026-06-25T23:11:19.135810263Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

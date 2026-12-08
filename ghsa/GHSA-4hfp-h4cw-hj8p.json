@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-helm-2025-32386",
+    "CVE-2025-32386",
+    "GO-2025-3601"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4hfp-h4cw-hj8p",
+  "modified": "2026-09-10T03:50:23.422045323Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

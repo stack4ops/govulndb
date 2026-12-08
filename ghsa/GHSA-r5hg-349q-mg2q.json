@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-43741",
+    "GO-2024-2440"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-r5hg-349q-mg2q",
+  "modified": "2024-06-28T15:58:43.087726Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

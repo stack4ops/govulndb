@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-67601",
+    "GO-2026-4393"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mc24-7m59-4q5p",
+  "modified": "2026-02-28T06:26:29.766415Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

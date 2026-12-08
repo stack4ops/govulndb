@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-39267",
+    "GO-2022-1067"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mxrx-fg8p-5p5j",
+  "modified": "2024-08-21T16:28:39.534489Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

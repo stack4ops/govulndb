@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-107386",
+    "GO-2026-6700"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w6r9-248c-frg8",
+  "modified": "2026-10-19T21:41:15.822630367Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-36530",
+    "GO-2025-3901"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gq3r-5833-5532",
+  "modified": "2025-08-29T20:47:38Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

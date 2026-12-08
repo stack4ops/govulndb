@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-63198",
+    "GO-2026-6943"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8cfq-jgf7-8m27",
+  "modified": "2026-11-23T20:41:33.335904250Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

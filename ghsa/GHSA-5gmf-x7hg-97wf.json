@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-4915",
+    "GO-2026-5845"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5gmf-x7hg-97wf",
+  "modified": "2026-07-07T16:11:26.107537868Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

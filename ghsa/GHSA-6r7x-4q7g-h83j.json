@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-6287",
+    "GO-2024-2764"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6r7x-4q7g-h83j",
+  "modified": "2024-06-05T16:43:09.131096Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

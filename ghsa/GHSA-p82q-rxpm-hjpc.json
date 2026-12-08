@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-23551",
+    "GO-2022-1181"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-p82q-rxpm-hjpc",
+  "modified": "2024-08-21T16:28:54.895206Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:H/UI:R/S:U/C:L/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

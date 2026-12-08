@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-30852",
+    "GO-2026-4644"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m2w3-8f23-hxxf",
+  "modified": "2026-03-23T04:56:01.871783897Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

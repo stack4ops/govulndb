@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-121717",
+    "GO-2026-7004"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7rj6-7pqx-v7rm",
+  "modified": "2026-11-23T20:41:18.123561034Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:L/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

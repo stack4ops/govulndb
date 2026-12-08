@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-111933",
+    "GO-2026-6265"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-8fxq-53rx-ph5f",
+  "modified": "2026-10-18T10:55:40.994398805Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

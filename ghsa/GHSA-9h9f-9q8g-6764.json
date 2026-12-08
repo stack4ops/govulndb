@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-16146",
+    "GO-2023-1936"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9h9f-9q8g-6764",
+  "modified": "2024-08-20T20:58:44.069221Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

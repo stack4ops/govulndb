@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-9900",
+    "GO-2025-3542"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w6hh-w36c-vxmw",
+  "modified": "2025-03-25T20:22:02.028631Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-2727",
+    "GO-2023-1891"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qc2g-gmh6-95p4",
+  "modified": "2026-09-10T03:50:02.663366084Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

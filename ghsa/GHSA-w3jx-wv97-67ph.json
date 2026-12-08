@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-33496",
+    "GO-2022-0924"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w3jx-wv97-67ph",
+  "modified": "2024-08-21T16:28:41.891080Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

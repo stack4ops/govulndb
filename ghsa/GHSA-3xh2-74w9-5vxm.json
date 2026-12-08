@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2020-27813",
+    "GHSA-jf24-p9p9-4rjh",
+    "GO-2020-0019"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-3xh2-74w9-5vxm",
+  "modified": "2023-11-08T04:03:22.368470Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

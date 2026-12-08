@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-22199",
+    "GO-2024-2461"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-4mq2-gc4j-cmw6",
+  "modified": "2026-09-10T03:50:04.688331525Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

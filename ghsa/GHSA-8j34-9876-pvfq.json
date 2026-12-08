@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-26284"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8j34-9876-pvfq",
+  "modified": "2026-09-10T03:49:05.702625854Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

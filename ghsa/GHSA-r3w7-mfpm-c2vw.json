@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2024-2048",
+    "CVE-2024-2048",
+    "GO-2024-2617"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-r3w7-mfpm-c2vw",
+  "modified": "2026-09-10T03:50:10.690942024Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

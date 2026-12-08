@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2021-38554",
+    "CVE-2021-38554",
+    "GO-2022-0632"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6239-28c2-9mrm",
+  "modified": "2026-09-10T03:49:07.198390500Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

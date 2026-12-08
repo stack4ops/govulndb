@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2019-11244"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2575-pghm-6qqx",
+  "modified": "2023-11-08T04:01:00.110313Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

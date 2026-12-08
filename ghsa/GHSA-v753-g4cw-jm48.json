@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-118656",
+    "GO-2026-6883"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v753-g4cw-jm48",
+  "modified": "2026-11-05T23:25:44.240402705Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

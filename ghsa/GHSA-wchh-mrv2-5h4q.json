@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-86041",
+    "GO-2026-6949"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wchh-mrv2-5h4q",
+  "modified": "2026-11-23T20:41:08.220900431Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

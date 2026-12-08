@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-5615"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rf84-wr5g-m3rp",
+  "modified": "2026-06-25T23:11:48.669439088Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2024-2648"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-69p4-j5v5-x234",
+  "modified": "2024-06-04T16:56:54.257346Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

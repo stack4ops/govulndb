@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-11289",
+    "GO-2021-0102"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5796-p3m6-9qj4",
+  "modified": "2024-05-20T19:56:16Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

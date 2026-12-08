@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-kyverno-2026-23881",
+    "CVE-2026-23881",
+    "GO-2026-4382"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-r2rj-wwm5-x6mq",
+  "modified": "2026-09-10T03:50:59.084825635Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

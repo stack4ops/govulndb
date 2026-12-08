@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4803",
+    "GO-2023-1291"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mfmp-8mqg-q4wm",
+  "modified": "2024-08-20T20:58:47.436988Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

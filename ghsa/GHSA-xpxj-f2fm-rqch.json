@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-67437",
+    "GO-2026-6146"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xpxj-f2fm-rqch",
+  "modified": "2026-08-18T15:10:49.196535961Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

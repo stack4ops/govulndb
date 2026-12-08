@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-24058",
+    "GO-2026-4353"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pchf-49fh-w34r",
+  "modified": "2026-02-03T03:08:53.029033Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

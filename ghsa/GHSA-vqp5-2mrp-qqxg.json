@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-6333",
+    "GO-2026-5671"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-vqp5-2mrp-qqxg",
+  "modified": "2026-06-25T23:11:07.798838866Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

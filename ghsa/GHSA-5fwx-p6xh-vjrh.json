@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-25279",
+    "GO-2025-3480"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-5fwx-p6xh-vjrh",
+  "modified": "2026-09-10T03:50:22.367474853Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

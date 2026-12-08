@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-13821",
+    "GO-2026-4524"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pp9j-pf5c-659x",
+  "modified": "2026-04-01T17:35:09.396122Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

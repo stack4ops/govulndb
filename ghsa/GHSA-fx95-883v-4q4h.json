@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2022-21221",
+    "GO-2022-0355",
+    "SNYK-GOLANG-GITHUBCOMVALYALAFASTHTTP-2407866"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fx95-883v-4q4h",
+  "modified": "2026-07-08T06:49:38.033511120Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-git-lfs-2024-53263",
+    "CVE-2024-53263",
+    "GO-2025-3390"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-q6r2-x2cc-vrp7",
+  "modified": "2025-01-23T18:31:17Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

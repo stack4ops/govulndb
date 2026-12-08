@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-12401",
+    "GO-2024-3282"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-r4pg-vg54-wxx4",
+  "modified": "2026-09-10T03:50:20.950564072Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

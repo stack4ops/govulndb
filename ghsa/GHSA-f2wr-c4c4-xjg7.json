@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2017-7670"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f2wr-c4c4-xjg7",
+  "modified": "2025-07-09T15:40:27Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

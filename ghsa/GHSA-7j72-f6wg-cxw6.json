@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-68584",
+    "GO-2026-6382"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7j72-f6wg-cxw6",
+  "modified": "2026-09-10T15:25:31.479267678Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

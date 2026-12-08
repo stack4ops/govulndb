@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-24839",
+    "GO-2025-3621"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-j639-m367-75cf",
+  "modified": "2026-09-10T03:50:57.239682651Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2024-2638"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-95rx-m9m5-m94v",
+  "modified": "2024-05-10T22:11:45.698698Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

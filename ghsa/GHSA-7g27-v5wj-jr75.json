@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33064",
+    "GO-2026-4757"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7g27-v5wj-jr75",
+  "modified": "2026-03-23T18:55:59.268001Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

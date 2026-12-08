@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33066",
+    "GO-2026-4743"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4663-4mpg-879v",
+  "modified": "2026-07-08T07:14:01.052557197Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

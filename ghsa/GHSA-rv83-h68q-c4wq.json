@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-55196",
+    "GO-2025-3361"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rv83-h68q-c4wq",
+  "modified": "2025-01-07T16:27:05.611752Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

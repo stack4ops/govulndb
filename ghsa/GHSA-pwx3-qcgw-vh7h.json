@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-52800",
+    "GO-2026-5556"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pwx3-qcgw-vh7h",
+  "modified": "2026-07-21T13:45:25.132874501Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

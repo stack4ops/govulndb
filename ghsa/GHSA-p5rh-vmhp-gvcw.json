@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-34976",
+    "GO-2026-5529"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-p5rh-vmhp-gvcw",
+  "modified": "2026-09-10T03:50:44.814136892Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

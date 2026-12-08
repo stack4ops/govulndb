@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-111922",
+    "GO-2026-6739"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m687-p538-r5hp",
+  "modified": "2026-10-19T21:40:54.835844206Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

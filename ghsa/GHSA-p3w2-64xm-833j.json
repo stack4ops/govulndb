@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42285",
+    "GO-2026-5525"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p3w2-64xm-833j",
+  "modified": "2026-07-24T19:11:31.705203597Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

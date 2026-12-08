@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-46173",
+    "GO-2022-1200"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p228-4mrh-ww7r",
+  "modified": "2024-08-21T16:28:47.143282Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

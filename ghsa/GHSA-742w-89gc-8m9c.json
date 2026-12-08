@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-15157",
+    "GO-2022-0803"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-742w-89gc-8m9c",
+  "modified": "2026-09-10T03:49:11.641147538Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

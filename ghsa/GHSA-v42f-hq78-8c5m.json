@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-4045"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v42f-hq78-8c5m",
+  "modified": "2026-09-10T03:50:07.723536836Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

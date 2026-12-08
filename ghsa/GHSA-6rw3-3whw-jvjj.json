@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-git-lfs-2022-24826",
+    "CVE-2022-24826"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-6rw3-3whw-jvjj",
+  "modified": "2023-12-06T01:02:05.606691Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

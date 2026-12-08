@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-cosign-2022-35929",
+    "CVE-2022-35929",
+    "GO-2022-0758"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vjxv-45g9-9296",
+  "modified": "2023-12-06T01:02:25.319480Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

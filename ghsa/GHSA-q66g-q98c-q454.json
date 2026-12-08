@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-62690",
+    "GO-2025-4248"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-q66g-q98c-q454",
+  "modified": "2026-01-14T20:26:48.145018Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

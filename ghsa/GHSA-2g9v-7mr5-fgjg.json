@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42300",
+    "GO-2026-4988"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-2g9v-7mr5-fgjg",
+  "modified": "2026-05-20T19:41:10.906775451Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

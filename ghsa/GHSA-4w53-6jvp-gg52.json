@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-35175",
+    "GO-2024-2853"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4w53-6jvp-gg52",
+  "modified": "2026-09-10T03:50:13.239534206Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

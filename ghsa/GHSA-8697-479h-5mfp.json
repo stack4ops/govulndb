@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-38976",
+    "GO-2023-2017"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8697-479h-5mfp",
+  "modified": "2026-09-10T03:49:57.547456309Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

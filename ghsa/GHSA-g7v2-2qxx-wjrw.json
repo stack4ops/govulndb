@@ -1,0 +1,12 @@
+{
+  "aliases": [
+    "CVE-2015-3627",
+    "GO-2022-0649"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g7v2-2qxx-wjrw",
+  "modified": "2026-09-10T03:49:12.179435015Z",
+  "severity": []
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-52309",
+    "GO-2024-3283"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-49cc-xrjf-9qf7",
+  "modified": "2024-12-02T18:04:00Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-11718",
+    "GO-2026-5706"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-wcpr-6g7x-p44r",
+  "modified": "2026-06-25T23:11:04.641371574Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

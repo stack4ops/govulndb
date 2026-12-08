@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-43970",
+    "GO-2025-3630"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hqhq-hp5x-xp3w",
+  "modified": "2026-09-10T03:50:57.242750097Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

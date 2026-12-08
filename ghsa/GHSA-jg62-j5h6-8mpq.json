@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-53522",
+    "GO-2026-5831"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jg62-j5h6-8mpq",
+  "modified": "2026-07-07T16:11:11.689384026Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

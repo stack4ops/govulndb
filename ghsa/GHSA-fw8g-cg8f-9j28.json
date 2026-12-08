@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-prometheus-2026-44903",
+    "CVE-2026-44903",
+    "GO-2026-5381"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fw8g-cg8f-9j28",
+  "modified": "2026-09-10T03:51:05.550181165Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

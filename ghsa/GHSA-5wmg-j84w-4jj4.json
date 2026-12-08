@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2018-1002207",
+    "GO-2022-0799",
+    "SNYK-GOLANG-GITHUBCOMMHOLTARCHIVERCMDARCHIVER-50071"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5wmg-j84w-4jj4",
+  "modified": "2026-09-10T03:49:11.584918163Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

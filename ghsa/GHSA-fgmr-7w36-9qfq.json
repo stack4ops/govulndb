@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-72796",
+    "GO-2026-6423"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fgmr-7w36-9qfq",
+  "modified": "2026-09-10T15:25:50.670146080Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

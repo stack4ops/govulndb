@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-29051",
+    "GO-2026-5562"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-q2pw-xx38-p64j",
+  "modified": "2026-06-25T23:11:46.710610858Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

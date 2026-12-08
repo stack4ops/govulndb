@@ -1,0 +1,13 @@
+{
+  "aliases": [
+    "CVE-2021-4238",
+    "GHSA-3839-6r69-m497",
+    "GO-2022-0411"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-xg2h-wx96-xgxr",
+  "modified": "2026-09-10T03:49:15.001142254Z",
+  "severity": []
+}

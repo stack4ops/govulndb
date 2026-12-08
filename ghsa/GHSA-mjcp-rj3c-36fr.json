@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-54468",
+    "GO-2025-3982"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mjcp-rj3c-36fr",
+  "modified": "2026-09-10T03:50:28.463302603Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

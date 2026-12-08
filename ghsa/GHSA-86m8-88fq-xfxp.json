@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-45741",
+    "GO-2026-5244"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-86m8-88fq-xfxp",
+  "modified": "2026-09-10T03:51:04.962912740Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

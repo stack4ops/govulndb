@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-57209",
+    "GO-2026-5125"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4jgr-pg2m-m988",
+  "modified": "2026-07-20T21:56:16.566999339Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

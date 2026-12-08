@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-mattermost-2024-40884",
+    "CVE-2024-40884",
+    "GO-2024-3090"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3j95-8g47-fpwh",
+  "modified": "2024-11-18T16:27:06Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

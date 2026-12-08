@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-49397",
+    "GO-2026-5672"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-vrmh-5mmx-hjwx",
+  "modified": "2026-06-26T21:45:24.390741111Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

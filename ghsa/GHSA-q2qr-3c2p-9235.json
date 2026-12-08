@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-consul-2020-12758",
+    "CVE-2020-12758",
+    "GO-2022-0861"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q2qr-3c2p-9235",
+  "modified": "2024-08-21T15:58:57.876325Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

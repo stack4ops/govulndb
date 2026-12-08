@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-43784",
+    "GO-2022-0274"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v95c-p5hm-xq8f",
+  "modified": "2026-09-10T03:49:10.478071172Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

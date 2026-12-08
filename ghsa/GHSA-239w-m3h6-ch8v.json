@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54094",
+    "GO-2026-5055"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-239w-m3h6-ch8v",
+  "modified": "2026-06-17T00:26:18.224686553Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

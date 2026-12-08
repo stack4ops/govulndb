@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-33955"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jv3f-7m33-qp65",
+  "modified": "2023-11-08T04:12:42.710587Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

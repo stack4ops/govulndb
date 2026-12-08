@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33668",
+    "GO-2026-4849"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-94xm-jj8x-3cr4",
+  "modified": "2026-03-26T21:11:25.953771Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

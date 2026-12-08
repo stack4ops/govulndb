@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-35166",
+    "GO-2026-5504"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mcv8-8m8x-48pg",
+  "modified": "2026-07-07T20:41:32.389108085Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

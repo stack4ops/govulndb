@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-milvus-2026-10814",
+    "CVE-2026-10814",
+    "GO-2026-5999"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-jh6h-v6mp-h22v",
+  "modified": "2026-07-21T19:19:03.619716107Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:L/AC:H/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

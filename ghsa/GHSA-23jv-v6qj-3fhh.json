@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-consul-2020-7219",
+    "CVE-2020-7219",
+    "GO-2022-0776"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-23jv-v6qj-3fhh",
+  "modified": "2026-09-10T03:49:26.885066499Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

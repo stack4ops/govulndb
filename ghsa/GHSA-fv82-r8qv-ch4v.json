@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-29652",
+    "GO-2022-0827"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fv82-r8qv-ch4v",
+  "modified": "2026-07-08T06:29:31.612331456Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

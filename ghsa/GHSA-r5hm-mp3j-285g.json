@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-43644",
+    "GO-2023-2077"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-r5hm-mp3j-285g",
+  "modified": "2026-09-10T03:50:03.205884551Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

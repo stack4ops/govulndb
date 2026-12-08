@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2017-14992",
+    "GO-2025-3640"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hqwh-8xv9-42hw",
+  "modified": "2025-04-24T18:42:05.997690Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "aliases": [
+    "BIT-kyverno-2023-54356",
+    "CVE-2023-54356",
+    "GO-2023-1804"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hgv6-w7r3-w4qw",
+  "modified": "2026-10-14T11:10:48.978536185Z",
+  "severity": []
+}

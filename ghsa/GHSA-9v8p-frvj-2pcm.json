@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-86064",
+    "GO-2026-6583"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9v8p-frvj-2pcm",
+  "modified": "2026-10-01T20:56:03.184933718Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

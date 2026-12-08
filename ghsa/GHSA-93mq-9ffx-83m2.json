@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-29786",
+    "GO-2025-3525"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-93mq-9ffx-83m2",
+  "modified": "2026-09-10T03:50:22.968289424Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

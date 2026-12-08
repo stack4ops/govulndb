@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26017",
+    "GO-2026-4630"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-c9v3-4pv7-87pr",
+  "modified": "2026-09-10T03:50:38.750024857Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

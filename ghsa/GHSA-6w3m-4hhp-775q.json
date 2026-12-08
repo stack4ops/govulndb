@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-53572",
+    "GO-2026-5940"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6w3m-4hhp-775q",
+  "modified": "2026-09-10T03:50:51.454382163Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

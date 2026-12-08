@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-53858",
+    "GO-2024-3296"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jwcm-9g39-pmcw",
+  "modified": "2026-09-10T03:50:20.798741003Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

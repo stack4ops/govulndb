@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-55213",
+    "GO-2025-3894"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mgh9-4mwp-fg55",
+  "modified": "2025-08-29T20:35:56Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

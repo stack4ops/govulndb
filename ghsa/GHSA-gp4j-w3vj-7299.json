@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-9962",
+    "GO-2022-0835"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gp4j-w3vj-7299",
+  "modified": "2026-09-10T03:49:10.210723729Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

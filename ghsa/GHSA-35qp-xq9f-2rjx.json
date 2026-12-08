@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-3283",
+    "GO-2022-0622"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-35qp-xq9f-2rjx",
+  "modified": "2024-08-21T15:26:48.688291Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

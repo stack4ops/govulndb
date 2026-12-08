@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25804",
+    "GO-2026-4461"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-86x4-wp9f-wrr9",
+  "modified": "2026-02-19T20:41:02.251456Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

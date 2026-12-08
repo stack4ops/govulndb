@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-48753",
+    "GO-2026-5802"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-ccjc-4qc3-jxqc",
+  "modified": "2026-07-07T20:41:16.704887185Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

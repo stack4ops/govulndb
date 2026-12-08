@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-73843",
+    "GO-2026-6362"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-qh9r-j7rp-4x2m",
+  "modified": "2026-09-10T15:25:56.771191095Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

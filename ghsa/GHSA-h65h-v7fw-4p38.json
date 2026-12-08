@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-12291",
+    "GO-2023-1852"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-h65h-v7fw-4p38",
+  "modified": "2024-08-20T20:58:45.320689Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

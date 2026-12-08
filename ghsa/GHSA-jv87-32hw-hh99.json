@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33419",
+    "GO-2026-4803"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-jv87-32hw-hh99",
+  "modified": "2026-10-08T08:11:01.412153268Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

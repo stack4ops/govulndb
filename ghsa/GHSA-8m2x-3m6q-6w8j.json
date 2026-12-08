@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-nats-2026-33249",
+    "CVE-2026-33249",
+    "GO-2026-4826"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-8m2x-3m6q-6w8j",
+  "modified": "2026-09-10T03:50:38.243601860Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

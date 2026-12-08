@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-36782"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-g7j7-h4q8-8w2f",
+  "modified": "2026-07-08T06:29:34.251457538Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

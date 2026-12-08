@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-100347",
+    "GO-2026-6783"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fh4f-47mf-f2gj",
+  "modified": "2026-11-05T23:25:50.432368011Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-100836",
+    "GO-2026-5864"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3ccm-4qq2-5wrp",
+  "modified": "2026-09-27T11:56:00.527174184Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

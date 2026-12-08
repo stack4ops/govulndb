@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "CVE-2021-42576",
+    "GO-2022-0588",
+    "PYSEC-2021-849"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x95h-979x-cf3j",
+  "modified": "2024-10-21T20:24:06.367686Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-13281",
+    "GO-2025-4240"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-r6j8-c6r2-37rr",
+  "modified": "2026-09-10T03:50:58.823452441Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

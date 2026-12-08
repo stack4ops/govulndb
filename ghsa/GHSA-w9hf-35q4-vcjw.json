@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-46721",
+    "GO-2025-3683"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w9hf-35q4-vcjw",
+  "modified": "2026-02-04T03:18:59.066980Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

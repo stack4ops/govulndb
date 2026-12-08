@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "CVE-2020-8567",
+    "GO-2024-2750"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-2v35-wj4r-rcmv",
+  "modified": "2026-09-10T03:49:37.173343782Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:L/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

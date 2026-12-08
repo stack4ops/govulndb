@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-36103",
+    "GO-2022-0995"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7hgc-php5-77qq",
+  "modified": "2024-08-21T16:28:35.278112Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

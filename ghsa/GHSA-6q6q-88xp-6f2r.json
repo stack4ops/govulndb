@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-3064",
+    "GO-2022-0956"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6q6q-88xp-6f2r",
+  "modified": "2026-09-10T03:49:47.242968658Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

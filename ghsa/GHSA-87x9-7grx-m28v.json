@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-25656",
+    "GO-2023-1589"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-87x9-7grx-m28v",
+  "modified": "2026-09-10T03:49:51.900719541Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

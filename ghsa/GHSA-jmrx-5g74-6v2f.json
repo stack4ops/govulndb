@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-11250",
+    "GO-2021-0065"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jmrx-5g74-6v2f",
+  "modified": "2026-09-10T03:49:34.248390120Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

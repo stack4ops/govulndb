@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-24747",
+    "GO-2024-2499"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-xx8w-mq23-29g4",
+  "modified": "2026-10-08T08:11:01.109901140Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

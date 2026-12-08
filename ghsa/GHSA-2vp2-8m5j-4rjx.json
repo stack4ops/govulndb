@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-15119",
+    "GO-2025-3625"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2vp2-8m5j-4rjx",
+  "modified": "2025-04-22T18:57:04.164507Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-67494",
+    "GO-2025-4210"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-7wfc-4796-gmg5",
+  "modified": "2025-12-15T20:25:57.450163Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2021-23347",
+    "CVE-2021-23347",
+    "GO-2022-0869",
+    "SNYK-GOLANG-GITHUBCOMARGOPROJARGOCDCMD-1078291"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qq5v-f4c3-395c",
+  "modified": "2026-07-08T06:49:37.661885616Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

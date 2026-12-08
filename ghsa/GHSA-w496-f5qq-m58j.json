@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-5969"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w496-f5qq-m58j",
+  "modified": "2023-11-23T01:40:53Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

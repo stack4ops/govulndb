@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "CVE-2024-27304",
+    "GHSA-mrww-27vc-gghv",
+    "GO-2024-2606"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7jwh-3vrq-q3m8",
+  "modified": "2026-09-10T03:50:00.236184063Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

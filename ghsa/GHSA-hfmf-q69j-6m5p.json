@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2021-45331",
+    "CVE-2021-45331",
+    "GO-2022-0315"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-hfmf-q69j-6m5p",
+  "modified": "2024-08-21T14:56:46.711542Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

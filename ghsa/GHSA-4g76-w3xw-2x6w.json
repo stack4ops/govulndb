@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-27582",
+    "GO-2023-1630"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-4g76-w3xw-2x6w",
+  "modified": "2026-09-10T03:49:52.395242124Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

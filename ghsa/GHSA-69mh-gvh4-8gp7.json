@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-68587",
+    "GO-2026-6381"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-69mh-gvh4-8gp7",
+  "modified": "2026-09-10T15:26:00.079898016Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

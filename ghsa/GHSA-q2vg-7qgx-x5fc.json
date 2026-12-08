@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-72811",
+    "GO-2026-6402"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-q2vg-7qgx-x5fc",
+  "modified": "2026-09-10T15:25:26.236198352Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

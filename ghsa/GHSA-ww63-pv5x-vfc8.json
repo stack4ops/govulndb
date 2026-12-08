@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54321",
+    "GO-2026-5729"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-ww63-pv5x-vfc8",
+  "modified": "2026-07-20T21:30:44.847136200Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

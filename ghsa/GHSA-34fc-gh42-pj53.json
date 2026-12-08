@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-openbao-2026-63132",
+    "CVE-2026-63132",
+    "GO-2026-6553"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-34fc-gh42-pj53",
+  "modified": "2026-10-01T20:56:02.382665254Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

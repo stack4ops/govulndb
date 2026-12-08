@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-12274",
+    "GO-2023-1991"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-gc62-j469-9gjm",
+  "modified": "2026-09-10T03:49:33.637359092Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

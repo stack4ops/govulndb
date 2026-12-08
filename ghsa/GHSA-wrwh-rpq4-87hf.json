@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-40245",
+    "GO-2026-5722"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wrwh-rpq4-87hf",
+  "modified": "2026-06-25T23:11:04.517565012Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

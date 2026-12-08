@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42350",
+    "GO-2026-6301"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-g7gw-m874-7rmf",
+  "modified": "2026-08-27T20:25:33.483860662Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:N/SI:L/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

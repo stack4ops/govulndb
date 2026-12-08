@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-56397",
+    "GO-2026-4720"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v3mg-9v85-fcm7",
+  "modified": "2026-11-17T07:11:28.734015372Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

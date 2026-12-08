@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-vault-2023-4680",
+    "CVE-2023-4680",
+    "GO-2023-2063"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v84f-6r39-cpfc",
+  "modified": "2026-08-07T08:12:17.233794377Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

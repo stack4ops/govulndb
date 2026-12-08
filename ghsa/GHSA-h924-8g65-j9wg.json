@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-52003",
+    "GO-2024-3299"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h924-8g65-j9wg",
+  "modified": "2026-09-10T03:50:21.594811133Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

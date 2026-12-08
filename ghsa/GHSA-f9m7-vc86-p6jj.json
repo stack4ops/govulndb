@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55828",
+    "GO-2026-5352"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f9m7-vc86-p6jj",
+  "modified": "2026-06-25T19:56:16.807337495Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

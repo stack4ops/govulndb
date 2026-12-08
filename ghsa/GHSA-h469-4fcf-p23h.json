@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-8402",
+    "GO-2025-3911"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h469-4fcf-p23h",
+  "modified": "2025-08-29T21:02:12Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

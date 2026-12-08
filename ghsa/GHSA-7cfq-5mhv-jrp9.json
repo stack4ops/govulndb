@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44778",
+    "GO-2026-5214"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-7cfq-5mhv-jrp9",
+  "modified": "2026-06-25T19:56:30.592870861Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

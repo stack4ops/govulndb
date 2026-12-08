@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-24827",
+    "GO-2023-1533"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jp7v-3587-2956",
+  "modified": "2024-08-20T20:58:55.980773Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

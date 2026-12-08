@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-gitea-2021-28378",
+    "CVE-2021-28378",
+    "GO-2022-0832"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g95p-88p4-76cm",
+  "modified": "2024-08-21T15:58:39.462211Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

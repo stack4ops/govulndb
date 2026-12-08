@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2022-0360"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-5j5w-g665-5m35",
+  "modified": "2026-09-10T03:49:09.607771298Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

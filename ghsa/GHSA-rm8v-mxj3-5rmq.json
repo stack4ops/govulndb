@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2023-1859"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rm8v-mxj3-5rmq",
+  "modified": "2023-11-08T04:22:49.387484Z",
+  "severity": []
+}

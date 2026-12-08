@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-23387",
+    "GO-2025-3489"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5qmp-9x47-92q8",
+  "modified": "2026-09-10T03:50:22.370977790Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

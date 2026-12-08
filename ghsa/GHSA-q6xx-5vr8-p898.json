@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-62283",
+    "GO-2026-5821"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-q6xx-5vr8-p898",
+  "modified": "2026-08-22T11:55:38.642875741Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

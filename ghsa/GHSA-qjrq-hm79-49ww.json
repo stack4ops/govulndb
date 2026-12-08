@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-32691"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qjrq-hm79-49ww",
+  "modified": "2026-09-10T03:50:08.350758125Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

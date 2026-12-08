@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-1386",
+    "GO-2025-3603"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m454-3xv7-qj85",
+  "modified": "2026-08-13T20:11:57.839278672Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:H/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

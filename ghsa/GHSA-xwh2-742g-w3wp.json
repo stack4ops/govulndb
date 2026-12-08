@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-21885",
+    "GO-2026-4287"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xwh2-742g-w3wp",
+  "modified": "2026-02-03T03:15:42.309795Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

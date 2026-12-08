@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-39222"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vh7g-p26c-j2cw",
+  "modified": "2026-09-10T03:49:46.691834039Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

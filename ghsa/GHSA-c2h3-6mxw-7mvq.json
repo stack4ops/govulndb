@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-41103",
+    "GO-2022-0938"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c2h3-6mxw-7mvq",
+  "modified": "2026-09-10T03:49:09.150508655Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

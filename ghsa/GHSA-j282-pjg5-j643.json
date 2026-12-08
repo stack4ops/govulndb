@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-76101",
+    "GO-2026-7002"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-j282-pjg5-j643",
+  "modified": "2026-11-23T20:41:22.536833223Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

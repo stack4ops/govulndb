@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-103025",
+    "GO-2026-7009"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7hvw-3c2q-45qg",
+  "modified": "2026-11-23T20:41:03.130494668Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

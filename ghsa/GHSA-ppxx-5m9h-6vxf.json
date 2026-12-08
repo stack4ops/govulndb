@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-49295",
+    "GO-2024-2459"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-ppxx-5m9h-6vxf",
+  "modified": "2026-09-10T03:50:05.041507396Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

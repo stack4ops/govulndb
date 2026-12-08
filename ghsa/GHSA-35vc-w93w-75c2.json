@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-29651",
+    "GO-2022-0783"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-35vc-w93w-75c2",
+  "modified": "2026-07-08T06:28:57.303296569Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

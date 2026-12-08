@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44423",
+    "GO-2026-5302"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9w9c-9w8m-w89q",
+  "modified": "2026-07-21T13:57:29Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

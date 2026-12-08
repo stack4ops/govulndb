@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44315",
+    "GO-2026-5142"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-5f62-53r8-qrqf",
+  "modified": "2026-06-25T18:56:10.814435095Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

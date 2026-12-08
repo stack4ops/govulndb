@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-grafana-2023-2801",
+    "CVE-2023-2801"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x2w4-c67p-g44j",
+  "modified": "2026-08-07T08:12:18.702911181Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

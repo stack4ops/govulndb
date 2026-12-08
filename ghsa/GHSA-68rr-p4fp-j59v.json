@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-66630",
+    "GO-2026-4471"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-68rr-p4fp-j59v",
+  "modified": "2026-09-10T03:49:54.322457183Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

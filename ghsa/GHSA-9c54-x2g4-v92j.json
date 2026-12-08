@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-49835",
+    "GO-2026-5851"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9c54-x2g4-v92j",
+  "modified": "2026-09-10T03:50:49.238907973Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

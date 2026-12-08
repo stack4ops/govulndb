@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-envoy-2021-39162",
+    "CVE-2021-39162",
+    "GO-2022-0933"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-gjcg-vrxg-xmgv",
+  "modified": "2026-02-04T02:55:29.909324Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

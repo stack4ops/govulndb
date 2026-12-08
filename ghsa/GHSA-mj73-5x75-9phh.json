@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2019-19724"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mj73-5x75-9phh",
+  "modified": "2023-11-08T04:01:29.285393Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

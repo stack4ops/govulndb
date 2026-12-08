@@ -1,0 +1,9 @@
+{
+  "aliases": [],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-76cc-p55w-63g3",
+  "modified": "2024-09-06T21:40:26Z",
+  "severity": []
+}

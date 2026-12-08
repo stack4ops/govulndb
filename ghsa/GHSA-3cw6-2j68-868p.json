@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-envoy-2026-26310",
+    "CVE-2026-26310"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3cw6-2j68-868p",
+  "modified": "2026-03-13T20:26:16.308245Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

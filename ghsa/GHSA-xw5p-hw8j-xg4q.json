@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-grafana-2023-0594",
+    "CVE-2023-0594"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xw5p-hw8j-xg4q",
+  "modified": "2026-08-07T08:12:26.748189637Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

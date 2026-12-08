@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-82406",
+    "GO-2026-6584"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-26r5-4mm2-px5c",
+  "modified": "2026-10-01T20:56:18.175423239Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-4897"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-46wh-3698-f2cx",
+  "modified": "2026-09-10T03:50:36.980577799Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

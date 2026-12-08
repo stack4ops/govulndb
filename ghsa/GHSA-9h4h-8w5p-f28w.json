@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-19184",
+    "GO-2022-0814"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9h4h-8w5p-f28w",
+  "modified": "2024-08-21T15:58:34.213313Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

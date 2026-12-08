@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-47122",
+    "GO-2023-2332"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xvrc-2wvh-49vc",
+  "modified": "2024-08-21T14:56:43.303844Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

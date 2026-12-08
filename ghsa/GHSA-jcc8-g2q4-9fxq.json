@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-argo-workflows-2026-42294",
+    "CVE-2026-42294",
+    "GO-2026-5462"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jcc8-g2q4-9fxq",
+  "modified": "2026-07-21T15:00:42.331188913Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

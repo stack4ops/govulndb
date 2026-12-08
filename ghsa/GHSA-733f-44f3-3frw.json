@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-12666",
+    "GO-2020-0039"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-733f-44f3-3frw",
+  "modified": "2024-05-20T19:24:04Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

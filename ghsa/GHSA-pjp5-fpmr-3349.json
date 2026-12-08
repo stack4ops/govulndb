@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-48529",
+    "GO-2026-5779"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pjp5-fpmr-3349",
+  "modified": "2026-07-07T16:11:35.157935325Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

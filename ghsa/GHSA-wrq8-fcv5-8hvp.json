@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55428",
+    "GO-2026-5915"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wrq8-fcv5-8hvp",
+  "modified": "2026-07-07T16:11:26.924146346Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

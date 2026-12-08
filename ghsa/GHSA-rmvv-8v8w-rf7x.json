@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-4646",
+    "GO-2026-5833"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rmvv-8v8w-rf7x",
+  "modified": "2026-07-07T16:11:11.164972428Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2016-1906",
+    "GO-2022-0854"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-m3fm-h5jp-q79p",
+  "modified": "2026-09-10T03:49:10.266608392Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

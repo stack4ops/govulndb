@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2024-3081"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fpgj-cr28-fvpx",
+  "modified": "2024-08-30T17:42:47.928878Z",
+  "severity": []
+}

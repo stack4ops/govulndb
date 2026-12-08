@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-nats-2026-33218",
+    "CVE-2026-33218",
+    "GO-2026-4837"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vprv-35vv-q339",
+  "modified": "2026-09-10T03:51:00.740104527Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

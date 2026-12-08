@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2024-2583"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-x5r5-2qrx-rqj8",
+  "modified": "2024-03-04T17:56:47.215003Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

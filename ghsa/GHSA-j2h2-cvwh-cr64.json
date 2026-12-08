@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-mattermost-2020-14457",
+    "CVE-2020-14457",
+    "GO-2023-1939"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-j2h2-cvwh-cr64",
+  "modified": "2025-08-14T21:22:40Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

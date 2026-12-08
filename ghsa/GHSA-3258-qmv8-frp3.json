@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44329",
+    "GO-2026-4995"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-3258-qmv8-frp3",
+  "modified": "2026-06-08T20:15:14.322609775Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

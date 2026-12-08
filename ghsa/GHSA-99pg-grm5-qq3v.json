@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-docker-cli-2021-41092",
+    "CVE-2021-41092",
+    "GO-2024-2912"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-99pg-grm5-qq3v",
+  "modified": "2026-09-10T03:50:15.092128205Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

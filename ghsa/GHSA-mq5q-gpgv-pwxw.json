@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-4805",
+    "GO-2023-1292"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mq5q-gpgv-pwxw",
+  "modified": "2024-08-20T20:59:01.433779Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

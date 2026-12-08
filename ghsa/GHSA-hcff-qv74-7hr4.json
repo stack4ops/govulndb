@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-29084",
+    "GO-2026-4624"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hcff-qv74-7hr4",
+  "modified": "2026-03-23T04:56:10.262397802Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

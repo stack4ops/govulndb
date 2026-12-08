@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-11202",
+    "GO-2024-2784"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-xh8x-j8h3-m5ph",
+  "modified": "2024-06-10T19:29:16Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2026-77459",
+    "CVE-2026-145491",
+    "CVE-2026-77459",
+    "GO-2026-6784"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-fmxq-cgp8-87wp",
+  "modified": "2026-12-05T04:10:43.104179307Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

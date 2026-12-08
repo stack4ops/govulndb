@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-24710",
+    "GO-2023-1982"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-9c9w-9pq7-f35h",
+  "modified": "2024-08-20T20:58:53.809366Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

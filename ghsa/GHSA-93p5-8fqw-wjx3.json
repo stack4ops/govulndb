@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-25834",
+    "GO-2022-0813"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-93p5-8fqw-wjx3",
+  "modified": "2024-08-21T15:58:40.012711Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

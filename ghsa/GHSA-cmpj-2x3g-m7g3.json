@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44327",
+    "GO-2026-5326"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-cmpj-2x3g-m7g3",
+  "modified": "2026-07-21T13:57:54Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

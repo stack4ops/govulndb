@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-34231"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fwv2-65wh-2w8c",
+  "modified": "2026-09-10T03:49:54.396895104Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

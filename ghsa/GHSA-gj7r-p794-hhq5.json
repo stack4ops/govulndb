@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-129235",
+    "GO-2026-6986"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gj7r-p794-hhq5",
+  "modified": "2026-11-23T20:40:46.747387025Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

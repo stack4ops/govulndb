@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-mattermost-2024-39837",
+    "CVE-2024-39837",
+    "GO-2024-3032"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-vvpg-55p7-5h8w",
+  "modified": "2025-07-25T15:45:57Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

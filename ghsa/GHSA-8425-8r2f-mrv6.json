@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-59349",
+    "GO-2025-3964"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-8425-8r2f-mrv6",
+  "modified": "2025-09-26T16:17:33Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-47168"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4ghx-8jw8-p76q",
+  "modified": "2026-09-10T03:50:04.112971450Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

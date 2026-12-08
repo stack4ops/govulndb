@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-mattermost-2022-2401",
+    "CVE-2022-2401",
+    "GO-2022-0540"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7ggc-5r84-xf54",
+  "modified": "2024-08-21T15:26:47.133854Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

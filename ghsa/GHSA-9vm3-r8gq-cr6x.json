@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2022-38638",
+    "GO-2022-1006",
+    "PYSEC-2022-43190"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-9vm3-r8gq-cr6x",
+  "modified": "2026-10-04T11:40:56.828654381Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

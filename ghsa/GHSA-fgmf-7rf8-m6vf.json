@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-85057",
+    "GO-2026-6591"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fgmf-7rf8-m6vf",
+  "modified": "2026-10-01T20:56:14.597424590Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

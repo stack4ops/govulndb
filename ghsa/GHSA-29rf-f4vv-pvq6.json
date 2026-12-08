@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-35511",
+    "GO-2026-6227"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-29rf-f4vv-pvq6",
+  "modified": "2026-08-18T15:10:57.794629087Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

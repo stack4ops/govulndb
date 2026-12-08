@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-35392",
+    "GO-2026-5394"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-g8mv-vp7j-qp64",
+  "modified": "2026-06-25T19:56:07.828431285Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

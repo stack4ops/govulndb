@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-7666"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mq35-x99r-54fc",
+  "modified": "2026-03-13T22:11:20.805146Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-72790",
+    "GO-2026-6431"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-74pj-6g7r-j55c",
+  "modified": "2026-09-10T15:26:00.591533539Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54174",
+    "GO-2026-5968"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fpg8-7664-jc5q",
+  "modified": "2026-09-10T03:50:51.801246105Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

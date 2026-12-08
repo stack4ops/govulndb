@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-58431",
+    "GO-2026-6059"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h56g-4qw7-2mxg",
+  "modified": "2026-07-27T17:11:18.560173340Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

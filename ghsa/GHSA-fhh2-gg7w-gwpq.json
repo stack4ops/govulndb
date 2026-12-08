@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33026",
+    "GO-2026-4903"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-fhh2-gg7w-gwpq",
+  "modified": "2026-07-06T19:45:08.896363138Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

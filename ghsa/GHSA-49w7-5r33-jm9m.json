@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "CVE-2022-24863",
+    "CVE-2024-25712",
+    "GHSA-xg75-q3q5-cqmv",
+    "GO-2022-0427"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-49w7-5r33-jm9m",
+  "modified": "2025-01-16T19:57:08Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

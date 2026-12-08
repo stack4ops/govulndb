@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-58262",
+    "GO-2026-7030"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f9h7-4mmq-vgcq",
+  "modified": "2026-12-04T21:40:37.028879707Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54908",
+    "GO-2026-6165"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wg4g-wm44-ch5j",
+  "modified": "2026-09-10T03:51:12.447888499Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

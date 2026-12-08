@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-3931",
+    "GO-2025-3688"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rpg2-jvhp-h354",
+  "modified": "2025-07-28T13:04:18Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-26958",
+    "GO-2026-4503"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-fw7p-63qq-7hpr",
+  "modified": "2026-09-10T03:50:34.911386557Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-144419"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w44g-8m76-8gc5",
+  "modified": "2026-12-05T18:47:40.255051094Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33729",
+    "GO-2026-4857"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-h6c8-cww8-35hf",
+  "modified": "2026-09-10T03:50:39.441218890Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H",
+      "type": "CVSS_V4"
+    }
+  ]
+}

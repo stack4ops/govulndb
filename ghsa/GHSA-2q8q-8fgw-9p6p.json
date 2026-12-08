@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-openbao-2025-55001",
+    "CVE-2025-55001",
+    "GO-2025-3859"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2q8q-8fgw-9p6p",
+  "modified": "2026-07-27T09:11:18.365990511Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

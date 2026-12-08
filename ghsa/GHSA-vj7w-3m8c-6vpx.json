@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-24366",
+    "GO-2025-3458"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vj7w-3m8c-6vpx",
+  "modified": "2025-02-10T17:01:46Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

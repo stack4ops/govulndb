@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2015-7528",
+    "GO-2022-0857"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mqf3-28j7-3mj6",
+  "modified": "2024-08-21T15:58:48.032496Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-22874",
+    "GO-2026-6030"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-2r5c-gw76-rh3w",
+  "modified": "2026-07-22T21:11:23.758914549Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

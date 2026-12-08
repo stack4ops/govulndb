@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-openbao-2025-62705",
+    "CVE-2025-62705",
+    "GO-2025-4052"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rc54-2g2c-g36g",
+  "modified": "2026-07-27T09:11:21.529656534Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

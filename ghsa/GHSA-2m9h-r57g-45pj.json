@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-54132",
+    "GO-2024-3310"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2m9h-r57g-45pj",
+  "modified": "2026-09-10T03:50:56.033873628Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/U:Green",
+      "type": "CVSS_V4"
+    }
+  ]
+}

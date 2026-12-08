@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-4235",
+    "GO-2021-0061"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-r88r-gmrh-7j83",
+  "modified": "2026-09-10T03:49:50.573788321Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-77406",
+    "GO-2026-6502"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rm6m-hrcw-jw33",
+  "modified": "2026-10-01T20:56:09.404088832Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:L",
+      "type": "CVSS_V4"
+    }
+  ]
+}

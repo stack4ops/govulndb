@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-25949",
+    "GO-2026-4484"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-89p3-4642-cr2w",
+  "modified": "2026-09-10T03:50:34.361678666Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

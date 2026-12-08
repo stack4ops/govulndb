@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-61833",
+    "GO-2026-6527"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qg67-7m6v-qg25",
+  "modified": "2026-09-28T17:10:49.653141578Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

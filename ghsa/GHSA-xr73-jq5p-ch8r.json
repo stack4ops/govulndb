@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "BIT-authentik-2025-64521",
+    "CVE-2025-64521",
+    "GO-2025-4137",
+    "PYSEC-2025-237"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xr73-jq5p-ch8r",
+  "modified": "2026-07-13T07:26:54.452545220Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

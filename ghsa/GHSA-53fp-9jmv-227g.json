@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-73607",
+    "GO-2026-6624"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-53fp-9jmv-227g",
+  "modified": "2026-10-07T17:55:52.092112335Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

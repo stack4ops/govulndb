@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-77637",
+    "GO-2026-6576"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-w89x-c962-c44g",
+  "modified": "2026-10-01T20:56:21.389605829Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-1293",
+    "GO-2025-3475"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vxm9-8mfw-vc6g",
+  "modified": "2025-03-03T19:42:05.357095Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

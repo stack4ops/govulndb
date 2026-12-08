@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-8563",
+    "GO-2024-2755"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-5xfg-wv98-264m",
+  "modified": "2024-06-05T16:43:09.970765Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

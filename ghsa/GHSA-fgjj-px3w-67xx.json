@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-71327",
+    "GO-2026-6209"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fgjj-px3w-67xx",
+  "modified": "2026-08-18T15:10:46.433650953Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

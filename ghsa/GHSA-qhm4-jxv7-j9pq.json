@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-8551",
+    "GO-2022-0867"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qhm4-jxv7-j9pq",
+  "modified": "2026-08-07T08:12:01.866573854Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

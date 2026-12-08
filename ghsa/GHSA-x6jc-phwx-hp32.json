@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-23953",
+    "GO-2026-4359"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-x6jc-phwx-hp32",
+  "modified": "2026-03-27T22:34:09.180340Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-58423",
+    "GO-2026-6046"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7wvc-rvp7-w99x",
+  "modified": "2026-07-22T21:11:20.967203795Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

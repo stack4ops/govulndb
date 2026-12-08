@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-0750",
+    "GO-2025-3426"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hp5j-2585-qx6g",
+  "modified": "2025-02-11T12:30:53Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

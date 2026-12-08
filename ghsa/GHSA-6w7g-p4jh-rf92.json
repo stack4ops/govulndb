@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-13846"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6w7g-p4jh-rf92",
+  "modified": "2026-07-08T06:28:00.293246663Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

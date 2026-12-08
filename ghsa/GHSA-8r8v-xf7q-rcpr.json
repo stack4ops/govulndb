@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-71479",
+    "GO-2026-6242"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-8r8v-xf7q-rcpr",
+  "modified": "2026-08-18T15:10:55.320242652Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

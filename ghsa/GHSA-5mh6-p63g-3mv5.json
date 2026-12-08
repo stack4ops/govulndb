@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-21258",
+    "GO-2025-4146"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-5mh6-p63g-3mv5",
+  "modified": "2025-11-25T18:57:48.725937Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

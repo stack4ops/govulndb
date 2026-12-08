@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-24732"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6cp7-g972-w9m9",
+  "modified": "2023-11-08T04:08:34.145187Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

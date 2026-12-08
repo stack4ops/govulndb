@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-1708",
+    "GO-2022-0480"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fcm2-6c3h-pg6j",
+  "modified": "2026-07-08T06:28:30.483761041Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

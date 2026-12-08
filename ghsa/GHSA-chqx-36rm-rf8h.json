@@ -1,0 +1,22 @@
+{
+  "aliases": [
+    "BIT-grafana-alloy-2024-8975",
+    "CVE-2024-8975",
+    "GO-2024-3168"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-chqx-36rm-rf8h",
+  "modified": "2025-05-21T09:42:04.026423Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    },
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

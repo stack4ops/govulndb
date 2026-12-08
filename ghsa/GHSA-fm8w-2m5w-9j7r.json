@@ -1,0 +1,20 @@
+{
+  "aliases": [
+    "BIT-cilium-2026-56743",
+    "BIT-cilium-operator-2026-56743",
+    "BIT-hubble-relay-2026-56743",
+    "CVE-2026-56743",
+    "GO-2026-6367"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fm8w-2m5w-9j7r",
+  "modified": "2026-09-10T15:25:32.738592014Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

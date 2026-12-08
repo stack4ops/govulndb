@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2022-0377"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q347-cg56-pcq4",
+  "modified": "2024-08-21T14:57:07.429269Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

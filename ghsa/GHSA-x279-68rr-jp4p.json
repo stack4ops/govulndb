@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2022-1053"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-x279-68rr-jp4p",
+  "modified": "2024-05-20T21:32:00Z",
+  "severity": []
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-44543",
+    "GO-2026-5218"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7fxv-8wr2-mfc4",
+  "modified": "2026-06-25T19:56:16.633369096Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

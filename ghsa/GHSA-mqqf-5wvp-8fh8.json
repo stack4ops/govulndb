@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2025-69725",
+    "CVE-2026-122132",
+    "GO-2026-4316"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mqqf-5wvp-8fh8",
+  "modified": "2026-11-05T10:55:55.386587623Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

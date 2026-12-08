@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-53551",
+    "GO-2026-6161"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qj55-47fp-p62j",
+  "modified": "2026-08-18T15:10:46.494283172Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

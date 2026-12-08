@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33496",
+    "GO-2026-4799"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4mq7-pvjg-xp2r",
+  "modified": "2026-03-27T21:18:57.164490Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

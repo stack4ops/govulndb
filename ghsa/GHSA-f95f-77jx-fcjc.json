@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-33700",
+    "GO-2026-4850"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f95f-77jx-fcjc",
+  "modified": "2026-03-26T21:11:20.245723Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

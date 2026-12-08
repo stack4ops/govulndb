@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-55245",
+    "GO-2026-6320"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w98g-5w9p-p3rc",
+  "modified": "2026-09-02T19:55:46.494426956Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

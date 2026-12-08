@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-34084",
+    "GO-2024-2821"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-9c5w-9q3f-3hv7",
+  "modified": "2026-09-10T03:50:13.671086430Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

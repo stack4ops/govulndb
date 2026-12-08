@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2026-86597",
+    "GO-2026-6665",
+    "PYSEC-2026-4301"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-qqj6-54q6-cxv6",
+  "modified": "2026-10-15T14:55:36.220385453Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

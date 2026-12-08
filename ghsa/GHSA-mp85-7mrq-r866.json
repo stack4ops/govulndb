@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-envoy-2025-64527",
+    "CVE-2025-64527"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mp85-7mrq-r866",
+  "modified": "2025-12-06T12:29:15.337458Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

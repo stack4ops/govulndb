@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-6714"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3hc7-r24j-rpwc",
+  "modified": "2026-10-19T21:41:23.629997290Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

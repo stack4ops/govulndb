@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-47943",
+    "GO-2025-3778"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-xh32-cx6c-cp4v",
+  "modified": "2026-09-10T03:50:25.589578334Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2024-2572"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4j93-fm92-rp4m",
+  "modified": "2024-07-02T02:36:00Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

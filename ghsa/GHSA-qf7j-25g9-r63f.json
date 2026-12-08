@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-36058",
+    "GO-2022-0970"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-qf7j-25g9-r63f",
+  "modified": "2024-08-21T16:28:55.024069Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

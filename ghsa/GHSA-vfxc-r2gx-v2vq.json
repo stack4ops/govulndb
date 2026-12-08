@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-12496",
+    "GO-2021-0083"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-vfxc-r2gx-v2vq",
+  "modified": "2023-11-08T04:01:05.575645Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

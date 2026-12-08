@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2019-11255"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-f4w6-3rh6-6q4q",
+  "modified": "2026-09-10T03:49:22.207582128Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

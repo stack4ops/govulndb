@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42082",
+    "GO-2026-5673"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-vrrx-58h3-prmh",
+  "modified": "2026-06-25T23:11:09.677999221Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

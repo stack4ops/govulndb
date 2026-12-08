@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-40946",
+    "GO-2026-5364"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-fhvp-9hcj-6m33",
+  "modified": "2026-06-25T19:56:35.502703792Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

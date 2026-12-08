@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-64522",
+    "GO-2025-4111"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vwq2-jx9q-9h9f",
+  "modified": "2025-11-17T19:58:51.646102Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

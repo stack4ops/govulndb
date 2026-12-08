@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-53492",
+    "GO-2026-5064"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-33vj-92qq-66hc",
+  "modified": "2026-09-10T03:51:07.626163412Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

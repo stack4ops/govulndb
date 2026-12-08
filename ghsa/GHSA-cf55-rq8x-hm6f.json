@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2021-33497",
+    "GO-2022-0925"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-cf55-rq8x-hm6f",
+  "modified": "2024-08-21T16:28:55.349887Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

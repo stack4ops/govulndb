@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2024-2571"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2557-x9mg-76w8",
+  "modified": "2024-05-23T18:32:11Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

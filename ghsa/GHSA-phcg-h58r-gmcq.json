@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-43630",
+    "GO-2026-4430"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-phcg-h58r-gmcq",
+  "modified": "2026-02-05T04:11:17.319320Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:P/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

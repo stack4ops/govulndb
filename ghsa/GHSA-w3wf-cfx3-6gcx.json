@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "CVE-2020-26276"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-w3wf-cfx3-6gcx",
+  "modified": "2026-09-10T03:49:12.818096744Z",
+  "severity": []
+}

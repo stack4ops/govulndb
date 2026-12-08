@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-33189",
+    "GO-2023-1800"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-pvrc-wvj2-f59p",
+  "modified": "2026-09-10T03:49:53.753350053Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

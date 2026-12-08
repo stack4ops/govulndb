@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-flux-2022-24817",
+    "BIT-kustomize-2022-24817",
+    "CVE-2022-24817"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-vvmq-fwmg-2gjc",
+  "modified": "2025-12-02T18:27:40.180830Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

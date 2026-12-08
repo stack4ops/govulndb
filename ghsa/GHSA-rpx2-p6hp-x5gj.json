@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-62204",
+    "GO-2026-6834"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rpx2-p6hp-x5gj",
+  "modified": "2026-11-05T23:25:52.591259116Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:C/C:L/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

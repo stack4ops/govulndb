@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-12018",
+    "GO-2021-0075"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-p5gc-957x-gfw9",
+  "modified": "2024-05-20T19:55:50Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

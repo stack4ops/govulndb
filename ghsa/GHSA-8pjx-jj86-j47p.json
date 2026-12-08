@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-grafana-2021-43798",
+    "CVE-2021-43798"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8pjx-jj86-j47p",
+  "modified": "2026-07-08T06:28:12.430689527Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

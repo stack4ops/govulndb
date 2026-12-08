@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-5138",
+    "GO-2024-2906"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-p9v8-q5m4-pf46",
+  "modified": "2026-07-08T07:14:03.911841367Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

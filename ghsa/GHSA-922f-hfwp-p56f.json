@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-22547",
+    "GO-2026-6338"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-922f-hfwp-p56f",
+  "modified": "2026-09-02T19:55:34.236182993Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

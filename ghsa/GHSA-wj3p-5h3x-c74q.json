@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-62879",
+    "GO-2026-4591"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-wj3p-5h3x-c74q",
+  "modified": "2026-09-10T03:50:41.565359162Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

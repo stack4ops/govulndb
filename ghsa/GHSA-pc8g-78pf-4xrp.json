@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-28342",
+    "GO-2026-4584"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pc8g-78pf-4xrp",
+  "modified": "2026-03-23T04:55:58.994286526Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

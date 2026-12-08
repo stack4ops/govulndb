@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-58063",
+    "GO-2025-3942"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-93mf-426m-g6x9",
+  "modified": "2026-09-10T03:50:28.063943124Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

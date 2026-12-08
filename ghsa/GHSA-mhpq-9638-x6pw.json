@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "CVE-2023-50658",
+    "GHSA-6294-6rgp-fr7r",
+    "GO-2023-2409"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-mhpq-9638-x6pw",
+  "modified": "2026-09-10T03:49:59.645296104Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

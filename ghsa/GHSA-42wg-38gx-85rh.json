@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-27819",
+    "GO-2026-4556"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-42wg-38gx-85rh",
+  "modified": "2026-03-09T02:03:39.721134619Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

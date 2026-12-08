@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-107805",
+    "GO-2026-6734"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-j3hg-9rp3-5hw9",
+  "modified": "2026-10-19T21:40:58.919781212Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

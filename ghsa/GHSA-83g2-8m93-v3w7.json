@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-golang-2021-33194",
+    "CVE-2021-33194",
+    "GO-2021-0238"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-83g2-8m93-v3w7",
+  "modified": "2026-09-10T03:49:20.895675199Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

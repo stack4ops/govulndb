@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "CVE-2019-16354",
+    "CVE-2019-16355",
+    "GHSA-f6px-w8rh-7r89",
+    "GO-2021-0084"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-hf4p-4j9r-3cvx",
+  "modified": "2024-04-22T19:05:38Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

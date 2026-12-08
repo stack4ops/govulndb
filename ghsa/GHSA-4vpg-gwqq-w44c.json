@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-74904",
+    "GO-2026-6654"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-4vpg-gwqq-w44c",
+  "modified": "2026-10-07T17:56:04.435399445Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

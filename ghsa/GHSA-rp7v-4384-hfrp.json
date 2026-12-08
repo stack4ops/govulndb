@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "GO-2026-5631"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-rp7v-4384-hfrp",
+  "modified": "2026-06-25T23:11:47.271795463Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

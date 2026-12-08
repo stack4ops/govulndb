@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-argo-cd-2024-31990",
+    "CVE-2024-31990",
+    "GO-2024-2728"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2gvw-w6fj-7m3c",
+  "modified": "2026-08-07T08:12:26.158528849Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-68954",
+    "GO-2026-4283"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8c39-xppg-479c",
+  "modified": "2026-02-03T03:13:39.204711Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-53513",
+    "GO-2025-3804"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-24ch-w38v-xmh8",
+  "modified": "2026-07-08T07:14:03.650470926Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

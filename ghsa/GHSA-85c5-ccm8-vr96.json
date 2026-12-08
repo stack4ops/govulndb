@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-14243",
+    "GO-2023-1923"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-85c5-ccm8-vr96",
+  "modified": "2023-11-08T04:01:09.525074Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

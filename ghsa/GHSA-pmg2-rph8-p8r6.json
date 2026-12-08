@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2022-45969",
+    "GO-2022-1171"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-pmg2-rph8-p8r6",
+  "modified": "2025-04-23T14:36:30Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

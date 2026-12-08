@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2023-49097"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2wmj-46rj-qm2w",
+  "modified": "2026-09-10T03:49:58.729755726Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

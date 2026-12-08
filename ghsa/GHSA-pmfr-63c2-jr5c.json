@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-13845"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pmfr-63c2-jr5c",
+  "modified": "2026-07-08T06:00:17.639787360Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

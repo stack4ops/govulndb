@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2020-29529",
+    "GO-2021-0094"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-2g5j-5x95-r6hr",
+  "modified": "2023-11-08T04:03:31.473521Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

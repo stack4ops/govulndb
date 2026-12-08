@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-9804",
+    "GO-2026-5883"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mpmf-3w4r-qfpf",
+  "modified": "2026-09-10T03:51:06.490591519Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

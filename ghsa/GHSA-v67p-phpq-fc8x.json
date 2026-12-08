@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-88004",
+    "GO-2026-6467"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-v67p-phpq-fc8x",
+  "modified": "2026-09-17T17:40:53.498080005Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

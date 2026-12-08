@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-105163",
+    "GO-2026-6302"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mf7q-r4rv-jv94",
+  "modified": "2026-10-05T10:55:34.924298945Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

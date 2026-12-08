@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-49381",
+    "GO-2024-3214"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6h8w-hrfp-pffx",
+  "modified": "2024-10-31T22:12:42.907388Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P",
+      "type": "CVSS_V4"
+    }
+  ]
+}

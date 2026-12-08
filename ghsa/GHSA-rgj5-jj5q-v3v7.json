@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2022-4609"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rgj5-jj5q-v3v7",
+  "modified": "2023-11-08T04:10:54.738081Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

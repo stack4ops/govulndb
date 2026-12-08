@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-39391"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-c77f-4rgj-jfr4",
+  "modified": "2023-12-07T23:44:35Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

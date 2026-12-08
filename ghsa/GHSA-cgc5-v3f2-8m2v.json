@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-54755",
+    "GO-2026-6310"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-cgc5-v3f2-8m2v",
+  "modified": "2026-09-02T19:55:46.899060346Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

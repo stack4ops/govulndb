@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2023-26483",
+    "GO-2023-1602"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6gc3-crp7-25w5",
+  "modified": "2026-09-10T03:49:52.708847794Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

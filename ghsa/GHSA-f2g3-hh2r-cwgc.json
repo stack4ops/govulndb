@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-distribution-2026-35172",
+    "CVE-2026-35172",
+    "GO-2026-4942"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-f2g3-hh2r-cwgc",
+  "modified": "2026-09-10T03:51:01.560091093Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

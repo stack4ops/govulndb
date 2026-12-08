@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-55659",
+    "GO-2024-3326"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-fqj6-whhx-47p7",
+  "modified": "2024-12-12T19:20:10Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-41410",
+    "GO-2025-4029"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-3q4q-wqm6-hvf3",
+  "modified": "2025-11-05T19:57:28.182625Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

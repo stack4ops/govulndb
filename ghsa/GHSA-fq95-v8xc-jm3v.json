@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-62987",
+    "GO-2026-6566"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fq95-v8xc-jm3v",
+  "modified": "2026-10-01T20:55:42.177655229Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

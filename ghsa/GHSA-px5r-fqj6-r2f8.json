@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2018-17031",
+    "GO-2023-1972"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-px5r-fqj6-r2f8",
+  "modified": "2024-08-20T20:58:38.878387Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

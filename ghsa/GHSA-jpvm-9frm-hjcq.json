@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-76805",
+    "GO-2026-6571"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-jpvm-9frm-hjcq",
+  "modified": "2026-10-01T20:55:51.679978244Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

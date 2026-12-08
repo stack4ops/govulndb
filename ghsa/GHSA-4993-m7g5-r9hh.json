@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2020-15115"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-4993-m7g5-r9hh",
+  "modified": "2026-09-10T03:49:46.233984521Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

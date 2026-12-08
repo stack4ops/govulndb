@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-48710",
+    "GO-2025-3741"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-7633-x85h-5mqh",
+  "modified": "2025-06-09T18:44:24.868498Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

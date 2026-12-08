@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-42576",
+    "GO-2026-5497"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-m7hm-vm4x-28jf",
+  "modified": "2026-09-10T03:51:06.297124681Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

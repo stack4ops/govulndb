@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-61794",
+    "GO-2026-6521"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-gxjc-74v5-3vx3",
+  "modified": "2026-09-28T17:11:19.835452014Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

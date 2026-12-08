@@ -1,0 +1,14 @@
+{
+  "aliases": [
+    "BIT-helm-2021-32690",
+    "CVE-2021-32690",
+    "GHSA-7jr6-prv4-5wf5",
+    "GO-2022-0384"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-56hp-xqp3-w2jf",
+  "modified": "2026-09-10T03:49:15.199568593Z",
+  "severity": []
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-46735",
+    "GO-2025-3670"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-4vgf-2cm4-mp7c",
+  "modified": "2025-05-15T20:41:57.312599Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:H/UI:A/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H/E:U",
+      "type": "CVSS_V4"
+    }
+  ]
+}

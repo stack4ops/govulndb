@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2024-45337",
+    "GO-2024-3321"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-v778-237x-gjrc",
+  "modified": "2026-09-10T03:50:56.265546165Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-29188",
+    "GO-2026-4606"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-79pf-vx4x-7jmm",
+  "modified": "2026-03-23T04:56:25.255808965Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

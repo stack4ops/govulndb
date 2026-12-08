@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-22449",
+    "GO-2025-3377"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-q8fg-cp3q-5jwm",
+  "modified": "2026-09-10T03:50:22.207106706Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

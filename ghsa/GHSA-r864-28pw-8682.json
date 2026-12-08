@@ -1,0 +1,19 @@
+{
+  "aliases": [
+    "BIT-harbor-2022-31668",
+    "CVE-2022-31668",
+    "GHSA-3wpx-625q-22j7",
+    "GO-2024-3268"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-r864-28pw-8682",
+  "modified": "2024-12-12T19:15:24Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

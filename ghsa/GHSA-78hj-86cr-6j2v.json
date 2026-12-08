@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2019-12999",
+    "GO-2022-0807"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-78hj-86cr-6j2v",
+  "modified": "2024-08-21T15:58:42.125176Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

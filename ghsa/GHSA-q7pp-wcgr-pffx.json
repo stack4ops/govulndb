@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "CVE-2023-36308"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-q7pp-wcgr-pffx",
+  "modified": "2026-09-10T03:50:03.258237845Z",
+  "severity": []
+}

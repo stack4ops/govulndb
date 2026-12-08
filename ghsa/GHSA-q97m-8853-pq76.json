@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-seaweedfs-2024-40120",
+    "CVE-2024-40120",
+    "GO-2025-3690"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-q97m-8853-pq76",
+  "modified": "2026-09-10T03:49:36.481157874Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

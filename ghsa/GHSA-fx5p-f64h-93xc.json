@@ -1,0 +1,11 @@
+{
+  "aliases": [
+    "GO-2022-0418"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fx5p-f64h-93xc",
+  "modified": "2024-08-21T15:27:05.459014Z",
+  "severity": []
+}

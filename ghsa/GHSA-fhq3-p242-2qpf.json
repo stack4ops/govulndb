@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-20909",
+    "GO-2026-6339"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fhq3-p242-2qpf",
+  "modified": "2026-09-02T19:55:43.800600955Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2015-10085",
+    "GO-2023-1590"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-wr8h-w969-36m8",
+  "modified": "2024-08-20T20:58:38.947889Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

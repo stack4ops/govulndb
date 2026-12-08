@@ -1,0 +1,18 @@
+{
+  "aliases": [
+    "BIT-envoy-gateway-2026-53716",
+    "CVE-2026-53716",
+    "GO-2026-6006"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-cxpq-8v7q-cg56",
+  "modified": "2026-09-21T09:40:46.854797885Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

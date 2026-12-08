@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2025-7445",
+    "GO-2025-3939"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-rcw7-pqfp-735x",
+  "modified": "2025-09-17T17:27:05.731550Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-91984",
+    "GO-2026-6755"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-w39f-h553-h2mx",
+  "modified": "2026-10-19T21:40:58.721073742Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

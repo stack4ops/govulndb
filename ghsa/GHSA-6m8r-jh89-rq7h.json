@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2021-25313"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-6m8r-jh89-rq7h",
+  "modified": "2026-09-10T03:49:20.451917571Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-104193"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mgh6-c957-m897",
+  "modified": "2026-12-08T19:15:04.337995907Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

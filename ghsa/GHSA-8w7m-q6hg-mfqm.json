@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-115582"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-8w7m-q6hg-mfqm",
+  "modified": "2026-12-08T18:30:39.913435463Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

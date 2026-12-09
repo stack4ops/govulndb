@@ -1,10 +1,12 @@
 {
-  "aliases": [],
+  "aliases": [
+    "CVE-2026-147685"
+  ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-6ppq-9x26-5r92",
-  "modified": "2026-12-03T21:45:03.956268231Z",
+  "modified": "2026-12-09T01:11:12.101182213Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",

@@ -1,12 +1,13 @@
 {
   "aliases": [
+    "CVE-2026-147687",
     "GO-2026-5413"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-h5fq-653g-gxrm",
-  "modified": "2026-07-21T14:49:20Z",
+  "modified": "2026-12-09T01:10:40.354866119Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",

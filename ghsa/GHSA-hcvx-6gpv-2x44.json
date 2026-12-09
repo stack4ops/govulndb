@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-115761"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-hcvx-6gpv-2x44",
+  "modified": "2026-12-08T17:29:23.368974988Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

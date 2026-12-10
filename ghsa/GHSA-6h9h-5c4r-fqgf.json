@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "BIT-thrift-2026-48586",
+    "CVE-2026-48586"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-6h9h-5c4r-fqgf",
+  "modified": "2026-12-09T20:11:04.144213056Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

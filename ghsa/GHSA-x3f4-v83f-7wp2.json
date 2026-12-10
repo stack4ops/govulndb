@@ -1,12 +1,13 @@
 {
   "aliases": [
+    "CVE-2026-146404",
     "GO-2026-5737"
   ],
   "database_specific": {
     "severity": "HIGH"
   },
   "id": "GHSA-x3f4-v83f-7wp2",
-  "modified": "2026-06-25T23:11:47.802786632Z",
+  "modified": "2026-12-09T18:55:49.066514899Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",

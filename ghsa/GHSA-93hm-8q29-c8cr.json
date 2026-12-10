@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-105214",
+    "CVE-2026-110800"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-93hm-8q29-c8cr",
+  "modified": "2026-12-09T20:00:27.222747325Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

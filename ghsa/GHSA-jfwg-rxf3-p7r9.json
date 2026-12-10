@@ -1,12 +1,13 @@
 {
   "aliases": [
+    "CVE-2026-145480",
     "GO-2026-5467"
   ],
   "database_specific": {
     "severity": "HIGH"
   },
   "id": "GHSA-jfwg-rxf3-p7r9",
-  "modified": "2026-06-25T23:11:48.919942095Z",
+  "modified": "2026-12-09T18:55:58.618726806Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",

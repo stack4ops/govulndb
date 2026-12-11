@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-102748"
+    "CVE-2026-102748",
+    "GO-2026-6793"
   ],
   "database_specific": {
     "severity": "CRITICAL"
   },
   "id": "GHSA-qj98-gp63-54xj",
-  "modified": "2026-10-15T20:30:07.056401611Z",
+  "modified": "2026-12-10T22:25:56.721175698Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:H",

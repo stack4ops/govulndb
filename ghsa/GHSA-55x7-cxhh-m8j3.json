@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-63480"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-55x7-cxhh-m8j3",
+  "modified": "2026-12-11T00:30:05.655875993Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-144421"
+    "CVE-2026-144421",
+    "GO-2026-7079"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-8jw7-82jp-wr2c",
-  "modified": "2026-12-05T18:48:25.156247630Z",
+  "modified": "2026-12-10T22:25:49.137459193Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H",

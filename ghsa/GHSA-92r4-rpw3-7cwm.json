@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-147686"
+    "CVE-2026-147686",
+    "GO-2026-7076"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-92r4-rpw3-7cwm",
-  "modified": "2026-12-09T01:11:10.779985662Z",
+  "modified": "2026-12-10T22:10:57.236748306Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:N/A:N",

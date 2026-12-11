@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-140394"
+    "CVE-2026-140394",
+    "GO-2026-7046"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-4whp-jx7j-xvrm",
-  "modified": "2026-12-01T16:11:12.093005942Z",
+  "modified": "2026-12-10T22:11:05.037706403Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N",

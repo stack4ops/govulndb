@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-145370"
+    "CVE-2026-145370",
+    "GO-2026-7087"
   ],
   "database_specific": {
     "severity": "HIGH"
   },
   "id": "GHSA-7vw6-2xxx-fch6",
-  "modified": "2026-12-05T18:48:25.156257768Z",
+  "modified": "2026-12-10T22:25:51.756522773Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",

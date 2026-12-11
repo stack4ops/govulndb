@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-81492"
+    "CVE-2026-81492",
+    "GO-2026-7099"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-4h7c-rcfg-mqmw",
-  "modified": "2026-12-07T23:15:03.455900044Z",
+  "modified": "2026-12-10T22:26:03.570445106Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H",

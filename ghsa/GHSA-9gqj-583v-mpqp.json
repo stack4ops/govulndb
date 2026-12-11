@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-145239"
+    "CVE-2026-145239",
+    "GO-2026-7089"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-9gqj-583v-mpqp",
-  "modified": "2026-12-05T18:48:25.154811144Z",
+  "modified": "2026-12-10T22:10:49.892469484Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:L",

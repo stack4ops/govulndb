@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-116586"
+    "CVE-2026-116586",
+    "GO-2026-6812"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-vvm8-gf78-28g4",
-  "modified": "2026-10-28T21:30:05.801821772Z",
+  "modified": "2026-12-10T22:11:07.135814634Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",

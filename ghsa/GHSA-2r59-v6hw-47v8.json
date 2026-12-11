@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-77562"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-2r59-v6hw-47v8",
+  "modified": "2026-12-11T00:30:06.361056505Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

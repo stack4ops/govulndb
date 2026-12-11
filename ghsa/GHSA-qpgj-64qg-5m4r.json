@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-135393"
+    "CVE-2026-135393",
+    "GO-2026-7066"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-qpgj-64qg-5m4r",
-  "modified": "2026-12-02T23:45:05.730613125Z",
+  "modified": "2026-12-10T22:11:14.095799992Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",

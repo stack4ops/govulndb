@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-68548"
+    "CVE-2026-68548",
+    "GO-2026-7082"
   ],
   "database_specific": {
     "severity": "CRITICAL"
   },
   "id": "GHSA-vm84-8c4p-64hx",
-  "modified": "2026-12-05T18:47:40.249850480Z",
+  "modified": "2026-12-10T22:11:09.052234154Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",

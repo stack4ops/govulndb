@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-116587"
+    "CVE-2026-116587",
+    "GO-2026-6810"
   ],
   "database_specific": {
     "severity": "HIGH"
   },
   "id": "GHSA-mgcc-cww5-fp2q",
-  "modified": "2026-10-27T19:15:23.147827328Z",
+  "modified": "2026-12-10T22:10:35.816519236Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",

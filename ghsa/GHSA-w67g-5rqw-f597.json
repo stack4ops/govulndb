@@ -1,12 +1,10 @@
 {
-  "aliases": [
-    "GO-2026-6278"
-  ],
+  "aliases": [],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-w67g-5rqw-f597",
-  "modified": "2026-09-10T03:50:54.128553228Z",
+  "modified": "2026-12-10T22:26:15.265087805Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",

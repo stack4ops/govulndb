@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-63631"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-r7g8-78wq-m666",
+  "modified": "2026-12-11T00:45:33.655327452Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

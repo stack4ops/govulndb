@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-147626"
+    "CVE-2026-147626",
+    "GO-2026-7050"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-955h-xwp6-26x3",
-  "modified": "2026-12-09T01:11:12.611857077Z",
+  "modified": "2026-12-10T22:11:13.620584462Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",

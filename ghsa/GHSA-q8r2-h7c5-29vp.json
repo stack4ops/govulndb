@@ -1,10 +1,12 @@
 {
-  "aliases": [],
+  "aliases": [
+    "GO-2026-7045"
+  ],
   "database_specific": {
     "severity": "HIGH"
   },
   "id": "GHSA-q8r2-h7c5-29vp",
-  "modified": "2026-12-01T01:30:04.236493841Z",
+  "modified": "2026-12-10T22:11:16.172158050Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",

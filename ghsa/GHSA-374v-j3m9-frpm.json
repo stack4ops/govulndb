@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-81193"
+    "CVE-2026-81193",
+    "GO-2026-7098"
   ],
   "database_specific": {
     "severity": "HIGH"
   },
   "id": "GHSA-374v-j3m9-frpm",
-  "modified": "2026-12-07T23:15:03.451082379Z",
+  "modified": "2026-12-10T22:10:49.945655922Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",

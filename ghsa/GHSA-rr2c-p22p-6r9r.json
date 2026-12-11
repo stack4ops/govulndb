@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-145364"
+    "CVE-2026-145364",
+    "GO-2026-7094"
   ],
   "database_specific": {
     "severity": "HIGH"
   },
   "id": "GHSA-rr2c-p22p-6r9r",
-  "modified": "2026-12-05T18:47:40.252993188Z",
+  "modified": "2026-12-10T22:10:50.545263072Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",

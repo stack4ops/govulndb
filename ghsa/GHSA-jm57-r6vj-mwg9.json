@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-135392"
+    "CVE-2026-135392",
+    "GO-2026-7056"
   ],
   "database_specific": {
     "severity": "HIGH"
   },
   "id": "GHSA-jm57-r6vj-mwg9",
-  "modified": "2026-12-02T21:45:07.542157488Z",
+  "modified": "2026-12-10T22:25:35.572317828Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",

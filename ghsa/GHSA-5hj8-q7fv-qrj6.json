@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-128073"
+    "CVE-2026-128073",
+    "GO-2026-6818"
   ],
   "database_specific": {
     "severity": "HIGH"
   },
   "id": "GHSA-5hj8-q7fv-qrj6",
-  "modified": "2026-11-19T21:00:03.957442544Z",
+  "modified": "2026-12-10T22:10:38.631983478Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",

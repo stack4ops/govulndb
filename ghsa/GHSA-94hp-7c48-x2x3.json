@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-145369"
+    "CVE-2026-145369",
+    "GO-2026-7088"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-94hp-7c48-x2x3",
-  "modified": "2026-12-05T18:48:25.157360694Z",
+  "modified": "2026-12-10T22:10:39.753902038Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:L",

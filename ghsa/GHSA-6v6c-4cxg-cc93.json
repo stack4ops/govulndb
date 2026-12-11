@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-64858"
+    "CVE-2026-64858",
+    "GO-2026-7055"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-6v6c-4cxg-cc93",
-  "modified": "2026-12-02T21:15:09.358049819Z",
+  "modified": "2026-12-10T22:10:49.995298982Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",

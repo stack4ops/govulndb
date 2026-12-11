@@ -1,10 +1,12 @@
 {
-  "aliases": [],
+  "aliases": [
+    "GO-2026-7044"
+  ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-cx3c-rmcx-ff35",
-  "modified": "2026-12-01T02:15:06.355409187Z",
+  "modified": "2026-12-10T22:11:16.352847114Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:H/A:N",

@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-137181"
+    "CVE-2026-137181",
+    "GO-2026-7047"
   ],
   "database_specific": {
     "severity": "HIGH"
   },
   "id": "GHSA-637h-v79h-mvqf",
-  "modified": "2026-12-01T03:00:03.863922997Z",
+  "modified": "2026-12-10T22:10:37.954044733Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:N",

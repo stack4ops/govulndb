@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-135391"
+    "CVE-2026-135391",
+    "GO-2026-7057"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-jp25-wc3w-p9xp",
-  "modified": "2026-12-02T22:45:04.320209565Z",
+  "modified": "2026-12-10T22:26:04.648601747Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",

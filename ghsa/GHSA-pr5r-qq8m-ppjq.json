@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-77563"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-pr5r-qq8m-ppjq",
+  "modified": "2026-12-11T22:45:03.651549970Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:A/VC:L/VI:H/VA:N/SC:H/SI:H/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

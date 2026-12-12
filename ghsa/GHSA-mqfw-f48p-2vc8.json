@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-85997"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-mqfw-f48p-2vc8",
+  "modified": "2026-12-11T18:00:03.808351963Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

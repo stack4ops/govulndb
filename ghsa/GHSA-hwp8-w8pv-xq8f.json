@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-85280"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-hwp8-w8pv-xq8f",
+  "modified": "2026-12-11T22:30:03.695047358Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

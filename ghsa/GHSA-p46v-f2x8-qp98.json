@@ -7,7 +7,7 @@
     "severity": "CRITICAL"
   },
   "id": "GHSA-p46v-f2x8-qp98",
-  "modified": "2026-09-10T03:50:28.717841621Z",
+  "modified": "2026-12-14T20:30:05.156605473Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",

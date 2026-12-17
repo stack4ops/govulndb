@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-64673"
+    "CVE-2026-64673",
+    "GO-2026-7108"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-qchr-fph4-5x9f",
-  "modified": "2026-12-08T21:30:44.673441742Z",
+  "modified": "2026-12-16T22:11:08.080175402Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",

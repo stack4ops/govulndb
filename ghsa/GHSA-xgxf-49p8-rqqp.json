@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-102644"
+    "CVE-2026-102644",
+    "GO-2026-7107"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-xgxf-49p8-rqqp",
-  "modified": "2026-12-08T19:15:04.343146909Z",
+  "modified": "2026-12-16T22:11:10.012821479Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N",

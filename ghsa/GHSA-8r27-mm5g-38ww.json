@@ -1,12 +1,12 @@
 {
   "aliases": [
-    "GO-2026-7043"
+    "GO-2026-6905"
   ],
   "database_specific": {
     "severity": "HIGH"
   },
   "id": "GHSA-8r27-mm5g-38ww",
-  "modified": "2026-12-10T22:11:15.391396941Z",
+  "modified": "2026-12-16T22:11:13.524844462Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",

@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-77527"
+    "CVE-2026-77527",
+    "GO-2026-7135"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-479r-gv45-rqj9",
-  "modified": "2026-12-11T22:30:03.701691399Z",
+  "modified": "2026-12-16T22:10:53.829232774Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N",

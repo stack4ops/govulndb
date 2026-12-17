@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-115761"
+    "CVE-2026-115761",
+    "GO-2026-7102"
   ],
   "database_specific": {
     "severity": "LOW"
   },
   "id": "GHSA-hcvx-6gpv-2x44",
-  "modified": "2026-12-08T17:29:23.368974988Z",
+  "modified": "2026-12-16T22:25:57.490144091Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",

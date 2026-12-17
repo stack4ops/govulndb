@@ -1,13 +1,14 @@
 {
   "aliases": [
     "CVE-2026-105215",
-    "CVE-2026-110801"
+    "CVE-2026-110801",
+    "GO-2026-7112"
   ],
   "database_specific": {
     "severity": "CRITICAL"
   },
   "id": "GHSA-738m-7888-jfv8",
-  "modified": "2026-12-09T20:00:26.771549992Z",
+  "modified": "2026-12-16T22:10:45.760759119Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",

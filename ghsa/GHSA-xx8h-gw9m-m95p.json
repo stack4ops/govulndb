@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-77624"
+    "CVE-2026-77624",
+    "GO-2026-7130"
   ],
   "database_specific": {
     "severity": "CRITICAL"
   },
   "id": "GHSA-xx8h-gw9m-m95p",
-  "modified": "2026-12-11T00:45:13.101209304Z",
+  "modified": "2026-12-16T22:10:58.024324452Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L",

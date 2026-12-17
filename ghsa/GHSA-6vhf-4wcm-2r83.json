@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-87003"
+    "CVE-2026-87003",
+    "GO-2026-7136"
   ],
   "database_specific": {
     "severity": "MODERATE"
   },
   "id": "GHSA-6vhf-4wcm-2r83",
-  "modified": "2026-12-11T22:30:03.696312156Z",
+  "modified": "2026-12-16T22:11:21.333793527Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",

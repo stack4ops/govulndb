@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-64854"
+    "CVE-2026-64854",
+    "GO-2026-7101"
   ],
   "database_specific": {
     "severity": "CRITICAL"
   },
   "id": "GHSA-h9jm-vfr6-ppcp",
-  "modified": "2026-12-07T23:00:03.617748200Z",
+  "modified": "2026-12-16T22:25:50.286897940Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",

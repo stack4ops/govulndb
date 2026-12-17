@@ -1,12 +1,13 @@
 {
   "aliases": [
-    "CVE-2026-77566"
+    "CVE-2026-77566",
+    "GO-2026-7137"
   ],
   "database_specific": {
     "severity": "HIGH"
   },
   "id": "GHSA-gxhm-8569-26mq",
-  "modified": "2026-12-11T22:45:03.655081408Z",
+  "modified": "2026-12-16T22:11:02.020374061Z",
   "severity": [
     {
       "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",

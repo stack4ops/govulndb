@@ -8,7 +8,7 @@
     "severity": "MODERATE"
   },
   "id": "GHSA-87p9-x75h-p4j2",
-  "modified": "2026-09-10T03:50:14.980997861Z",
+  "modified": "2026-12-17T21:30:04.328393338Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",

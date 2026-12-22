@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-39824",
+    "GO-2026-5024"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-4vpj-hr3r-4gpg",
+  "modified": "2026-12-21T19:40:56.511238759Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-37236"
+  ],
+  "database_specific": {
+    "severity": "CRITICAL"
+  },
+  "id": "GHSA-6gx8-r37x-4vw8",
+  "modified": "2026-12-21T18:30:08.041123874Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

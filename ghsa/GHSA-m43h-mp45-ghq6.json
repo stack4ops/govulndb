@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-46601",
+    "GO-2026-5061"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-m43h-mp45-ghq6",
+  "modified": "2026-12-21T23:25:43.671682752Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

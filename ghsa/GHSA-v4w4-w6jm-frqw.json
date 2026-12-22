@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2024-52808"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-v4w4-w6jm-frqw",
+  "modified": "2026-12-21T15:15:06.127043235Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

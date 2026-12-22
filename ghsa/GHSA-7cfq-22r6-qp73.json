@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-92543"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-7cfq-22r6-qp73",
+  "modified": "2026-12-21T22:45:04.840001519Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

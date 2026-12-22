@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-46602",
+    "GO-2026-5062"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-pwfv-328h-75x9",
+  "modified": "2026-12-21T23:26:02.521199720Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-149154"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-28q5-j9qm-gx35",
+  "modified": "2026-12-22T20:00:10.441198790Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+      "type": "CVSS_V3"
+    }
+  ]
+}

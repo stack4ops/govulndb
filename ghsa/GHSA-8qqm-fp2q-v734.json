@@ -1,5 +1,6 @@
 {
   "aliases": [
+    "CVE-2026-65604",
     "CVE-2026-65838",
     "GO-2026-6019"
   ],
@@ -7,7 +8,7 @@
     "severity": "HIGH"
   },
   "id": "GHSA-8qqm-fp2q-v734",
-  "modified": "2026-12-10T19:30:08.358054325Z",
+  "modified": "2026-12-25T14:11:16.346448932Z",
   "severity": [
     {
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",

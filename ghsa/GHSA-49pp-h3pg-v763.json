@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-162188"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-49pp-h3pg-v763",
+  "modified": "2026-12-29T23:30:05.845178245Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-162186"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-fjhj-hvgg-j937",
+  "modified": "2026-12-29T23:30:05.842783448Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

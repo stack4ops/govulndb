@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-162195"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g3pw-h497-xqr9",
+  "modified": "2026-12-29T23:30:05.840881051Z",
+  "severity": [
+    {
+      "score": "CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+      "type": "CVSS_V4"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "aliases": [
+    "BIT-brotli-2026-111497",
+    "BIT-dotnet-2026-111497",
+    "BIT-dotnet-sdk-2026-111497",
+    "BIT-node-2026-111497",
+    "BIT-node-min-2026-111497",
+    "BIT-powershell-2026-111497",
+    "CVE-2026-111497",
+    "GHSA-9v8h-qqgm-4m35",
+    "GO-2026-6888",
+    "PYSEC-2026-4322",
+    "PYSEC-2026-4323"
+  ],
+  "database_specific": {
+    "severity": "LOW"
+  },
+  "id": "GHSA-c9gr-gmg4-2vqv",
+  "modified": "2026-12-29T23:45:04.385602744Z",
+  "severity": []
+}

@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-162296"
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  },
+  "id": "GHSA-g5gj-723m-2f9x",
+  "modified": "2026-12-30T21:00:14.428555387Z",
+  "severity": [
+    {
+      "score": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:L",
+      "type": "CVSS_V3"
+    }
+  ]
+}

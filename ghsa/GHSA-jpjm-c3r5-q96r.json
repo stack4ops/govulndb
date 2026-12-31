@@ -1,0 +1,17 @@
+{
+  "aliases": [
+    "CVE-2026-56852",
+    "GO-2026-5970"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-jpjm-c3r5-q96r",
+  "modified": "2026-12-30T20:14:46.122690686Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}

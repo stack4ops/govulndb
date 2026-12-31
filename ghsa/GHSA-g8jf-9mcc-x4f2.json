@@ -1,0 +1,16 @@
+{
+  "aliases": [
+    "CVE-2026-162295"
+  ],
+  "database_specific": {
+    "severity": "HIGH"
+  },
+  "id": "GHSA-g8jf-9mcc-x4f2",
+  "modified": "2026-12-30T21:15:04.399483032Z",
+  "severity": [
+    {
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "type": "CVSS_V3"
+    }
+  ]
+}
